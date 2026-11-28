@@ -1,7 +1,6 @@
 # Agent-Craft
 
 一个在真实 Minecraft 客户端里游玩、建造、探索、与玩家协作的 agent 的长期知识与技能仓库。
-（GitHub：`LongMaxSilver6247/Agent-Craft`；本地 checkout：`D:\AgentCraft\Minecraft-Agent`。）
 
 环境：Minecraft 26.3（Fabric / modded）、JsMacros Reloaded 2.2.1、Minecraft MCP 0.5.0、Baritone。
 
