@@ -14,6 +14,9 @@ ops.json
 whitelist.json
 banned-*.json
 
+# Local legacy archive (never upload)
+archive/
+
 # Logs / OS junk
 *.log
 .DS_Store

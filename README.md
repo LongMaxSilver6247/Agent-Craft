@@ -1,6 +1,7 @@
-# Minecraft-Agent
+# Agent-Craft
 
 一个在真实 Minecraft 客户端里游玩、建造、探索、与玩家协作的 agent 的长期知识与技能仓库。
+（GitHub：`LongMaxSilver6247/Agent-Craft`；本地 checkout：`D:\AgentCraft\Minecraft-Agent`。）
 
 环境：Minecraft 26.3（Fabric / modded）、JsMacros Reloaded 2.2.1、Minecraft MCP 0.5.0、Baritone。
 控制对象：游戏内角色 **OliviaLin**；人类玩家/委托人：**LongMaxSilver**。
@@ -8,7 +9,7 @@
 ## 目录结构
 
 ```
-Minecraft-Agent/
+Agent-Craft/
 ├── README.md
 ├── CHANGELOG.md
 ├── .gitignore
@@ -90,4 +91,5 @@ Minecraft-Agent/
 ## 历史
 
 本仓库由早期的三个平面文件（`GAME_KNOWLEDGE.md`、`SESSION_LOG.md`、`AGENT_RULES.md`）以及
-`ARCHITECTURE_KNOWLEDGE.md` 迁移而来；旧文件保留在父目录作为历史参考，不再更新。
+`ARCHITECTURE_KNOWLEDGE.md` 迁移而来；旧文件已归档到本地 `D:\AgentCraft\archive`
+（不在本仓库，不会上传），不再更新。
