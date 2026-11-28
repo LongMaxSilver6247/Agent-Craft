@@ -23,6 +23,7 @@ description: Design and build structures in Minecraft (survival or creative/comm
    - `knowledge/architecture/decoration.md`
    - `knowledge/block-palette/color-theory.md`
    - `knowledge/block-palette/gradients.md`
+   - `material-distribution/SKILL.md`（材料如何放置/分区）
 3. 现场观察：地面高度、水、坡度、已有建筑/玩家方块；**不要覆盖玩家正在用的东西**。
 4. 写设计（可写入 experiences 或临时设计文件）：
    - 平面尺寸、朝向、层高、开间、屋顶类型/坡度、门窗位置
@@ -77,4 +78,5 @@ description: Design and build structures in Minecraft (survival or creative/comm
 - `knowledge/architecture/decoration.md`
 - `knowledge/block-palette/color-theory.md`
 - `knowledge/block-palette/gradients.md`
+- `material-distribution/SKILL.md`（Primary/Secondary/Accent 与区域分布）
 - `knowledge/game-mechanics/commands.md`

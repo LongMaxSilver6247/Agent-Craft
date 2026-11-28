@@ -37,3 +37,16 @@
   Commit 写原因；Push 前确认；不提交敏感信息。
 - 晚场：酒馆东边建三栋 9×9 palette 练习小屋（冷白灰泥 / 暖白陶瓦 / 石屋），
   765 条命令；同一结构下对比三种材质家族。
+
+## 2026-11-29 — 材料分布 Skill + 五面测试墙
+
+- 创建 `skills/minecraft-building/material-distribution/SKILL.md`（v0.1）：
+  区分 Color Palette 与 Color Distribution，定义 Primary/Secondary/Accent、
+  区域（Foundation/Main Wall/Structural Frame/Windows+Doors/Roof/Decoration）、
+  Structured/Organic Gradient、视觉节奏、10 步流程与建造后检查。
+- 在 x=130..182, z=52 建 5 面 9×5 测试墙（Uniform / Zoned / Structured Gradient /
+  Organic / Framed），同一套 4 色（white_concrete/calcite/polished_diorite/
+  diorite）；120 条命令，关键方块验证通过。
+- 首轮观察：Zoned/Framed 结构最清楚；Gradient 方向明确但底部 diorite 斑点偏重；
+  Organic 斑块自然、无孤立单块；Uniform 仅基线。
+- Skill 仍为 v0.1，待重复验证后再升级。

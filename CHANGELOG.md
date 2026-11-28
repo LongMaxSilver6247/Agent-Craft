@@ -1,5 +1,22 @@
 # CHANGELOG
 
+## 2026-11-29 — 材料分布 Skill + 五面测试墙
+
+**原因**：玩家指出“会配色但不会放”，颜色相近方块的位置缺乏空间组织；
+要求创建 material-distribution Skill，并用 5 面测试墙验证（不造房子）。
+
+**变更**：
+- 新建 `skills/minecraft-building/material-distribution/SKILL.md`（v0.1）：
+  Palette ≠ Distribution；Primary/Secondary/Accent；60:30:10；区域划分；
+  Structured/Organic Gradient；视觉节奏；10 步流程；建造后检查；验证协议。
+- 主 `skills/minecraft-building/SKILL.md` 引用新 Skill；README 结构更新。
+- 在 x=130..182, z=52 建 5 面 9×5 测试墙（Uniform / Zoned / Gradient /
+  Organic / Framed）；同一 4 色；120 条命令；关键方块验证通过。
+- `experiences/2026/11-29.md`、`memory/important-events.md` 记录首轮观察。
+- Skill 仍为 v0.1，待重复验证；未 push。
+
+**Git**：本地 commit；未 push（等玩家确认）。
+
 ## 2026-11-28 — 晚场：三栋 palette 练习小屋
 
 **原因**：玩家反馈酒馆墙面混色仍不理想，建议在新建建筑上多练 block palette。

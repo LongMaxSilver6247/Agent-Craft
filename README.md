@@ -14,7 +14,9 @@ Agent-Craft/
 ├── CHANGELOG.md
 ├── .gitignore
 ├── skills/
-│   ├── minecraft-building/SKILL.md
+│   ├── minecraft-building/
+│   │   ├── SKILL.md
+│   │   └── material-distribution/SKILL.md
 │   ├── minecraft-exploration/SKILL.md
 │   ├── minecraft-survival/SKILL.md
 │   └── minecraft-social/SKILL.md
