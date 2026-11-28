@@ -1,5 +1,21 @@
 # CHANGELOG
 
+## 2026-11-29 — 材料分布第二轮：17×9 大墙
+
+**原因**：玩家反馈 9×5 测试墙太小，只有 Gradient 勉强，其他不行；要求把墙做大。
+
+**变更**：
+- Skill 验证协议：Uniform 改为“3–5 色等量/均匀混合（问题基线）”。
+- 5 面 17×9 大墙（x110..210, z52）：Uniform mix / Zoned / Gradient /
+  Organic / Framed；多轮修正 3/4/5。
+- 结果：Zoned 水平分区、Framed 2 高面板 + 石基座明显改善；Gradient 仍斑驳，
+  Organic 仍偏淡/孤立；尺寸不是唯一问题。
+- 更新 `skills/minecraft-building/material-distribution/SKILL.md` 验证记录、
+  `experiences/2026/11-29.md`、`memory/important-events.md`。
+- 未 push（玩家要求）。
+
+**Git**：本地 commit；未 push。
+
 ## 2026-11-29 — 材料分布 Skill + 五面测试墙
 
 **原因**：玩家指出“会配色但不会放”，颜色相近方块的位置缺乏空间组织；

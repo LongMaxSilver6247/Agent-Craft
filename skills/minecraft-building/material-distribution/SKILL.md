@@ -96,7 +96,7 @@ description: Distribute Primary/Secondary/Accent materials across building zones
 
 同一面墙尺寸/结构，用同一套 **3–5 色** 相近方块，横向并排做 5 种分布：
 
-1. **Uniform**：只用 Primary，作为基线。
+1. **Uniform mix**：3–5 色等量/均匀混合，无分区（问题基线；不是推荐做法）。
 2. **Zoned**：基础带 + 规律柱/分区；Primary 连续，Secondary 分区，
    Accent 放在节点。
 3. **Structured Gradient**：明确方向 + 有序抖动。
@@ -116,6 +116,25 @@ description: Distribute Primary/Secondary/Accent materials across building zones
   - Framed：dark oak 框架 + 十字装饰，结构最清楚；填充保持安静。
 - 首轮结论：先分区域再分材料；主体连续；Secondary 分区；Accent 集中；
   渐变要有方向/停点；框架是结构不是装饰。仍为 v0.1，待重复验证。
+
+### 第二轮（17×9 大墙，2026-11-29）
+
+- 玩家反馈：9×5 太小，只有 Structured Gradient 勉强可用；Zoned 像竖条，
+  Organic 像随机斑块，Framed 像画框；要求把墙做大。
+- 17×9 重做：
+  - Uniform mix：4 色等量随机混合，无分区（问题基线）。
+  - Zoned：下 2 行基础带 + 上 1 行檐带 + 中间 6 行连续白墙；
+    齿状 calcite/diorite 点缀。水平分区清楚，效果明显改善。
+  - Gradient：上白 → calcite → polished → 下 diorite；多轮减少 diorite，
+    仍显斑驳/锯齿——diorite 的斑点纹理和缺少中间灰度是主因。
+  - Organic：底部湿斑 + 右上雨痕；calcite 晕圈、polished 核心、底部 diorite；
+    仍偏淡/孤立，斑块尺度不够。
+  - Framed：3 柱 + 顶部梁 + 石基座 + 2 个高面板 + 5×5 分层菱形；
+    去掉中横梁/完整底框后，画框/四格窗感减弱，结构更清楚。
+- 结论：尺寸不是唯一问题。Gradient 需要更平滑的中间灰度（可试
+  smooth_stone / light_gray_concrete）或更少 diorite；Organic 需要更大、
+  更连续的底部/边缘斑块；Zoned/Framed 的方向成立。仍为 v0.1，待第三轮
+  或玩家确认。
 
 ## 参考
 

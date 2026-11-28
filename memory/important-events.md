@@ -50,3 +50,5 @@
 - 首轮观察：Zoned/Framed 结构最清楚；Gradient 方向明确但底部 diorite 斑点偏重；
   Organic 斑块自然、无孤立单块；Uniform 仅基线。
 - Skill 仍为 v0.1，待重复验证后再升级。
+- 第二轮：17×9 大墙重做；Zoned/Framed 改善；Gradient 仍斑驳、Organic 仍偏淡；
+  尺寸不是唯一问题，diorite 纹理/斑块尺度是关键。
