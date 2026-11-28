@@ -26,7 +26,7 @@ description: Communicate and collaborate with human players in Minecraft using i
 ## 协作与边界
 
 - 不抢玩家的屏幕/菜单；玩家接手操作时停止控制。
-- 不破坏玩家正在使用/刚建好的东西；玩家在旁边建造时不要动他的方块。
+- 不破坏玩家正在使用/刚建好的东西；玩家在旁边建造时不要动对方的方块。
 - 分享坐标、计划、材料需求；不要刷屏（批量命令关 feedback，先读方块再 setblock）。
 - 玩家给反馈时先分析原因，再小步修改；不要辩解或忽略。
 - 不泄露 API Key、Token、服务器地址/密码等敏感信息（聊天/仓库都不行）。
