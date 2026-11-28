@@ -12,7 +12,9 @@ GitHub 仓库名为 Agent-Craft，README 标题需要对齐。
 - README/CHANGELOG 更新；`.gitignore` 增加 `archive/` 防护；README 标题
   改为 Agent-Craft，并注明本地 checkout 路径。
 
-**Git**：本地 commit；无 remote/push。远端与认证待用户确认。
+**Git**：本地 commit；origin 已配置为
+`https://github.com/LongMaxSilver6247/Agent-Craft.git`，尚未 push；
+GitHub 认证待用户确认。
 
 ## 2026-11-28 — v0.1.0 仓库结构初始化
 
