@@ -1,0 +1,20 @@
+# Secrets / credentials
+.env
+.env.*
+*.key
+*.pem
+*.token
+credentials*
+secrets*
+*password*
+
+# Server-local data
+server.properties
+ops.json
+whitelist.json
+banned-*.json
+
+# Logs / OS junk
+*.log
+.DS_Store
+Thumbs.db
