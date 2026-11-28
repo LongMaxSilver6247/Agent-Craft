@@ -4,7 +4,7 @@
 （GitHub：`LongMaxSilver6247/Agent-Craft`；本地 checkout：`D:\AgentCraft\Minecraft-Agent`。）
 
 环境：Minecraft 26.3（Fabric / modded）、JsMacros Reloaded 2.2.1、Minecraft MCP 0.5.0、Baritone。
-控制对象：游戏内角色 **OliviaLin**；人类玩家/委托人：**LongMaxSilver**。
+
 
 ## 目录结构
 
