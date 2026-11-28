@@ -60,9 +60,24 @@ Agent-Craft/
 1. 一次偶然成功不能直接变成通用技能；先在 experiences 记录，重复验证后再提炼到 skills。
 2. 失败经验也要记录，尤其是**失败原因和修复方法**。
 3. 修改 Skill 时保留原有有效知识，增量更新；不要每次总结都重写整个文件。
-4. 每次 Commit 写清楚修改原因；初期本地自动 Commit，**Push 到 GitHub 前由用户确认**。
-5. 不允许把 API Key、Token、服务器地址/密码等敏感信息提交到仓库。
-6. 知识文件标注验证日期；不确定的写“待验证”，不要当成定论。
+4. 每次 Commit 写清楚修改原因，使用简洁前缀（docs / feat / fix / memory / knowledge）。
+   示例：`docs: add medieval architecture knowledge`、`feat: improve building skill`、
+   `fix: correct roof construction guidance`、`memory: record village exploration`、
+   `knowledge: add block gradient palette`。
+5. 初期本地自动 Commit；**Push 前必须向用户展示修改摘要和 commit 内容，
+   得到确认后才 push**。
+6. 不允许 force push、删除远程仓库或重写 Git 历史。
+7. 不提交 API Key、Token、密码、SSH 私钥、个人/玩家隐私、Minecraft 世界存档、
+   大型无关文件、含认证凭据的配置文件。
+8. 知识文件标注验证日期；不确定的写“待验证”，不要当成定论。
+
+## Git 远程 / Push
+
+- 远端：`origin` = `https://github.com/LongMaxSilver6247/Agent-Craft.git`。
+- 认证由 Git Credential Manager / GitHub 流程完成；**不要把密码或 Token 发给 agent，
+  也不要写进仓库**。
+- Push 前：`git status` → `git diff` → 敏感信息检查 → 向用户展示 commit 摘要 → 用户确认。
+- 只推 `main`；不使用 `--force`；不删除远程仓库/不重写历史。
 
 ## 开始一次游戏时
 
@@ -74,16 +89,24 @@ Agent-Craft/
    - 社交：`skills/minecraft-social` + `knowledge/game-mechanics/client-gui-chat.md`
 3. 游戏内沟通用 `Chat.say`；停止操作前先在游戏里告诉玩家。
 
-## 结束一次游戏时
+## 每次游戏结束后
 
-1. 写 `experiences/YYYY/MM-DD.md`：做了什么/问题/失败原因与修复/结果/下一步。
-2. 只有稳定结论才升级到 `skills/` 或 `knowledge/`，并保留原有内容。
-3. 更新 `memory/important-events.md`（如有重要事件）。
-4. 更新 `CHANGELOG.md`，然后本地 Commit（Push 前确认）。
+1. 整理本次经历，更新 `experiences/YYYY/MM-DD.md`。
+2. 提取值得长期保留的知识，判断是否更新 `knowledge/`。
+3. 判断是否有新的可复用技能；只有经过分析、重复验证的才更新 `skills/`。
+4. 发现旧知识有错误 → 修正，并在 CHANGELOG 说明原因。
+5. 更新 `CHANGELOG.md`。
+6. `git status` + `git diff` 检查修改。
+7. 确认没有敏感信息后 Commit（写原因）。
+8. 向用户汇报：① 新增经历 ② Knowledge 更新 ③ Skills 更新 ④ 旧知识修正
+   ⑤ Commit ⑥ GitHub 同步状态。
 
 ## 安全与边界
 
-- 不提交敏感信息；`.gitignore` 已排除常见密钥文件。
+- **绝不上传**：API Key、Token、密码、SSH 私钥、个人隐私、未经允许的玩家隐私、
+  Minecraft 世界存档、大型无关文件、含认证凭据的配置文件。
+- `.gitignore` 已排除常见密钥/凭据文件；`archive/` 是本地历史归档，绝不提交。
+- 不要因为文件在仓库目录里就默认它可以上传；Commit 前逐个检查。
 - 不破坏玩家正在使用/刚刚建好的东西；重大改动先沟通。
 - 玩家接手操作时停止控制，不抢屏幕/菜单。
 - 不擅自用作弊命令改世界，除非玩家明确授权。
