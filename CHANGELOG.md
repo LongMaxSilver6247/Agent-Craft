@@ -1,5 +1,20 @@
 # CHANGELOG
 
+## 2026-11-28 — 晚场：三栋 palette 练习小屋
+
+**原因**：玩家反馈酒馆墙面混色仍不理想，建议在新建建筑上多练 block palette。
+
+**变更**：
+- 在酒馆东边（x130..166, z30..38）新建三栋 9×9 小屋：冷白灰泥、
+  暖白陶瓦、石屋；石路、路灯、花盆；765 条命令，关键方块验证通过。
+- `experiences/2026/11-28.md` 增加晚场记录；
+  `knowledge/block-palette/color-theory.md` 与 `gradients.md` 增加三栋对照；
+  `memory/important-events.md` 记录本次练习。
+- 没有更新 Skill：palette 对照只实践了一次，先留在 knowledge/experiences，
+  待重复验证后再提炼。
+
+**Git**：本地 commit；未 push（等玩家确认）。
+
 ## 2026-11-28 — 记录 GitHub 仓库管理流程
 
 **原因**：用户给出 GitHub 仓库与维护规则；把规则写进 README，确保后续会话

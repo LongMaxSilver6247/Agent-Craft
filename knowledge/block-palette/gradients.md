@@ -63,6 +63,23 @@ polished_diorite 22（9.6%）、diorite 2（0.9%），总变体 23%。远看仍�
 4. 关闭 `send_command_feedback`，分批发送，结束恢复。
 5. 截图正面/侧面；检查总变体是否在 20–30%、主色是否仍占主导。
 
+## 三栋 9×9 小屋实测（2026-11-28 晚场）
+
+- 同一结构、只换墙面，用来校准渐变比例：
+  - A 冷白：white_concrete 主色 + calcite / polished_diorite / diorite；
+    y=-31/-30/-29 变体约 40/26/16%；山墙 20–25%。远看白墙成立，灰白旧痕
+    集中在底部/接缝；暗色木框会显著减少白面。
+  - B 暖白：white_terracotta 主色 + light_gray_terracotta / gray_terracotta；
+    底层约 28%、中层 20%、上层 13%；只用一个陶瓦家族。暖色和 A 区分明显；
+    light gray terracotta 明度跳，集中在底部/边缘。
+  - C 石：stone bricks / cobblestone / andesite / mossy / cracked /
+    polished_andesite；底部 cobble+mossy，顶部 stone bricks+andesite；
+    5–6 色仍像一个家族。
+- 结论：结构一致时 palette 差异最直观；同一栋只用一个家族；主色 65–80%，
+  变体 20–30%；暗色框架是线不是面。
+- 这三栋是“palette 对照实验”，不是通用技能；稳定做法先留在
+  knowledge/experiences，重复验证后再考虑写进 Skill。
+
 ## 来源
 
 - https://minecraft.pl/poradniki/budowanie-poradniki/gradientowe-sciany

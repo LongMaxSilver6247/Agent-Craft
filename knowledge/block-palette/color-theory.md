@@ -71,6 +71,23 @@
 - 忽略光照 → 白天好看，夜晚/阴影里脏。
 - 好 palette 也救不了一面完全平的墙——要加凹凸/屋檐/装饰。
 
+## 2026-11-28 三栋 9×9 小屋对照（实操）
+
+在同一片空地上并排建三栋同样结构（9×9、坡屋顶、门/窗/山墙相同）的小屋，
+只换墙面 palette，直接比较：
+
+| 小屋 | 墙面 | 比例/做法 | 结果 |
+|---|---|---|---|
+| A 冷白灰泥 | white_concrete / calcite / polished_diorite / diorite | 行 -31/-30/-29 约 40%/26%/16% 变体；山墙 20–25% | 远看仍是白墙，近看有灰白旧痕；暗色木框会吃掉不少白面 |
+| B 暖白灰泥 | white_terracotta / light_gray_terracotta / gray_terracotta | 底层约 28%、中层 20%、上层 13%；只用陶瓦家族 | 暖奶油色，与 A 的冷白区分明显；light gray 明度跳，放在底部/边缘 |
+| C 石屋 | stone_bricks / cobblestone / andesite / mossy / cracked / polished_andesite | 底部 cobble+mossy，往上 stone bricks+andesite；5–6 色 | 整体像一个石系，纹理有层次；底部湿、顶部干净 |
+
+- 结构相同、只换 palette 时，差异最直观；这是练 block palette 的好办法。
+- 同一栋只用一种家族：A 冷白矿物系；B 暖陶瓦系；C 石系；没有跨家族混色。
+- 主色仍占 65–80%；变体 20–30%；暗色木框是“线”，不要把白墙切得太碎
+  （A/B 山墙中央立木+横梁让白面偏小，下次可减梁/加白山墙面积）。
+- 门前路同系 palette：stone bricks 65% / cobblestone 20% / andesite 10% / gravel 5%。
+
 ## 来源
 
 - https://minecraft.pl/en/guides/building-guides/block-palette
