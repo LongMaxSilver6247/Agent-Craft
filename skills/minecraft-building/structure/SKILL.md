@@ -220,6 +220,21 @@ description: Design building massing, proportion and scale, structural hierarchy
   - 限制：9 宽 × 16 高偏高；山墙/烟囱可细化；内饰仅基础。
   - 教训：**先完成草模/样板，再开新建筑**（此前先建 70×70 是跳步）。
 
+- 2026-11-29：**30×30 石木庄园（Zach Nagel 流程应用）**
+  （x=400..428, z=20..48；1310 条命令）
+  - Site/Program/Plan：主楼 29×15（3 层，墙 15+屋顶 8=23）+ 两翼 8×14
+    （10+5=15）+ 门廊 7×4 两层阳台 + 前院 13×14；中央烟囱核心；
+    一层大厅/西厨/东书房，二层卧室/卫生间。
+  - 结构：主楼屋顶脊线沿 x、跨 15 短边；两翼跨 8；门廊自承重；
+    窗对齐 + 过梁；楼板/梁；服务梯井；中央烟囱。
+  - 材质：一层 A 石材（blackstone 2–3% 底部 → deepslate → cobblestone →
+    andesite → stone_bricks；苔藓底部）；上层冷白 + calcite/polished
+    （无浅灰陶瓦）；dark oak 框；deepslate 屋顶。
+  - 结果：程序/体块/屋顶/材质方向成立；主楼屋顶从低正面被两翼部分遮挡；
+    两翼外观偏对称；内饰只有楼板/梯井/烟囱；主楼梯未做。
+  - 下一步：内饰专题；两翼按 program 差异化；主楼梯/隔墙；
+    截图 `screenshots/2026-11-29-manor-30/`。
+
 ## 参考
 
 - AdieCraft, "How to be a Better Minecraft Builder - FULL MOVIE Edition",
