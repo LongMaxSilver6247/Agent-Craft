@@ -116,6 +116,8 @@ description: Choose block palettes by hue/value/saturation and shade walls with 
   - 首轮结论：选块（明度阶梯）优先于放置技巧；Shading 对“同色系、
     明度差足够”的 palette 有效；Organic 需要更大的暗核。仍为 v0.1，
     待第二轮/完整建筑验证。
+  - 玩家反馈（2026-11-29）：S1/S2/S3 都造得不错；暂不建房子，先补结构设计、
+    内饰设计等，一步一步来。本轮只证明“方向可行”，仍需更多验证。
 
 ## 参考
 
