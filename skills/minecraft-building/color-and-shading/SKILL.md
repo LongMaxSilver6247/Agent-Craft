@@ -5,10 +5,10 @@ description: Choose block palettes by hue/value/saturation and shade walls with 
 
 # Color & Shading
 
-> 状态：v0.1（2026-11-29 建立，来源 Snarple 的两个视频 + 本服测试需求）。
-> 玩家要求先把总结写入 `skills/`，但规则尚未在完整建筑上重复验证；
-> 先用于样板，验证后增量升级。配套 `../material-distribution/SKILL.md`
-> （材料分区）与 `knowledge/block-palette/`（配色资料）。
+> 状态：v0.2（2026-11-29，玩家认可 A 墙；已用于 9×9 小屋外墙）。
+> 来源 Snarple 的两个视频 + 本服测试；核心方法见“墙面 Shading 工作法”。
+> 配套 `../material-distribution/SKILL.md`（材料分区）与
+> `knowledge/block-palette/`（配色资料）。
 
 ## 何时使用
 
@@ -77,6 +77,25 @@ description: Choose block palettes by hue/value/saturation and shade walls with 
 - 同时 tint/shade：把两端都提亮或压暗，让它们靠近。
 - 找“同明度、同饱和度、色相居中”的中间块；不要用一个很灰/很脏的块过渡。
 
+## 墙面 Shading 工作法（2026-11-29 玩家认可 A，v0.2）
+
+玩家在 4 面 17×9 样板中选中 A（石砖 + 底部苔藓/黑石）。以后做非白墙默认用这套：
+
+1. **选块**：3–4 个同色系、明度步均匀的块；可选 1 个更深的 accent
+   （A 用 `blackstone`，只在底部转暗处）。
+2. **定场**：先定一个连续明暗场（圆形光斑 / 对角 / 泪滴 / 方形）；
+   不要逐格按概率换块。
+3. **分层**：阈值切 3–4 层；主色 50–65%，辅助 ~30%，暗部/侵蚀 ~10%。
+4. **过渡**：层内不随机；只在层边界 ±2–3 格内混相邻两色（3×3 粗簇）。
+5. **侵蚀**：苔藓/黑石/深色只放底部、边缘、接缝；苔藓 <8%；黑石只在
+   底部暗带，不跑到顶部。
+6. **深度**：墙就是墙，不加画框；需要 1 格凸出檐口/勒脚时再另做。
+7. **检查**：远/中/近各看一次；远看像迷彩/随机斑块 = 场或噪声错了，
+   先重做场，不要加更多块。
+
+**已验证盘（A 石砖）**：stone_bricks 54%、andesite 22%、cobblestone 7%、
+deepslate 10%、mossy_stone_bricks 7%，底部 blackstone 5%（只在底部 2 行）。
+
 ## 施工流程
 
 1. 先用 9×5 / 17×9 样板验证，不直接上整栋。
@@ -133,6 +152,16 @@ description: Choose block palettes by hue/value/saturation and shade walls with 
   - 规则：主色连续；辅助色成簇；裂缝/苔藓只在底部/接缝/边缘；特征簇固定
     形状；1 格凸出边框做深度。**禁止逐格按概率随机替换。**
   - 玩家反馈待定；C/D 可能需调整主色比例/对比。
+
+- 2026-11-29：**第三组 4 面墙（最终）**，玩家认可 A 最好：
+  - A 石砖：stone_bricks 54% / andesite 22% / cobblestone 7% / deepslate 10% /
+    mossy 7%；底部 blackstone 5%（玩家建议并认可）。
+  - B 原石：cobblestone 67% / stone 19% / cobbled_deepslate 7% / mossy 7%。
+  - C 砂岩：smooth_sandstone 57% / cut 37% / sandstone 6.5%。
+  - D 红砖：mud_bricks 46% / bricks 43% / packed_mud 11%。
+  - 方法：连续明暗场 + 层内不随机 + 只在边界 3×3 过渡；去掉画框/黑色裂缝条。
+  - 应用：9×9 小屋外墙 white_concrete 全部替换为 A 石材法（109 条命令），
+    深色木框/玻璃/屋顶保留；黑石在底部暗带，苔藓在底部边缘。
 
 ## 参考
 

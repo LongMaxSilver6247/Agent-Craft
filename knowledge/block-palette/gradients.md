@@ -104,6 +104,16 @@ polished_diorite 22（9.6%）、diorite 2（0.9%），总变体 23%。远看仍�
 white_concrete / polished_diorite / smooth_stone / light_gray_concrete，
 用对角重叠层代替整行色带；暗层面积 <10–15%。
 
+## 连续 Shading 墙面法（2026-11-29，玩家认可 A）
+
+- 墙面不是“概率撒块”；先定一个连续明暗场（圆形/对角/泪滴/方形）。
+- 3–4 个同色系、明度步均匀的块；主色 50–65%，辅助 ~30%，暗部 ~10%。
+- 层内不随机；只在层边界 2–3 格混相邻两色（3×3 粗簇）。
+- 苔藓/黑石只放底部/边缘/接缝；苔藓 <8%；黑石只在底部暗带。
+- A 石砖盘：stone_bricks 54%、andesite 22%、cobblestone 7%、deepslate 10%、
+  mossy_stone_bricks 7%，底部 blackstone 5%。
+- 玩家反馈：A 最好；底部黑石加深转暗处。
+
 ## 来源
 
 - https://www.youtube.com/watch?v=jrCNMHACGik （Snarple 色彩理论，2026-11-29）

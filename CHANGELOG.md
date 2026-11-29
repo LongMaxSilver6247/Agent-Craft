@@ -1,5 +1,23 @@
 # CHANGELOG
 
+## 2026-11-29 — 墙面 Shading 法通过 + 小屋石材外墙
+
+**原因**：玩家反馈前两版墙像随机撒块；重读字幕、改为连续明暗场后，
+玩家认可 4 面墙，A（石砖）最好，并建议底部加 blackstone。
+
+**变更 / 结果**：
+- 4 面墙最终版：A 石砖 54/22/7/10 + moss 7 + blackstone 5；
+  B 原石 67/19/7 + moss 7；C 砂岩 57/37/6.5；D 红砖 46/43/11。
+- 方法：连续明暗场；层内不随机；只在层边界 3×3 过渡；去画框/裂缝条。
+- 9×9 小屋外墙 white_concrete 全部替换为 A 石材法（109 条命令），
+  深色木框/玻璃/屋顶保留。
+- Skill 升级 v0.2；knowledge/gradients、experiences、memory 记录。
+- 截图：`screenshots/2026-11-29-wall-samples-3/`、
+  `screenshots/2026-11-29-small-house-stone/`。
+- 未 push（等玩家确认）。
+
+**Git**：本地 commit；未 push。
+
 ## 2026-11-29 — 第二组墙面：4 种非白 palette（结构化）
 
 **原因**：玩家指出小屋白墙像随机撒块，忘了前两个视频的 Color/Shading；
