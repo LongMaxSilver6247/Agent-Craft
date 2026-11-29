@@ -25,6 +25,7 @@ description: Design and build structures in Minecraft (survival or creative/comm
    - `knowledge/block-palette/gradients.md`
    - `material-distribution/SKILL.md`（材料如何放置/分区）
    - `color-and-shading/SKILL.md`（颜色选择 + Shading；墙面斑驳时优先看）
+   - `structure/SKILL.md`（Massing / 比例 / 结构层级 / 立面 / 平面 / 构图 / 屋顶 / 深度）
 3. 现场观察：地面高度、水、坡度、已有建筑/玩家方块；**不要覆盖玩家正在用的东西**。
 4. 写设计（可写入 experiences 或临时设计文件）：
    - 平面尺寸、朝向、层高、开间、屋顶类型/坡度、门窗位置
@@ -69,6 +70,7 @@ description: Design and build structures in Minecraft (survival or creative/comm
 | 墙面发黑、像木屋 | 给每扇窗加通高立木 | 撤掉大部分立木，只留转角斜撑/门窗框 |
 | 做旧突兀 | 跨材质家族混色、替换 >30% | 同色系 3–5 色、20–30%、70/30→50/50→30/70 抖动 |
 | 渐变斑驳/像迷彩 | 整行色带 + 突兀的深色块 | `color-and-shading`：层叠 shading，删掉破坏一致性的块 |
+| 像一个盒子/结构不成立 | 没有 massing/结构层级 | `structure`：先羊毛草模 + 结构层级 + 屋顶梁 |
 | 命令刷屏 | gamerule 旧名 / setblock no-op | 用 `send_command_feedback`；先读方块再发 |
 | 方块读不到 | 区块未加载 | `/tp` 靠近后再验证 |
 | 椅子背对桌子 | 楼梯 `facing` 理解反了 | `facing` = 椅背方向，人朝反向坐 |
@@ -82,4 +84,5 @@ description: Design and build structures in Minecraft (survival or creative/comm
 - `knowledge/block-palette/gradients.md`
 - `material-distribution/SKILL.md`（Primary/Secondary/Accent 与区域分布）
 - `color-and-shading/SKILL.md`（Hue/Value/Saturation、七对比、Shading 法）
+- `structure/SKILL.md`（Massing、比例、结构层级、立面、平面、构图、屋顶、深度）
 - `knowledge/game-mechanics/commands.md`

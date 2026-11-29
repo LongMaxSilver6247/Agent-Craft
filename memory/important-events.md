@@ -62,3 +62,12 @@
   新 palette + 污渍。新 palette + shading 明显比旧 Gradient 平滑；
   旧 palette 缺明度差，救不了；污渍仍偏淡，需要更大暗核。
 - 教训：S3 先 fill 白底再 setblock 同色，101 条 no-op 红字；以后先读方块。
+
+## 2026-11-29 — 结构设计 Skill（AdieCraft 全流程）
+
+- 学习 AdieCraft 83 分钟建筑全流程，提取 8 主题：Massing、比例尺度、
+  结构层级、立面、平面、构图、屋顶、深度。
+- 新建 `skills/minecraft-building/structure/SKILL.md`（v0.1）。
+- 关键规则：先羊毛体块草模；奇数面宽；屋脊梁从顶向下；接屋顶做泛水；
+  观看距离决定细节；深度靠 1 格凹凸/颜色假阴影。
+- 视频未覆盖内饰；下一步做 Massing 草模/Facade/Roof 样板。

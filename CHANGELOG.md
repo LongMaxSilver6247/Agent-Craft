@@ -1,5 +1,20 @@
 # CHANGELOG
 
+## 2026-11-29 — Structure & Composition Skill（AdieCraft 全流程）
+
+**原因**：玩家指定 AdieCraft《How to be a Better Minecraft Builder - FULL MOVIE
+Edition》，要求重点提取 Massing / Proportion & Scale / Structural Hierarchy /
+Facade Design / Spatial Planning / Composition / Roof Design /
+Architectural Depth 八个主题。
+
+**变更**：
+- 新建 `skills/minecraft-building/structure/SKILL.md`（v0.1），按 8 主题整理
+  视频规则 + 本服已验证结构规则，含 10 步流程、失败表、验证协议。
+- 主 building SKILL 引用；README 结构更新；experiences 记录学习。
+- 未建样板、未 push。
+
+**Git**：本地 commit；未 push。
+
 ## 2026-11-29 — Color & Shading Skill + 3 块样板验证
 
 **原因**：玩家要求把视频学习总结成 Skill 并真正写入 `skills/`，然后记录并开样板验证。

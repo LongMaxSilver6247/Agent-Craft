@@ -17,7 +17,8 @@ Agent-Craft/
 │   ├── minecraft-building/
 │   │   ├── SKILL.md
 │   │   ├── material-distribution/SKILL.md
-│   │   └── color-and-shading/SKILL.md
+│   │   ├── color-and-shading/SKILL.md
+│   │   └── structure/SKILL.md
 │   ├── minecraft-exploration/SKILL.md
 │   ├── minecraft-survival/SKILL.md
 │   └── minecraft-social/SKILL.md
