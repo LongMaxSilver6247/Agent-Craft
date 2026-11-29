@@ -71,6 +71,7 @@ description: Design and build structures in Minecraft (survival or creative/comm
 | 做旧突兀 | 跨材质家族混色、替换 >30% | 同色系 3–5 色、20–30%、70/30→50/50→30/70 抖动 |
 | 渐变斑驳/像迷彩 | 整行色带 + 突兀的深色块 | `color-and-shading`：层叠 shading，删掉破坏一致性的块 |
 | 像一个盒子/结构不成立 | 没有 massing/结构层级 | `structure`：先羊毛草模 + 结构层级 + 屋顶梁 |
+| 草模/样板没做完就开新建筑 | 跳步 | 先收尾当前阶段，再做下一个；大建筑不能代替小样板 |
 | 命令刷屏 | gamerule 旧名 / setblock no-op | 用 `send_command_feedback`；先读方块再发 |
 | 方块读不到 | 区块未加载 | `/tp` 靠近后再验证 |
 | 椅子背对桌子 | 楼梯 `facing` 理解反了 | `facing` = 椅背方向，人朝反向坐 |
