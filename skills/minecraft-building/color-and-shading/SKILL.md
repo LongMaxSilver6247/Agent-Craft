@@ -1,0 +1,129 @@
+---
+name: minecraft-building-color-and-shading
+description: Choose block palettes by hue/value/saturation and shade walls with overlapping color layers instead of scattering blocks; use when a wall looks mottled, flat, or randomly textured.
+---
+
+# Color & Shading
+
+> 状态：v0.1（2026-11-29 建立，来源 Snarple 的两个视频 + 本服测试需求）。
+> 玩家要求先把总结写入 `skills/`，但规则尚未在完整建筑上重复验证；
+> 先用于样板，验证后增量升级。配套 `../material-distribution/SKILL.md`
+> （材料分区）与 `knowledge/block-palette/`（配色资料）。
+
+## 何时使用
+
+- 选 palette、做墙面渐变/做旧；白墙发灰、渐变斑驳、Organic 像随机斑块。
+- 材料分区（哪里放什么角色）先看 `material-distribution`；本 Skill 解决
+  “用什么颜色、怎么过渡、怎么铺”。
+
+## 核心认知
+
+- Minecraft 最终是屏幕上的 RGB 像素：按 **RGB 加色模型**思考，
+  不使用画家的 RYB 思维。RGB 互补对是红-青、绿-品红、蓝-黄。
+- 每个颜色拆成 **Hue 色相 / Value 明度 / Saturation 饱和度**；
+  白、灰、黑是无彩色（achromatic），没有色相，只能靠明度/饱和度/面积对比。
+- **Texturing = Coloring**：建筑尺度上，方块的纹理在远处消失，只剩颜色。
+  不要把方块当“材质”用，要把方块当颜色用；远处只看平均色。
+- 对比决定可读性：Itten 七对比（色相、明暗、冷暖、互补、同时对比、
+  饱和度、面积比例）+ color context（相邻颜色会改变观感）。
+- 调色板好看 ≠ 放进建筑好看；必须在现场、按实际面积和邻居检查。
+
+## 选 Palette
+
+1. 先定配色方案：互补 / 分裂互补 / 三角 / 邻近 / 四角（双互补）/
+   五角 / 多色 / 单色；另加灰度与冷暖。无彩色墙不要硬套色相方案。
+2. 选 3–5 个方块，覆盖：主色、深色辅助、纹理/层次、边框/细节、
+   一个暖色点缀（<10%）。
+3. 按 **hue → value → saturation** 排序（取色器或可靠色值）；检查：
+   - 相邻块的明度步是否均匀？
+   - 中间块是否与两端同色相、同饱和度、明度居中？
+   - 是否有“破坏一致性”的块（纹理/饱和度突变）？有就删掉，
+     不要靠多放来救。
+4. 同一栋只用一个材质家族；白墙不要跨冷暖家族混。
+
+## 七对比检查（建造后）
+
+- 色相：远看是否能区分主色/点缀？
+- 明暗：有没有足够的 value 差？白墙 + 白灰容易糊。
+- 冷暖：冷白墙是否有 <10% 暖色点缀？
+- 互补：点缀是否与主色形成有意对比？
+- 同时对比：灰色在旁边有颜色时会偏色；现场看，不要只看色板。
+- 饱和度：纹理/斑点块是否在抢主体？
+- 面积比例：小面积高饱和才跳；大面积高饱和会吵。
+
+## Shading（本 Skill 的关键方法）
+
+不要整行/整圈铺单一颜色；用“层叠 + 重叠”的 shading：
+
+1. 定方向：上→下、对角、中心→外、局部污渍；允许斜向/不规则。
+2. 定 3–4 个明度停点（L0 最亮 → L3 最暗），**暗层面积更小**。
+3. 每个停点不是一条硬线：在边界 2–3 格宽的范围里混入相邻两个值。
+4. 每层内部再混 1–2 个相邻明度的块，比例约 15–25%，不要均匀撒。
+5. 形状可以不规则（圆、泪滴、方形），但必须连续、成簇；
+   不允许孤立单块。
+6. 退远看整体：远处只读平均色；如果远看糊成一片或像迷彩，
+   删块/调面积，不要继续加块。
+
+### 两种常用场
+
+- **Directional shading（墙面色带）**：例如左上亮、右下暗；用
+  `f = a*x + b*y` 定义明度场，按阈值分层，边界加 2–3 格抖动。
+- **Stain shading（Organic 污渍）**：以底部/墙角/檐下为锚点，定义
+  椭圆/泪滴距离场；外圈 L1（晕）、中圈 L2、核心 L3；核心最小、最暗；
+  边界不规则、与白墙重叠。
+
+### 颜色过渡的两条路
+
+- 同时 tint/shade：把两端都提亮或压暗，让它们靠近。
+- 找“同明度、同饱和度、色相居中”的中间块；不要用一个很灰/很脏的块过渡。
+
+## 施工流程
+
+1. 先用 9×5 / 17×9 样板验证，不直接上整栋。
+2. 写出每个停点的方块与比例（例如 L0 55%、L1 25%、L2 15%、L3 5%）。
+3. 生成目标方块表；只对与当前不同的格子发 `setblock`（避免 no-op）。
+4. 关 `send_command_feedback`，分批发送，结束恢复。
+5. 近景 + 远景截图；远景必须能看到整体色块关系。
+6. 记录：哪些块被删/加、边界宽度、比例；有效后再升级。
+
+## 验证协议
+
+同一面墙尺寸、同一套 palette，做 A/B：
+
+- A：旧法（整行色带 / 随机斑块）。
+- B：Shading 法（重叠层 / 污渍场）。
+
+只改变“放置方式”，不改变尺寸与方块。如果同时换 palette，再做一组 C，
+隔离“技术”和“选块”两个因素。观察：远看主体是否连续、边界是否自然、
+暗块是否过重、是否有孤立单块。
+
+## 验证记录
+
+- 2026-11-29：建立 v0.1；首轮 17×9 样板（x=215/236/257, z=52）：
+  - **S1 旧 palette + 对角 Shading**（white_concrete / calcite /
+    polished_diorite / diorite）：白 51%、calcite 33%、polished 9%、
+    diorite 7%。白→calcite 明度差太小，整体仍像“白墙 + 脏角”；
+    diorite 纹理跳。结论：**palette 本身缺明度差时，shading 救不了**。
+  - **S2 新 palette + 对角 Shading**（white_concrete / polished_diorite /
+    smooth_stone / light_gray_concrete）：白 59%、polished 28%、
+    smooth 9%、light gray 4%。明度阶梯清楚，底部暗角平滑，远看比旧
+    Gradient 明显干净；少量 2×2 浅灰斑块仍偏孤立，下一步减少层内抖动。
+  - **S3 新 palette + 污渍 Shading**：白 66%、calcite 17%、polished 15%、
+    smooth 3%。底部大湿斑 + 右上雨痕 + 中下小斑，比旧 Organic 有层次；
+    但核心只有 3 格 smooth_stone，仍偏淡，下一步加大核心/提高对比。
+  - 施工失误：S3 先 `fill` 白底再对白色格 `setblock`，产生 101 条 no-op
+    红字；下次先读 `World.getBlock`，或跳过与底色相同的格。
+  - 首轮结论：选块（明度阶梯）优先于放置技巧；Shading 对“同色系、
+    明度差足够”的 palette 有效；Organic 需要更大的暗核。仍为 v0.1，
+    待第二轮/完整建筑验证。
+
+## 参考
+
+- Snarple, "Minecraft Color Theory Explained (Beginners Guide)",
+  https://www.youtube.com/watch?v=jrCNMHACGik （字幕转写 2026-11-29）
+- Snarple, "The #1 Trick to Build Better in Minecraft",
+  https://www.youtube.com/watch?v=lp6Wj2E4khs （字幕转写 2026-11-29）
+- `knowledge/block-palette/color-theory.md`
+- `knowledge/block-palette/gradients.md`
+- `../material-distribution/SKILL.md`
+- `../SKILL.md`

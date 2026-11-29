@@ -88,6 +88,30 @@
   （A/B 山墙中央立木+横梁让白面偏小，下次可减梁/加白山墙面积）。
 - 门前路同系 palette：stone bricks 65% / cobblestone 20% / andesite 10% / gravel 5%。
 
+## 2026-11-29 Snarple 视频笔记（待验证）
+
+来源：Snarple《Minecraft Color Theory Explained (Beginners Guide)》
+（https://www.youtube.com/watch?v=jrCNMHACGik，字幕转写 2026-11-29）。
+以下为视频观点，尚未在本服逐条验证。
+
+- **Minecraft 是屏幕颜色**：方块最终以 RGB 像素显示，应按 RGB 加色模型
+  思考；RGB 互补对是红-青、绿-品红、蓝-黄。RYB 是画家减色模型，
+  CMYK 是印刷减色模型；三者用途不同，不要混用。
+- **Hue / Value / Saturation**：色相是“什么颜色”，明度是亮暗，
+  饱和度是纯度；白、灰、黑是无彩色（achromatic）。
+- **8 种配色方案**：互补、分裂互补、三角、邻近、四角（双互补）、
+  五角、多色、单色；另有灰度与冷暖。
+- **渐变先排序**：用取色器按 hue→value→saturation 排序；缺中间色时找
+  “同明度、同饱和度、色相居中”的块，不要用一个很灰/很脏的块过渡；
+  破坏一致性的块直接删掉，哪怕少一个颜色。
+- **Itten 七对比**：色相、明暗、冷暖、互补、同时对比、饱和度、
+  面积比例（contrast of extension）。
+- **Color context**：同一个颜色换背景会变；调色板好看不代表放进建筑好看。
+- 视频观点：solid palette 约等于 70% 的观感（作者经验，未经本服验证）。
+
+对白/灰墙的启示：无彩色墙没有色相对比，只能靠明度、饱和度、面积对比；
+加 <10% 暖色点缀通常比继续堆灰白块更有效。
+
 ## 来源
 
 - https://minecraft.pl/en/guides/building-guides/block-palette

@@ -52,3 +52,13 @@
 - Skill 仍为 v0.1，待重复验证后再升级。
 - 第二轮：17×9 大墙重做；Zoned/Framed 改善；Gradient 仍斑驳、Organic 仍偏淡；
   尺寸不是唯一问题，diorite 纹理/斑块尺度是关键。
+
+## 2026-11-29 — Color & Shading Skill + 样板验证
+
+- 学习 Snarple 两个视频（颜色理论 + texturing/shading），只看字幕。
+- 新建 `skills/minecraft-building/color-and-shading/SKILL.md`（v0.1），
+  把“选色按 Hue/Value/Saturation + 层叠 Shading”写成可执行流程。
+- 3 块 17×9 样板：旧 palette + shading / 新 palette + shading /
+  新 palette + 污渍。新 palette + shading 明显比旧 Gradient 平滑；
+  旧 palette 缺明度差，救不了；污渍仍偏淡，需要更大暗核。
+- 教训：S3 先 fill 白底再 setblock 同色，101 条 no-op 红字；以后先读方块。

@@ -1,5 +1,26 @@
 # CHANGELOG
 
+## 2026-11-29 — Color & Shading Skill + 3 块样板验证
+
+**原因**：玩家要求把视频学习总结成 Skill 并真正写入 `skills/`，然后记录并开样板验证。
+
+**变更**：
+- 新建 `skills/minecraft-building/color-and-shading/SKILL.md`（v0.1）：
+  RGB/Hue-Value-Saturation；8 种配色方案；Itten 七对比 + color context；
+  Texturing = Coloring；Shading 层叠法（重叠层、每层 2–3 个相邻明度、
+  暗层更小、不允许孤立单块）；验证协议。
+- 主 building Skill、material-distribution、README 增加引用；修正
+  material-distribution 的知识文件相对路径。
+- `knowledge/block-palette/color-theory.md` / `gradients.md` 增加 Snarple
+  视频笔记（标注来源日期、待验证）。
+- 17×9 样板 S1/S2/S3（x=215/236/257, z=52）：
+  S2（新 palette + shading）明显改善；S1 证明旧 palette 缺明度差；
+  S3 比旧 Organic 有层次但仍偏淡。
+- `experiences/2026/11-29.md`、`memory/important-events.md` 记录。
+- 未 push（等玩家确认）。
+
+**Git**：本地 commit；未 push。
+
 ## 2026-11-29 — 材料分布第二轮：17×9 大墙
 
 **原因**：玩家反馈 9×5 测试墙太小，只有 Gradient 勉强，其他不行；要求把墙做大。

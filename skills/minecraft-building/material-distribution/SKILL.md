@@ -6,9 +6,9 @@ description: Distribute Primary/Secondary/Accent materials across building zones
 # Material Distribution
 
 > 状态：v0.1（2026-11-29 建立）。**Color Palette ≠ Color Distribution。**
-> 本 Skill 只解决“材料放在哪里”；选哪些方块见 `../SKILL.md` 与
-> `knowledge/block-palette/`。首轮用 5 面测试墙验证中；只有重复有效的做法
-> 才升级为通用规则。
+> 本 Skill 只解决“材料放在哪里”；选哪些方块见 `../SKILL.md`、
+> `../color-and-shading/SKILL.md` 与 `knowledge/block-palette/`。
+> 首轮用 5 面测试墙验证中；只有重复有效的做法才升级为通用规则。
 
 ## 核心原则
 
@@ -45,6 +45,8 @@ description: Distribute Primary/Secondary/Accent materials across building zones
   70/30→50/50→30/70 抖动；必须有起点、终点、过渡逻辑。
 - **Organic Gradient**：局部聚集（2×2/3×3 斑块），锚定在墙角/底部/檐下/接缝，
   由密到疏过渡；不要单块噪点。
+- 具体铺法（重叠层、每层混 2–3 个相邻明度、暗层更小）见
+  `../color-and-shading/SKILL.md` 的 Shading 部分。
 - 不要只按 HEX 数值排序后随机放置；渐变必须服从结构和观感。
 
 ## 视觉节奏
@@ -139,6 +141,7 @@ description: Distribute Primary/Secondary/Accent materials across building zones
 ## 参考
 
 - `../SKILL.md`（建筑总流程）
-- `../../knowledge/block-palette/color-theory.md`
-- `../../knowledge/block-palette/gradients.md`
-- `../../knowledge/architecture/decoration.md`
+- `../color-and-shading/SKILL.md`（颜色选择 + Shading 铺法）
+- `../../../knowledge/block-palette/color-theory.md`
+- `../../../knowledge/block-palette/gradients.md`
+- `../../../knowledge/architecture/decoration.md`

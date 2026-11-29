@@ -80,8 +80,34 @@ polished_diorite 22（9.6%）、diorite 2（0.9%），总变体 23%。远看仍�
 - 这三栋是“palette 对照实验”，不是通用技能；稳定做法先留在
   knowledge/experiences，重复验证后再考虑写进 Skill。
 
+## Shading 法（2026-11-29，待验证）
+
+来源：Snarple《The #1 Trick to Build Better in Minecraft》
+（https://www.youtube.com/watch?v=lp6Wj2E4khs）与
+《Minecraft Color Theory Explained (Beginners Guide)》，字幕转写 2026-11-29。
+
+- **Texturing = Coloring**：远处方块纹理消失，只剩颜色；建筑尺度上把方块
+  当颜色用，不要当材质用。近看是 cobble、远看只是灰色，就要用其他灰色块
+  给它“上色”。
+- **先 shading 再 texture**：从亮到暗逐层铺，但不要整圈单一颜色；
+  每层混 2–3 个相邻明度，圈与圈重叠、形状不规则，越暗用得越少。
+- 暗层不是一条硬线：边界 2–3 格宽混相邻值；层内再混 15–25% 相邻值。
+- 不要均匀撒；成簇、连续；不允许孤立单块。
+- 远看检查：如果像迷彩/糊成一片，删块或调面积，不要继续加块。
+- 两色过渡：同时 tint/shade，或找“同明度、同饱和度、色相居中”的块。
+
+### 对白色 Gradient 的修正假设（待样板验证）
+
+旧 17×9 Gradient 用 white_concrete / calcite / polished_diorite / diorite
+整行铺；diorite 与 polished_diorite 明度接近但纹理/饱和度跳，是斑驳主因。
+按视频：删掉 diorite，改用明度步更均匀的
+white_concrete / polished_diorite / smooth_stone / light_gray_concrete，
+用对角重叠层代替整行色带；暗层面积 <10–15%。
+
 ## 来源
 
+- https://www.youtube.com/watch?v=jrCNMHACGik （Snarple 色彩理论，2026-11-29）
+- https://www.youtube.com/watch?v=lp6Wj2E4khs （Snarple texturing/shading，2026-11-29）
 - https://minecraft.pl/poradniki/budowanie-poradniki/gradientowe-sciany
 - https://minecraft.pl/poradniki/budowanie-poradniki/teksturowanie-scian
 - https://minecraftgradient.blog/
