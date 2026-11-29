@@ -109,10 +109,14 @@ white_concrete / polished_diorite / smooth_stone / light_gray_concrete，
 - 墙面不是“概率撒块”；先定一个连续明暗场（圆形/对角/泪滴/方形）。
 - 3–4 个同色系、明度步均匀的块；主色 50–65%，辅助 ~30%，暗部 ~10%。
 - 层内不随机；只在层边界 2–3 格混相邻两色（3×3 粗簇）。
-- 苔藓/黑石只放底部/边缘/接缝；苔藓 <8%；黑石只在底部暗带。
-- A 石砖盘：stone_bricks 54%、andesite 22%、cobblestone 7%、deepslate 10%、
-  mossy_stone_bricks 7%，底部 blackstone 5%。
-- 玩家反馈：A 最好；底部黑石加深转暗处。
+- 苔藓/黑石只放底部/边缘/接缝；苔藓 <8%；黑石只在最底部暗带，比例
+  2–3%，小于 deepslate。
+- 深色端顺序：blackstone → deepslate → cobblestone → andesite → stone_bricks。
+- A 石砖盘（玩家修正）：约 stone_bricks 54%、andesite 22%、cobblestone 8%、
+  deepslate 9%、mossy 5%、blackstone 2–3%。
+- 玩家反馈：A 最好；底部黑石加深转暗处；黑石比例要小，deepslate 过渡。
+- **尺度**：小建筑（9×9）变体强度要低，主色 80–90%，浅灰/深色 5–10%；
+  中间暖白小屋的 light gray terracotta 太突兀。强对比留给 30×30 以上。
 
 ## 来源
 

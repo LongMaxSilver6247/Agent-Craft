@@ -1,5 +1,20 @@
 # CHANGELOG
 
+## 2026-11-29 — 墙面/小屋反馈修正（黑石比例、尺度）
+
+**原因**：玩家反馈 A 墙黑石比例应更小，deepslate 要夹在黑石与圆石之间；
+中间 9×9 暖白小屋的浅灰陶瓦明度差太大、太突兀；现有建筑暂不修改。
+
+**变更**：
+- Skill / knowledge：深色端顺序改为 blackstone → deepslate → cobblestone →
+  andesite → stone_bricks；blackstone 2–3%，deepslate 做过渡。
+- 新增“尺度与变体强度”：小建筑主色 80–90%，浅灰/深色 5–10%；
+  强对比留给 30×30 以上。
+- experiences / memory 记录反馈；现有 A 墙/小屋/城堡/三间小屋不修改。
+- 未 push。
+
+**Git**：本地 commit；未 push。
+
 ## 2026-11-29 — 墙面 Shading 法通过 + 小屋石材外墙
 
 **原因**：玩家反馈前两版墙像随机撒块；重读字幕、改为连续明暗场后，

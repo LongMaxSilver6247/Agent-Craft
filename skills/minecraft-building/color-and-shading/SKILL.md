@@ -82,19 +82,30 @@ description: Choose block palettes by hue/value/saturation and shade walls with 
 玩家在 4 面 17×9 样板中选中 A（石砖 + 底部苔藓/黑石）。以后做非白墙默认用这套：
 
 1. **选块**：3–4 个同色系、明度步均匀的块；可选 1 个更深的 accent
-   （A 用 `blackstone`，只在底部转暗处）。
+   （A 用 `blackstone`，比例 2–3%，只在最底部/最暗处；`deepslate` 夹在
+   blackstone 与 cobblestone 之间做过渡）。
 2. **定场**：先定一个连续明暗场（圆形光斑 / 对角 / 泪滴 / 方形）；
    不要逐格按概率换块。
 3. **分层**：阈值切 3–4 层；主色 50–65%，辅助 ~30%，暗部/侵蚀 ~10%。
 4. **过渡**：层内不随机；只在层边界 ±2–3 格内混相邻两色（3×3 粗簇）。
 5. **侵蚀**：苔藓/黑石/深色只放底部、边缘、接缝；苔藓 <8%；黑石只在
-   底部暗带，不跑到顶部。
+   最底部暗带、比例小于 deepslate，不跑到顶部。深色端顺序必须是
+   **blackstone → deepslate → cobblestone → andesite → stone_bricks**。
 6. **深度**：墙就是墙，不加画框；需要 1 格凸出檐口/勒脚时再另做。
 7. **检查**：远/中/近各看一次；远看像迷彩/随机斑块 = 场或噪声错了，
    先重做场，不要加更多块。
 
-**已验证盘（A 石砖）**：stone_bricks 54%、andesite 22%、cobblestone 7%、
-deepslate 10%、mossy_stone_bricks 7%，底部 blackstone 5%（只在底部 2 行）。
+**已验证盘（A 石砖，2026-11-29 玩家修正）**：约 stone_bricks 54%、
+andesite 22%、cobblestone 8%、deepslate 9%、mossy 5%、blackstone 2–3%；
+deepslate 必须夹在 blackstone 与 cobblestone 之间。
+
+### 尺度与变体强度（2026-11-29 玩家反馈）
+
+- 小建筑（9×9 左右）：变体明度差要小；主色保持 80–90%，浅灰/深色只占
+  5–10%，否则会像中间那间暖白小屋——light gray terracotta 太突兀。
+- 中型（30×30）及以上：可以承受更强的明度对比；黑石/深板岩等深色端
+  也只在底部。
+- 强对比是资源，不要在小面积上全用掉。
 
 ## 施工流程
 
@@ -162,6 +173,10 @@ deepslate 10%、mossy_stone_bricks 7%，底部 blackstone 5%（只在底部 2 �
   - 方法：连续明暗场 + 层内不随机 + 只在边界 3×3 过渡；去掉画框/黑色裂缝条。
   - 应用：9×9 小屋外墙 white_concrete 全部替换为 A 石材法（109 条命令），
     深色木框/玻璃/屋顶保留；黑石在底部暗带，苔藓在底部边缘。
+  - 玩家补充（2026-11-29）：blackstone 比例要更小；黑石 → 深板岩 → 圆石 →
+    安山岩 → 石砖的顺序过渡；现有 A 墙/小屋暂不修改。
+  - 小建筑教训：中间 9×9 暖白小屋的 light gray terracotta 明度差太大，
+    显得突兀；小建筑变体强度要降低。
 
 ## 参考
 

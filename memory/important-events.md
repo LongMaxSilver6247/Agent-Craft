@@ -113,3 +113,11 @@
 - 9×9 小屋外墙 white_concrete 全部换成 A 石材法（109 条命令），木框/玻璃/
   屋顶保留；截图 `screenshots/2026-11-29-small-house-stone/`。
 - 未 push。
+
+## 2026-11-29 — 墙面/小屋反馈 + 下一步 30×30
+
+- A 墙黑石比例要更小（2–3%）；blackstone → deepslate → cobblestone →
+  andesite → stone_bricks 的顺序过渡。
+- 中间 9×9 暖白小屋的 light gray terracotta 明度差太大、太突兀；
+  小建筑变体强度要低（主色 80–90%，浅灰/深色 5–10%）。
+- 现有建筑不修改；下一步复习结构设计，做 30×30 中型建筑。
