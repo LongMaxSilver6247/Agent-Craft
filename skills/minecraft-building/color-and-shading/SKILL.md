@@ -119,6 +119,21 @@ description: Choose block palettes by hue/value/saturation and shade walls with 
   - 玩家反馈（2026-11-29）：S1/S2/S3 都造得不错；暂不建房子，先补结构设计、
     内饰设计等，一步一步来。本轮只证明“方向可行”，仍需更多验证。
 
+- 2026-11-29：**第二组非白墙样板**（z=44；x=200/221/242/263；632 条命令）
+  - 玩家指出小屋白墙像“随机撒块”；本轮改用**分区 + 固定特征簇**，
+    不再逐格随机。
+  - A 石砖 + 苔痕：主色 66%；底部苔藓带、两条竖向裂缝、3×2 安山岩簇；
+    顶部干净。
+  - B 原石 + 裂缝：cobblestone 53%，stone_bricks 29%（顶部/边框），
+    中央裂缝，底部苔藓。
+  - C 暖陶瓦：white_terracotta 56% + light_gray 36% + gray 8%；
+    腰线/雨痕/深色基座；主色偏低、边框偏重。
+  - D 深板岩：deepslate_bricks 52% + cobbled 21% + polished 11% +
+    tiles 8% + cracked 8%；顶部/边框磨制，整体偏暗。
+  - 规则：主色连续；辅助色成簇；裂缝/苔藓只在底部/接缝/边缘；特征簇固定
+    形状；1 格凸出边框做深度。**禁止逐格按概率随机替换。**
+  - 玩家反馈待定；C/D 可能需调整主色比例/对比。
+
 ## 参考
 
 - Snarple, "Minecraft Color Theory Explained (Beginners Guide)",
