@@ -1,5 +1,20 @@
 # CHANGELOG
 
+## 2026-11-29 — Massing 草模验证
+
+**原因**：按 structure Skill 的验证协议，先做 9×9 羊毛 Massing 草模。
+
+**变更 / 结果**：
+- 主屋 9×9（白羊毛 8 高墙 + 红羊毛 5 行双坡屋顶，脊线居中）+
+  东侧翼 5×3（浅灰墙 + 橙屋顶）+ 南门廊 3×2（黄柱 + 平顶）；
+  30 条命令，无 no-op。
+- 体块层级、比例（屋顶约 38% 总高）、奇数面宽/屋脊中心成立。
+- 待改进：gable 端头改墙面材质、1 格出檐、Facade/Roof 样板、内饰另做专题。
+- 截图：`D:\AgentCraft\screenshots\2026-11-29-massing\`。
+- 未 push（等玩家看效果后确认）。
+
+**Git**：本地 commit；未 push。
+
 ## 2026-11-29 — Structure & Composition Skill（AdieCraft 全流程）
 
 **原因**：玩家指定 AdieCraft《How to be a Better Minecraft Builder - FULL MOVIE
