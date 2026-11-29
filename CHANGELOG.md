@@ -1,5 +1,19 @@
 # CHANGELOG
 
+## 2026-11-29 — 70×70 城堡庄园
+
+**原因**：玩家要求继续建一个约 70×70、高度不低的中等建筑。
+
+**变更 / 结果**：
+- 建 71×71 城堡庄园：外墙 + 四角塔 + 南门楼 + 中央主楼 25×25
+  （5 层，高 38）+ 两翼 15×27；庭院道路/水井；1826 条命令。
+- 材质：stone bricks + cobble/andesite/mossy 变体；white concrete +
+  calcite/polished；dark oak 木框；deepslate 屋顶；红墙旗/灯笼。
+- 截图：`D:\AgentCraft\screenshots\2026-11-29-castle\`。
+- 未做内饰；未 push（等玩家确认）。
+
+**Git**：本地 commit；未 push。
+
 ## 2026-11-29 — Massing 草模验证
 
 **原因**：按 structure Skill 的验证协议，先做 9×9 羊毛 Massing 草模。
