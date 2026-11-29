@@ -146,3 +146,10 @@
   + 氧化铜锥顶 + 747 片树叶树冠 + 池塘/小路/灯笼；1104 条命令。
 - 主题：wood/copper/leaves/moss/amethyst；避开石+白+deepslate 的中世纪。
 - 截图 `screenshots/2026-11-29-treehouse/`；平台偏大、木屋偏小；未 push。
+
+## 2026-11-29 — 实用 A-frame 木屋（对比）
+
+- 玩家要求 A-frame 木屋与树屋对比。
+- x=487..499,z=23..37 + 门廊；13×15，落地 A-frame 屋顶；玻璃山墙/门廊/
+  石烟囱/阁楼/基础家具；437 条命令。
+- 截图 `screenshots/2026-11-29-aframe/`；屋顶台阶式、阁楼低；未 push。
