@@ -1,5 +1,21 @@
 # CHANGELOG
 
+## 2026-11-29 — 学习 Zach Nagel 建筑师流程（结构补充）
+
+**原因**：玩家提供 Zach Nagel《An Architect's Approach to Minecraft Building》，
+要求看看能否学到结构设计技巧。
+
+**变更**：
+- `structure/SKILL.md` 升 v0.2，增加“建筑师流程补充”（待验证）：
+  Site → Program → Plan；中央核心；避免无意义对称；屋顶跨短边；
+  门窗过梁/对齐；门廊自承重；Dado；檐口过渡；建造年代；楼梯宽度；
+  施工顺序。
+- `knowledge/architecture/roofs.md` 增加屋顶结构要点。
+- `experiences/2026/11-29.md`、`memory/important-events.md` 记录。
+- 用于修正 30×30 方案；未建、未 push。
+
+**Git**：本地 commit；未 push。
+
 ## 2026-11-29 — 墙面/小屋反馈修正（黑石比例、尺度）
 
 **原因**：玩家反馈 A 墙黑石比例应更小，deepslate 要夹在黑石与圆石之间；

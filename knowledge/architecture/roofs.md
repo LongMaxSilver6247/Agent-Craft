@@ -59,6 +59,16 @@
   山墙填白墙 + 中柱；ridge 半砖 + 原木脊梁；烟囱 x=105,z=34 穿出屋面。
 - 9×11 木屋：橡木/白桦楼梯坡屋顶，山墙先建，再沿长轴铺。
 
+## Zach Nagel 建筑师视频（2026-11-29，待验证）
+
+来源：Zach Nagel《An Architect's Approach to Minecraft Building》
+（https://www.youtube.com/watch?v=wbYzxFadirw）。视频观点，未在本服验证。
+
+- 双坡屋顶跨度取**短边**，屋脊沿长边；两端/长墙承重；不要用一根梁跨长边。
+- 门窗洞加过梁，把荷载传到两侧墙；上下窗对齐；窗（轻）与墙（重）交替。
+- 门廊自承重，只支撑自己的屋顶，不承担主屋顶。
+- 檐口可用 1 格出檐 + 檐下渐深色过渡，暗示阴影/出檐。
+
 ## 来源
 
 - https://minecraft.pl/en/guides/building-guides/roofs-guide

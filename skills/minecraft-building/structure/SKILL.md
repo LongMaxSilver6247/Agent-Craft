@@ -5,9 +5,12 @@ description: Design building massing, proportion and scale, structural hierarchy
 
 # Structure & Composition
 
-> 状态：v0.1（2026-11-29 建立）。来源：AdieCraft《How to be a Better Minecraft
-> Builder - FULL MOVIE Edition》（https://www.youtube.com/watch?v=WD7Uw-ktI9E，
-> 字幕转写 2026-11-29）。视频观点 + 本服已验证规则；未在本服验证的标“待验证”。
+> 状态：v0.2（2026-11-29 补充 Zach Nagel 建筑师流程，待验证）。
+> 来源：AdieCraft《How to be a Better Minecraft Builder - FULL MOVIE Edition》
+> （https://www.youtube.com/watch?v=WD7Uw-ktI9E）与 Zach Nagel
+> 《An Architect's Approach to Minecraft Building》
+> （https://www.youtube.com/watch?v=wbYzxFadirw），字幕转写 2026-11-29。
+> 视频观点 + 本服已验证规则；未在本服验证的标“待验证”。
 > 本 Skill 解决“先搭什么、怎么组织体块/结构/立面/空间/屋顶”；
 > 配色见 `../color-and-shading/SKILL.md`，材料分区见
 > `../material-distribution/SKILL.md`。
@@ -136,6 +139,32 @@ description: Design building massing, proportion and scale, structural hierarchy
 - 避免过度：细节太多会像漫画/卡通；中等和远距离最有效；近距离才补微细节。
 - 检查：立面至少有 1 处 1 格凹凸；没有靠加厚墙硬做深度；细节尺度与观看距离
   匹配；远看有层次、近看不杂乱。
+
+## 建筑师流程补充（Zach Nagel，2026-11-29，待验证）
+
+来源：Zach Nagel《An Architect's Approach to Minecraft Building》
+（https://www.youtube.com/watch?v=wbYzxFadirw）。视频观点，未在本服逐条验证。
+
+- **先 Site → Program → Plan，再摆方块**：
+  1. **Site**：朝向/日照/气候/周边/历史背景；先想窗户位置和阴影。
+  2. **Program**：先列功能清单（吃/睡/洗/工作/储物/门廊/庭院/道路），
+     不要先堆方块。
+  3. **Plan**：围绕核心（壁炉/烟囱/楼梯）布置房间；先平面，再立面。
+- **避免无意义的对称**：卫生间/楼梯不需要大窗；窗距按房间功能，
+  不要为了对称硬凑；两侧可以不同。
+- **屋顶跨短边**：双坡屋顶的跨度取建筑短边，屋脊沿长边；两端/长墙承重，
+  不要试图用一根梁跨长边。
+- **门窗过梁/对齐**：承重墙上的门窗洞要有过梁，把荷载传到两侧墙；
+  上下窗尽量对齐；轻（窗）重（墙）交替。
+- **门廊自承重**：门廊只支撑自己的屋顶，不承担主屋顶；与主墙交接但不传主荷载。
+- **Dado（勒脚）**：下段墙用石/不同饰面，上段白墙；先做完整墙，再开窗。
+- **檐口过渡**：不想做整格出檐时，用逐渐变深的颜色暗示出檐/阴影；
+  或做 1 格出檐 + 檐下深色过渡。
+- **建造年代/做旧**：后建的翼/车库变化更少、更干净；老建筑更多苔藓/裂石；
+  用材质变化讲故事。
+- **楼梯宽度**：住宅 1 格够用；庄园主梯 2 格、服务梯 1 格。
+- **施工顺序**：site/program/plan → 完整墙 → 窗/过梁 → 室内隔墙 →
+  门廊 → 屋顶 → 庭院/细节；先结构后装饰。
 
 ## 常见失败与修复
 
