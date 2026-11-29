@@ -17,6 +17,8 @@ description: Design and build structures in Minecraft (survival or creative/comm
 ## 开始前（必须）
 
 1. 确认：风格、用途、尺寸/层数、生存还是创造、是否有命令权限、是否允许动现有建筑。
+   **风格不要默认中世纪**（石 + 白 + dark oak + deepslate）；玩家没指定时，
+   先给 2–3 个不同方向（木屋 / 奇幻 / 实用 / 石造等）再选，避免连续几栋一个样。
 2. 读：
    - `knowledge/architecture/proportions.md`
    - `knowledge/architecture/roofs.md`
@@ -73,6 +75,7 @@ description: Design and build structures in Minecraft (survival or creative/comm
 | 像一个盒子/结构不成立 | 没有 massing/结构层级 | `structure`：先羊毛草模 + 结构层级 + 屋顶梁 |
 | 草模/样板没做完就开新建筑 | 跳步 | 先收尾当前阶段，再做下一个；大建筑不能代替小样板 |
 | 墙面像随机撒块 | 逐格按概率替换变体 | `color-and-shading`：主色连续 + 辅助色成簇 + 裂缝/苔藓只在底部/接缝 |
+| 连续几栋都一个样 | 默认中世纪 | 换风格/形状/屋顶/材质（木+铜+叶、圆/锥、平台/树屋等） |
 | 命令刷屏 | gamerule 旧名 / setblock no-op | 用 `send_command_feedback`；先读方块再发 |
 | 方块读不到 | 区块未加载 | `/tp` 靠近后再验证 |
 | 椅子背对桌子 | 楼梯 `facing` 理解反了 | `facing` = 椅背方向，人朝反向坐 |
