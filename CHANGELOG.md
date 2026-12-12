@@ -1,5 +1,36 @@
 # CHANGELOG
 
+## 2026-12-12 — 重构三个建筑 Skill：宏观到微观流程
+
+**原因**：玩家要求按统一管线重构 building / structure / material-distribution /
+color-and-shading，区分体块与构造、材料与颜色、数值与感知，并给每条规则加
+可信度/验证/scope 标签；具体案例比例迁到 knowledge，验证记录留在 experiences。
+
+**变更**：
+- `skills/minecraft-building/SKILL.md` v0.3：统一管线
+  Requirements → Massing → Proportion → Spatial Layout → Structure → Facade →
+  Materials → Color & Shading → Decoration；阶段门/交付物；设计表达模板
+  （Massing Diagram / Floor Plan / Elevation / Section / Proportion Table）；
+  EXACT / CONDITIONAL / HEURISTIC + UNTESTED / TESTED / VERIFIED + scope +
+  evidence；机制 vs 视觉原则；子 Skill 重叠裁决；测试/版本规则。
+- `structure/SKILL.md` v0.3：Requirements/Site、体块清单、Massing 操作
+  （Addition/Subtraction/Intersection/Extension/Recession/Extrusion/Stepping）、
+  体块关系、轮廓/视觉重心、屋顶形态 vs 构造、比例/平面/结构/立面；不强制
+  奇数/固定比例/至少一处凹凸；派生操作标 UNTESTED。
+- `material-distribution/SKILL.md` v0.2：结构/立面之后做区域 → 家族 →
+  Primary/Secondary/Accent；60:30:10 仅作可调起点；案例比例引用
+  `knowledge/block-palette/case-studies.md`。
+- `color-and-shading/SKILL.md` v0.3：RGB/HSV 数值、感知色差、Minecraft 实际
+  渲染三者分开；最终以游戏内截图判断；Shading 边界宽度/斑块尺寸/面积比例
+  改为按墙面尺寸缩放的参数；区分材料面积比与明度层次比；案例比例迁出。
+- 新增 `knowledge/block-palette/case-studies.md`；`gradients.md` 去掉具体
+  案例数字，改为引用案例库。
+- 新增 `experiences/2026/12-12.md`：重构记录 + 无装饰测试建筑设计表达。
+- README 目录树更新；主 Skill 引用路径修正为 `../../knowledge/...`。
+- 未 push。
+
+**Git**：本地 commit；未 push（等玩家确认）。
+
 ## 2026-12-12 — 清理 Skill：验证记录归入 experiences
 
 **原因**：玩家指出 Skill 不应包含验证记录、样板坐标、命令数和施工日志；

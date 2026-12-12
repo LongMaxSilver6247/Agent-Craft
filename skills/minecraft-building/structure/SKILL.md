@@ -1,205 +1,234 @@
 ---
 name: minecraft-building-structure
-description: Design building massing, proportion and scale, structural hierarchy, facade, spatial planning, composition, roofs and architectural depth before adding detail; use for new builds, redesigns, or when a build feels boxy, flat or structurally wrong.
+description: Requirements, massing, proportion, spatial layout, structure and facade for Minecraft buildings; use the macro-to-micro pipeline and keep visual design rules separate from game mechanics.
 ---
 
 # Structure & Composition
 
-> 状态：v0.2（2026-11-29）。验证记录、坐标、命令数与施工日志见
-> `experiences/2026/11-29.md`；Skill 只保留可复用流程。
-> 来源：AdieCraft《How to be a Better Minecraft Builder - FULL MOVIE Edition》
-> （https://www.youtube.com/watch?v=WD7Uw-ktI9E）与 Zach Nagel
-> 《An Architect's Approach to Minecraft Building》
-> （https://www.youtube.com/watch?v=wbYzxFadirw），字幕转写 2026-11-29。
-> 视频观点 + 本服已验证规则；未在本服验证的标“待验证”。
-> 本 Skill 解决“先搭什么、怎么组织体块/结构/立面/空间/屋顶”；
-> 配色见 `../color-and-shading/SKILL.md`，材料分区见
-> `../material-distribution/SKILL.md`。
+> 状态：v0.3（2026-12-12 重构）。负责管线中的 **Requirements → Massing →
+> Proportion → Spatial Layout → Structure → Facade**；不负责材料比例、具体
+> palette、颜色/Shading 和装饰。总流程、标签约定、设计表达模板见
+> `../SKILL.md`；验证记录/坐标/命令数/施工日志在 `experiences/`。
+>
+> 证据缩写：EP1–EP6 = AdieCraft 全集章节；Z = Zach Nagel；S-COL/S-TEX =
+> Snarple 色彩/贴图视频。完整来源与时间戳见 `../../../../youtube_transcripts/`。
+> 规则标签：`[EXACT]` / `[CONDITIONAL: ...]` / `[HEURISTIC]`；
+> `v:` UNTESTED / TESTED / VERIFIED；`scope:` 适用类型/风格/尺寸。
 
-## 何时使用
+## 0. 输入 / 输出
 
-- 新建建筑、改造建筑，或建筑看起来“像一个盒子 / 很平 / 结构不成立 / 屋顶怪”。
-- 在放装饰、做内饰之前；先定体块、比例、结构、立面、屋顶。
-- 需要判断现有建筑哪里不对（轮廓、比例、承重、立面节奏、屋顶连接）。
+- 输入：Requirements brief、program 功能清单、site、风格、尺寸/约束、参考。
+- 输出：Massing Diagram、Proportion Table、Floor Plan、结构层级、Elevation。
+- 阶段门：见 `../SKILL.md`；任何后续阶段发现问题，允许回退。
 
-## 总流程（10 步）
+## 1. Requirements & Site
 
-1. **目的与参考**：用途、风格、参考图、选址/地形/阳光朝向。
-2. **尺度与占地**：1 格≈1m；定 footprint、层数、高度、周边空间。
-3. **Massing 体块**：羊毛/泥土草模，先大块后细节；加 annex/门廊/塔楼；看轮廓。
-4. **结构层级**：地基 → 主框架/柱 → 楼板/梁 → 墙体 → 屋顶。
-5. **Spatial Planning 平面**：功能分区、动线、楼梯核、房间尺寸、储物可达。
-6. **Facade 立面**：开间/柱/梁节奏、门窗、凹进、窗台/过梁、焦点。
-7. **Composition 构图**：1–2 个焦点、平衡、节奏、轮廓、观看距离。
-8. **Roof 屋顶**：类型/坡度、屋脊梁、从顶向下、山墙/连接/出檐。
-9. **Architectural Depth 深度**：1 格凹凸、凹进、颜色假阴影；不要靠加厚墙。
-10. **距离检查**：远/中/近三种距离各看一次；发现问题先改结构，不要先加装饰。
+| 规则 | 标签 | v | scope | evidence |
+|---|---|---|---|---|
+| 先列 program 再摆方块；没有 program 的建筑只是雕塑 | HEURISTIC | TESTED | 所有建筑 | Z 6:52–9:46 |
+| Site 是设计驱动：日照/气候/周边/阴影/交通/历史 | HEURISTIC | TESTED | 写实/沉浸 | Z 1:08–4:44 |
+| 朝向影响阳光/立面 | CONDITIONAL: shader 或角色扮演 | TESTED | 有方向光的环境 | EP1 1:52–2:36 |
+| 原版 Minecraft 没有方向性阳光；朝向不自动产生冷热/阴影 | EXACT | VERIFIED | 原版 | 游戏机制 |
+| 1 格名义上 ≈ 1m；写实 1:1 时薄墙/隔断会怪 | EXACT 单位；CONDITIONAL 观感 | TESTED | 写实/放大尺度 | EP1 2:47–3:32 |
+| 历史/技术背景暗示构造（厚墙/小窗/壁炉） | HEURISTIC | TESTED | 写实历史风格 | Z 4:05–4:44 |
+| 自设约束能缩小想法空间 | HEURISTIC | TESTED | 所有建筑 | Z 5:19–5:32 |
 
-## 1. Massing（建筑主体形体的组织与组合）
+- 输出：一页 Requirements brief + program 列表（房间/功能/人数/存储/交通/
+  门廊/庭院/道路）。内部功能是早期约束，内部装修后置。
 
-- 先定用途、风格、参考图；选址看地形/空间/阳光，正面尽量能晒到太阳。
-- 用羊毛/泥土/netherrack 做**体块草模**：先一个简单 box，再加 annex、门廊、
-  挑檐、塔楼；避免单一盒子。
-- 用加法和减法组织体块：凸出/凹进、不同高度、不同进深；轮廓要能读出功能。
-- **面宽尽量奇数**，屋脊才有 1 格中心；草模阶段试层高、走位、储物/工作区。
-- 聚落：先把各建筑拉到同一基准高度，再处理地形高差；混合方形/矩形/斜向，
-  屋顶高度要有变化。
-- 检查：鸟瞰 + 人视 + 多方向轮廓；入口/功能是否可读；是否有至少两个体块或
-  1 格凹凸；屋顶中心是否对齐。
-- 视频：0:32–11:20；Ep3 31:01–35:10。
+## 2. Massing
 
-## 2. Proportion & Scale（比例与尺度）
+### 2.1 体块清单
 
-- 1 格≈1m；两种尺度：写实尺度（薄墙/隔断会怪）或放大尺度（细节多，但
-  Steve 会显得过小）。先选一种并全栋一致。
-- 先定 footprint/层高/总高；确认周边有足够空间，尤其屋顶出檐。
-- 人体尺度：玩家 2 格高、1 格宽；门 2 格高；窗/房间按用途定，不要只按方块数。
-- 本服已验证：开间 4–6 格、层高 4–5 格、屋顶约总高 1/3；奇数面宽便于居中；
-  黄金比只作参考，不机械套。
-- 检查：门窗模块是否统一；层高是否一致；屋顶比例是否压得住；和玩家对比是否
-  像“能住”的建筑。
+先列体块，再画平面/立面：
 
-## 3. Structural Hierarchy（地基、主体框架、墙体、屋顶的结构关系）
+| name | x range | z range | w×d | height | role | operation |
+|---|---|---|---|---|---|---|
+| MAIN | ... | ... | ... | ... | 主 | 基础体块 |
+| WING | ... | ... | ... | ... | 次 | Addition/Intersection |
+| TOWER | ... | ... | ... | ... | 焦点 | Addition/Extrusion |
 
-- 层级：**地基 → 主框架/柱 → 楼板/梁 → 墙体/填充 → 屋顶结构 → 装饰**。
-  每一层都要有下一层支撑，视觉上也要读得出来。
-- 硬性规则（本服已验证）：
-  - 楼板用**整方块**，下方有墙或原木梁；不要半砖平板当楼层。
-  - 屋顶楼梯/半砖靠墙顶、山墙、脊梁或相邻坡面支撑；不要悬空。
-  - 门窗洞由墙承重；先填实再挖洞。
-  - 地基/石基 1–2 层；框架是“线”，墙是“面”，不要让框架吃掉白墙。
-- 屋顶结构：先做最高/最大的**屋脊梁**，从顶向下铺；奇数面宽；山墙端做压顶/
-  檐口；接低屋顶用梁 + 屋脊材料做泛水/膜过渡。
-- 检查：每层楼板/屋顶是否有支撑；有没有悬空；框架是否过密；屋顶连接是否漏水
-  （视觉上要有过渡）。
+### 2.2 Massing Operations
 
-## 4. Facade Design（立面、门窗、柱子、横梁和墙面层次）
+| 操作 | 定义 | Minecraft 例子 | 标签 | v | scope/evidence |
+|---|---|---|---|---|---|
+| Addition | 加入新体块并连接 | 主楼 + 侧翼/annex/塔楼 | HEURISTIC | TESTED | 住宅/村落；EP1 5:28–7:03 |
+| Subtraction | 从体块中挖去 | 挖庭院/光井/凹入口；圆顶切角 | HEURISTIC | TESTED | 复杂屋顶/入口；EP6 80:47 |
+| Intersection | 两体块重叠 | 翼楼与主楼共享一段；重叠做楼梯/服务 | HEURISTIC | UNTESTED | 派生操作；转写稿未直接给；需测试 |
+| Extension | 沿一个方向拉长 | 拉长主楼/翼楼；保持开间节奏 | HEURISTIC | TESTED | 住宅/长条建筑；EP1 |
+| Recession | 体块/楼层后退 | 入口后退、上层退台、退后形成露台 | HEURISTIC | TESTED | 入口/退台；EP1 7:08–7:47 |
+| Extrusion | 从立面推出 | 推出门廊/凸窗/塔楼/阳台 | HEURISTIC | UNTESTED | 派生操作；需测试 |
+| Stepping | 高度/体块阶梯变化 | 主楼高、翼楼低、塔楼更高；退台 | HEURISTIC | TESTED | 聚落/庄园；EP1 9:21–11:20 |
 
-- 节奏：先定开间/柱/梁的重复模数，再放门窗；同一立面保持一个主节奏。
-- 门窗：按比例定大小；窗可以凹进 1 格，加窗台/过梁/窗框；门要有门框/台阶/
-  雨棚；不要给每扇窗都加通高立木。
-- 层次：壁柱、窗台、檐托、转角斜撑、门廊、上层外挑（jetty）——至少 1 处
-  1 格凹凸；不要靠加厚墙做深度。
-- 材料：Primary/Secondary/Accent；框架是线、墙是面；同一栋用一个材质家族；
-  用对比（明暗/冷暖/面积）做焦点。
-- 焦点：入口/门廊/山墙窗选 1–2 个；用对比、光线、线条或细节区引导视线；
-  其余区域安静。
-- 检查：远看是否有整体色块和焦点；中看门窗/柱梁是否有节奏；近看是否有
-  凹进/窗台/门框；是否细节过多。
+- **注意**：转写稿只明确覆盖 addition/extension/recession/subtraction/stepping
+  的部分案例；intersection/extrusion 是设计词汇，标 UNTESTED，不要当来源事实。
+- 不要用“随机加盒子”代替操作：每个操作要说明连接/重叠/高差关系。
 
-## 5. Spatial Planning（建筑内部空间与平面布局）
+### 2.3 体块关系
 
-- 功能优先：居住/工作/储物/农业；房间尺寸按用途定；储物要能走到、够得着。
-- 平面顺序：入口 → 交通/楼梯 → 起居/工作 → 储物/睡眠；楼梯口留 2×2 或
-  梯子井；走廊净宽 ≥1 格；家具留 1–2 格通道。
-- 在体块草模阶段就走进去看：入口、储物、工作台、床、箱子是否放得下；
-  门窗是否对着该对的方向。
-- 视频对内饰着墨不多（只提到近距离会看到内饰）；**内饰设计另做专题**，
-  目前先用本服已验证的分区/灯光/家具朝向规则。
-- 检查：能否走到所有房间；楼梯是否可达；房间是否过小/过大；储物是否被挡住；
-  门窗是否与家具冲突。
+| 关系 | 检查 |
+|---|---|
+| Position | 贴合/错位/分离/前后；入口与道路关系 |
+| Size | 主/次体块宽度与高度差；不要两个同权体块抢焦点 |
+| Overlap | 重叠段用途（楼梯/服务/房间）；避免双墙/无计划空洞 |
+| Connection | 门/拱/连廊/共享墙；连接处屋顶/楼板如何处理 |
+| Height | 主高点/次高点；轮廓阶梯；不要把最高点放在无意位置 |
 
-## 6. Composition（建筑轮廓、视觉焦点、平衡和节奏）
+### 2.4 轮廓 / 视觉重心（早期）
 
-- 焦点：先决定人第一眼该看什么（入口/塔楼/山墙/招牌）；用对比（颜色/明暗/
-  光线/线条/细节区）实现；不要全身都是细节。
-- 平衡：对称用于正面/入口；非对称要有功能理由；放射平衡用于塔/圆顶；
-  材料/颜色/体量在视觉上要均衡。
-- 节奏：重复的开间/窗/柱/梁；高度要有变化；聚落屋顶高度不要全一样。
-- 轮廓：退远看剪影，是否能读出建筑类型；是否有一个主高点/次高点。
-- 观看距离：远看只读大形状/强对比；中看得到部分细节/实体装饰；近看才看
-  内饰/微细节。按距离决定细节尺度。
-- 检查：第一眼看到什么；远看是否糊/平；是否一边过重；细节是否抢结构。
+- `[HEURISTIC]` 从 4 个方向 + 鸟瞰 + 人视检查：主次体块、视觉重心、屋顶
+  轮廓、入口可读性；不要只看正面。
+- `[HEURISTIC]` 除非风格刻意，避免单一盒子；但**不强制**“至少两个体块/
+  至少一处凹凸”。小建筑/极简/未来风格可以是一个干净体块。
+- `[HEURISTIC]` Composition/Silhouette 在 Massing 阶段检查，不等立面完成
+  （EP1 8:20–11:20；EP4 43:12–47:37）。
+- 输出：Massing Diagram + 轮廓检查记录。
 
-## 7. Roof Design（屋顶形状、坡度、结构和主体关系）
+### 2.5 屋顶形态（Massing，不是构造）
 
-- 先定风格/功能/坡度：排水、出檐、雪载；屋顶要压得住主体，比例约总高 1/3。
-- 10 种常见类型：gable（双坡）、hip（四坡）、jerkinhead（半 hip）、flat（平）、
-  shed（单坡）、saltbox（不对称双坡）、gambrel（折线/谷仓）、mansard（孟莎）、
-  Dutch gable（荷兰山墙）、combination（组合）。
-- 施工顺序：
-  1. 先做最高/最大的屋脊梁（ridge beam），作为起点。
-  2. 从顶向下铺楼梯/半砖，逐排收；奇数面宽最好。
-  3. 山墙端做压顶/檐口（用与屋脊不同的材料区分）。
-  4. 接低屋顶：从山墙梁接入主屋顶，用屋脊材料做泛水/膜过渡。
-  5. 无山墙连接：用临时方块找到高度，再拆；从顶向下铺。
-  6. 出檐 1 格，考虑檐口/托架/排水。
-- 圆顶：圆 + 两个半圆切四份，做一份再复制（旋转对称）。
-- 尖塔：用墙/栅栏/铁栏收尖；先在平地上规划高度和底部尺寸，再画平滑线。
-- 奇幻屋顶：saddleback（反拱）、witch hat（女巫帽）；先做曲线，再填。
-- 材料：楼梯/半砖/墙同家族；不是所有方块都有全套变体；可加天窗/烟囱/檐口装饰。
-- 检查：每排是否有支撑；山墙是否填实；屋脊是否直；连接处是否有过渡；
-  出檐是否超 1 格；远看屋顶是否压得住。
+- `[HEURISTIC]` 10 种屋顶形态：gable / hip / jerkinhead / flat / shed /
+  saltbox / gambrel / mansard / Dutch gable / combination（EP6 66:40–69:15）。
+- `[EXACT]` 坡度 = rise/run；`[CONDITIONAL]` 排水/雪载只是写实叙事，原版
+  没有雨雪损坏/雪载（EP6 69:17–69:45）。
+- 在 Massing 只决定：屋顶类型、脊线方向、坡度、屋顶高度、与体块的关系；
+  **不要在这里决定楼梯/半砖/泛水/连接构造**（见 Structure）。
+- `[HEURISTIC]` 屋顶轮廓是风格的主要载体；屋顶要与体块/风格匹配（EP6
+  65:37–66:05）。
 
-## 8. Architectural Depth（用深度和突出结构创造立体感）
+## 3. Proportion & Scale
 
-- 深度来自**分层**，不是把墙做厚；现实墙不是 6 米厚。
-- 手法：窗凹进 1 格；窗台/过梁/檐口/壁柱凸出 1 格；门廊/雨棚/上层外挑；
-  楼梯/半砖/墙/栅栏/玻璃板/活板门做凹进或凸出；颜色明暗做假阴影
-  （浅色前进、深色后退）；渐变也能造人工深度。
-- 避免过度：细节太多会像漫画/卡通；中等和远距离最有效；近距离才补微细节。
-- 检查：立面至少有 1 处 1 格凹凸；没有靠加厚墙硬做深度；细节尺度与观看距离
-  匹配；远看有层次、近看不杂乱。
+| 规则 | 标签 | v | scope | evidence |
+|---|---|---|---|---|
+| 1 格 ≈ 1m；玩家约 2 格高、1 格宽 | EXACT | VERIFIED | 所有 | 游戏机制/EP5 59:13 |
+| 层高 4–5 格 | HEURISTIC | TESTED | 住宅/中世纪 | knowledge/proportions、experiences |
+| 开间 4–6 格 | HEURISTIC | TESTED | 住宅/中世纪 | knowledge/proportions |
+| 屋顶约总高 1/3 | HEURISTIC | TESTED | 陡坡双坡 | AdieCraft/experiences |
+| 奇数面宽便于 1 格屋脊/门居中 | EXACT 几何（对称楼梯双坡）；HEURISTIC 作为通用规则 | TESTED | 对称双坡 | EP6 75:04/76:28；EP1 6:35 |
+| 住宅楼梯 1 格宽够用；庄园主梯 2 格 | CONDITIONAL | TESTED | 住宅/庄园 | Z 11:31 |
+| 写实 1:1 时薄墙/隔断会怪；放大尺度换细节 | CONDITIONAL | TESTED | 写实/展示 | EP1 2:47–3:32 |
 
-## 建筑师流程补充（Zach Nagel，2026-11-29，待验证）
+- **没有任何来源给出通用数字比例系统**（黄金比/模数/固定宽高表）；
+  上表是 HEURISTIC 经验值，必须按风格/尺寸调整，**不要强制**。
+- 输出：Proportion Table（element | size | height | ratio | note），
+  并在 Massing/平面阶段检查人体尺度。
 
-来源：Zach Nagel《An Architect's Approach to Minecraft Building》
-（https://www.youtube.com/watch?v=wbYzxFadirw）。视频观点，未在本服逐条验证。
+## 4. Spatial Layout
 
-- **先 Site → Program → Plan，再摆方块**：
-  1. **Site**：朝向/日照/气候/周边/历史背景；先想窗户位置和阴影。
-  2. **Program**：先列功能清单（吃/睡/洗/工作/储物/门廊/庭院/道路），
-     不要先堆方块。
-  3. **Plan**：围绕核心（壁炉/烟囱/楼梯）布置房间；先平面，再立面。
-- **避免无意义的对称**：卫生间/楼梯不需要大窗；窗距按房间功能，
-  不要为了对称硬凑；两侧可以不同。
-- **屋顶跨短边**：双坡屋顶的跨度取建筑短边，屋脊沿长边；两端/长墙承重，
-  不要试图用一根梁跨长边。
-- **门窗过梁/对齐**：承重墙上的门窗洞要有过梁，把荷载传到两侧墙；
-  上下窗尽量对齐；轻（窗）重（墙）交替。
-- **门廊自承重**：门廊只支撑自己的屋顶，不承担主屋顶；与主墙交接但不传主荷载。
-- **Dado（勒脚）**：下段墙用石/不同饰面，上段白墙；先做完整墙，再开窗。
-- **檐口过渡**：不想做整格出檐时，用逐渐变深的颜色暗示出檐/阴影；
-  或做 1 格出檐 + 檐下深色过渡。
-- **建造年代/做旧**：后建的翼/车库变化更少、更干净；老建筑更多苔藓/裂石；
-  用材质变化讲故事。
-- **楼梯宽度**：住宅 1 格够用；庄园主梯 2 格、服务梯 1 格。
-- **施工顺序**：site/program/plan → 完整墙 → 窗/过梁 → 室内隔墙 →
-  门廊 → 屋顶 → 庭院/细节；先结构后装饰。
+| 规则 | 标签 | v | scope | evidence |
+|---|---|---|---|---|
+| 围绕核心（壁炉/烟囱/楼梯）布置房间 | HEURISTIC | TESTED | 住宅 | Z 10:31–10:50 |
+| 先用羊毛/泥土做平面/体块 mockup | HEURISTIC | TESTED | 创造/生存 | EP1 4:55–5:26 |
+| 聚落把各建筑拉到同一基准高度 | HEURISTIC | TESTED | 村落/聚落 | EP1 8:40–9:18 |
+| 隔墙等内部开发后再定 | HEURISTIC | TESTED | 住宅 | Z 10:54–11:28 |
+| 无 program 需求不要镜像房间/窗距 | HEURISTIC | TESTED | 住宅/乡土 | Z 14:02–15:14 |
+| 工作/书房放间接光侧 | CONDITIONAL: shader/写实阳光 | TESTED | 写实住宅 | Z 11:02–11:10 |
 
-## 常见失败与修复
+- 输出：Floor Plan（房间/动线/楼梯/门窗位置；内部装修后置）；必要时 Section。
+- 功能是早期约束；家具/软装是 Decoration 阶段。
 
-| 失败 | 原因 | 修复 |
+## 5. Structure
+
+### 5.1 Minecraft 游戏机制 vs 视觉设计原则
+
+| 类型 | 规则 | 标签 | v | scope/evidence |
+|---|---|---|---|---|
+| 机制 | 方块可以悬空；Minecraft 不模拟大多数方块的结构荷载/倒塌 | EXACT | VERIFIED | 原版；游戏机制 |
+| 机制 | 重力方块（沙/砂砾等）下落；水/岩浆流动 | EXACT | VERIFIED | 原版 |
+| 机制 | 楼梯/半砖/墙/栅栏/玻璃板/活板门连接状态；方块朝向 | EXACT | VERIFIED | 原版 |
+| 机制 | 玻璃可防刷怪；光照等级控制生成 | EXACT | VERIFIED | 原版 |
+| 机制 | 方块套装的 wall/slab/stair 变体不总是齐全 | EXACT | VERIFIED | EP6 70:03 |
+| 机制 | 实体装饰（旗帜/告示牌等）远距离可能被剔除 | CONDITIONAL: 版本/设置 | UNTESTED | EP4 54:43；需按版本验证 |
+| 视觉 | 视觉荷载路径：地基→框架/楼板→墙→屋顶 | HEURISTIC | TESTED | 建筑观感；Z 19:15 |
+| 视觉 | 双坡屋顶跨短边、屋脊沿长边 | HEURISTIC | TESTED | 双坡/四坡；Z 19:15–20:03 |
+| 视觉 | 门窗洞加过梁、上下窗对齐、轻重墙交替 | HEURISTIC | TESTED | 砖石/框架；Z 21:16–21:55 |
+| 视觉 | 门廊自承重，不承担主屋顶 | HEURISTIC | TESTED | 门廊；Z 20:09–20:22 |
+| 视觉 | 屋顶接低屋顶用梁/屋脊材料/泛水过渡 | HEURISTIC | TESTED | 组合屋顶；EP6 71:27–76:36 |
+| 视觉 | 保温/气候/排水/雪载/历史技术决定墙厚 | HEURISTIC 叙事 | UNTESTED | 原版不存在；Z 17:10 |
+
+> 不要把“必须有支撑/不允许悬空”说成游戏机制；原版允许悬空。
+> 也不要把“悬空”当纯美学问题忽略——它是视觉设计问题，需按风格处理。
+
+### 5.2 视觉荷载路径与构造
+
+- `[HEURISTIC]` 层级：地基/石基 → 主框架/柱 → 楼板/梁 → 墙体/填充 →
+  屋顶结构 → 门窗/过梁 → 装饰。每一层在视觉上要读得出支撑关系。
+- `[HEURISTIC]` 楼板：整方块 + 梁/墙的视觉支撑；半砖平板会像悬空
+  （视觉失败，不是游戏失败）。
+- `[HEURISTIC]` 屋顶构造：先做最高/最大的屋脊梁，从顶向下铺；
+  接低屋顶时把梁伸入主屋顶，用屋脊/apex 材料做泛水/过渡；山墙收头；
+  1 格出檐；曲线/拱先在平地上放样（EP6 71:27–76:36；78:06）。
+- `[HEURISTIC]` 圆顶：圆 + 两个半圆切四份，做一份再复制（EP6 80:04）。
+- `[CONDITIONAL]` 尖塔用 wall/fence/iron bars 收尖（取决于方块套装；
+  EP6 81:25）。
+- 机制部分（方块连接/楼梯朝向/方块状态）是 EXACT；顺序与观感是 HEURISTIC。
+
+## 6. Facade
+
+| 规则 | 标签 | v | scope | evidence |
+|---|---|---|---|---|
+| 1 个焦点，用一种对比（颜色/明暗/光/线条/细节） | HEURISTIC | TESTED | 大多数建筑 | EP4 43:22–44:33 |
+| 主要细节限 2–3 个；不要全身细节 | HEURISTIC | TESTED | 大多数建筑 | EP4 45:11–45:33 |
+| 按远/中/近三档观看距离设计细节尺度 | HEURISTIC | TESTED | 所有 | EP4 45:37–47:37 |
+| 深度用明暗/颜色/1 格凹凸，不靠厚墙 | HEURISTIC | TESTED | 中/远距离 | EP4 47:39–48:38 |
+| 平衡：对称/非对称/放射；按风格选择 | HEURISTIC | TESTED | 形式/乡土不同 | EP5 59:20；Z 14:02 |
+| 门窗对齐、过梁、窗台/檐口/壁柱 | HEURISTIC | TESTED | 砖石/框架 | Z 21:16 |
+| 至少 1 格凹凸不是硬规则 | HEURISTIC | TESTED | 非极简/非未来 | 经验；可不用 |
+| 朝向/遮阳/窗位 | CONDITIONAL: shader/写实阳光 | TESTED | 写实/有方向光 | Z 15:14–16:58 |
+
+- 对称 vs 非对称：Zach 认为“无意义对称”是陷阱（乡土/住宅）；EP5 把对称
+  列为平衡原则（古典/形式建筑）。按 scope 选择，不二选一。
+- 细节密度：EP4 说少而精；EP6 说奇幻屋顶可以“到处一点”；按观看距离/风格
+  解析，不要当全局规则。
+- 输出：Elevation（正面/侧面）+ 焦点/开间/门窗/凹凸检查。
+
+## 7. Composition / Silhouette
+
+- `[HEURISTIC]` 在 Massing 就看：主次体块、视觉重心、屋顶轮廓、入口/焦点；
+  立面和细节不能补救错误的轮廓。
+- `[HEURISTIC]` 视觉节奏：重复开间/窗/柱/梁；高度变化；聚落屋顶高度变化。
+- `[HEURISTIC]` 观看距离：远看大形状/强对比；中看部分细节；近看内饰/微细节。
+- 矛盾处理：对称（EP5）vs 避免无意义对称（Z）按风格/程序；细节密度按
+  观看距离/风格；纹理 3D 细节只在近距离重要（S-TEX 0:00–1:49）。
+
+## 8. 设计表达（在建造前）
+
+按 `../SKILL.md` 模板生成：Massing Diagram、Floor Plan、Elevation、Section
+（必要时）、Proportion Table。结构额外检查：
+- 每个体块的 x/z/width/depth/height 与操作；
+- 楼板/梁/屋顶的视觉支撑；
+- 屋顶形态 vs 构造分开写；
+- 门窗洞/过梁/对齐；
+- 门廊/连接/泛水；
+- 轮廓 4 面 + 鸟瞰。
+
+## 9. 验证协议
+
+1. 用一栋**无装饰建筑**测试：Requirements → Massing → Proportion →
+   Spatial → Structure → Facade；不做 Decoration。
+2. 每阶段写检查记录；施工/验证/坐标/命令数/截图写 `experiences/`。
+3. 单次测试只标 TESTED；重复验证后才标 VERIFIED/升级规则。
+4. 修改后检查子 Skill 引用路径；未经用户确认不 push。
+
+## 10. 常见失败与修复
+
+| 失败 | 标签 | 修复 |
 |---|---|---|
-| 建筑像一个盒子 | 没有 massing，直接起墙 | 先用羊毛加 annex/门廊/塔楼，做 2 个体块 |
-| 屋顶中心偏 / 屋脊对不上 | 面宽偶数、没有屋脊梁 | 改奇数面宽；先放屋脊梁再铺 |
-| 楼层/屋顶悬空 | 半砖平板 / 无支撑 | 整方块楼板 + 墙/梁；屋顶靠墙/山墙/脊梁 |
-| 墙面平、没有深度 | 只刷墙、没有凹凸 | 窗凹进、窗台/檐托/壁柱凸出 1 格 |
-| 细节太碎、远看糊 | 细节尺度不看观看距离 | 远看只保留大形状/强对比；近处再补 |
-| 屋顶接不上 | 没有梁/泛水过渡 | 梁接入主屋顶 + 屋脊材料泛水 |
-| 内部走不通 | 平面没规划 | 先画功能分区/动线/楼梯核，再放家具 |
+| 建筑像一个盒子 | HEURISTIC | 做 Massing 操作：加/减/挤出/退台；先看轮廓 |
+| 先装饰后结构 | EXACT 流程 | 回到 Structure/Facade；装饰最后 |
+| 强行奇数/固定比例/必定凹凸 | HEURISTIC/CONDITIONAL | 按风格/尺寸判断；不要当硬规则 |
+| 把支撑说成游戏不允许悬空 | EXACT | 区分机制/视觉；悬空是设计问题 |
+| 把单次案例比例写成通用 | EXACT 流程 | 标 TESTED + scope；比例进 knowledge/case-studies |
+| 屋顶形态和构造混在一起 | 流程 | Massing 定形态；Structure 定构造/连接 |
+| 立面先于平面/体块 | 流程 | 回到 Massing/Spatial；先平面再立面 |
 
-## 验证协议
+## 11. 参考
 
-1. **Massing 草模**：小体量 + annex/门廊，羊毛/泥土，不建材质；鸟瞰 + 人视
-   截图，检查体块/入口/屋脊中心/高度变化。
-2. **Facade 样板**：一面墙，3 开间节奏 + 凹进窗 + 窗台/过梁 + 1 个焦点；
-   远/中/近三张截图。
-3. **Roof 样板**：双坡 + 低屋顶连接，奇数面宽；检查屋脊梁/山墙/泛水/支撑。
-4. 每次只验证 1–2 条规则，结果写 `experiences/`；重复有效后才升级本 Skill。
-
-## 验证记录位置
-
-验证记录、坐标、命令数、施工日志见 `experiences/2026/11-29.md`；
-Skill 只保留可复用流程与检查表。
-
-## 参考
-
-- AdieCraft, "How to be a Better Minecraft Builder - FULL MOVIE Edition",
-  https://www.youtube.com/watch?v=WD7Uw-ktI9E （字幕转写 2026-11-29）
+- `../SKILL.md`（总流程、标签、设计表达模板）
+- `../material-distribution/SKILL.md`
+- `../color-and-shading/SKILL.md`
 - `../../../knowledge/architecture/proportions.md`
 - `../../../knowledge/architecture/roofs.md`
 - `../../../knowledge/architecture/decoration.md`
-- `../color-and-shading/SKILL.md`
-- `../material-distribution/SKILL.md`
-- `../SKILL.md`（建筑总流程）
+- `../../../knowledge/block-palette/case-studies.md`
+- `../../../experiences/2026/11-29.md`、`../../../experiences/2026/12-12.md`
+- 转写稿：`../../../../youtube_transcripts/`（EP1–EP6 / Z / S-COL / S-TEX）

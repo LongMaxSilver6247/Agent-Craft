@@ -29,7 +29,8 @@ Agent-Craft/
 │   │   └── decoration.md
 │   ├── block-palette/
 │   │   ├── color-theory.md
-│   │   └── gradients.md
+│   │   ├── gradients.md
+│   │   └── case-studies.md
 │   └── game-mechanics/
 │       ├── mcp-jsmacros.md
 │       ├── client-gui-chat.md
@@ -47,7 +48,9 @@ Agent-Craft/
     └── 2026/
         ├── 11-21.md
         ├── 11-22.md
-        └── 11-28.md
+        ├── 11-28.md
+        ├── 11-29.md
+        └── 12-12.md
 ```
 
 ## 各目录职责

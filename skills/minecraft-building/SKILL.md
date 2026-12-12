@@ -1,93 +1,170 @@
 ---
 name: minecraft-building
-description: Design and build structures in Minecraft (survival or creative/commands) with structure, palette, detail, and acceptance checks.
+description: Macro-to-micro Minecraft building workflow: requirements, massing, proportion, spatial layout, structure, facade, materials, color and shading, then decoration; use for any building or redesign.
 ---
 
-# Minecraft Building
+# Minecraft Building — Macro to Micro
 
-> 状态：稳定流程。一次成功不算技能；新结论先写 experiences，重复验证后再改这里。
-> 修改本文件时保留已有有效内容，增量更新，不要每次重写。
+> 状态：v0.3（2026-12-12 重构）。来源：AdieCraft / Zach Nagel / Snarple
+> 转写稿 + 本服实践。Skill 只保留可复用流程与规则；验证记录、坐标、
+> 命令数、施工日志在 `experiences/`。子 Skill：
+> `structure/SKILL.md`、`material-distribution/SKILL.md`、
+> `color-and-shading/SKILL.md`。
 
-## 何时使用
+## 为什么这样排序
 
-- 玩家要求新建、改造、装修建筑。
-- 需要把自然语言需求变成可建造的结构。
-- 需要判断现有建筑哪里不对（比例、结构、配色、细节）。
+旧流程容易“先摆方块、后面再想形体”，结果体块/比例/结构出错后用装饰掩盖。
+本流程强制从宏观到微观：整体体块和轮廓先定，结构成立后再做立面、材料、
+颜色和装饰。任何后续阶段发现前面有问题，允许回退。
 
-## 开始前（必须）
+## 统一管线（强制顺序）
 
-1. 确认：风格、用途、尺寸/层数、生存还是创造、是否有命令权限、是否允许动现有建筑。
-   **风格不要默认中世纪**（石 + 白 + dark oak + deepslate）；玩家没指定时，
-   先给 2–3 个不同方向（木屋 / 奇幻 / 实用 / 石造等）再选，避免连续几栋一个样。
-2. 读：
-   - `knowledge/architecture/proportions.md`
-   - `knowledge/architecture/roofs.md`
-   - `knowledge/architecture/decoration.md`
-   - `knowledge/block-palette/color-theory.md`
-   - `knowledge/block-palette/gradients.md`
-   - `material-distribution/SKILL.md`（材料如何放置/分区）
-   - `color-and-shading/SKILL.md`（颜色选择 + Shading；墙面斑驳时优先看）
-   - `structure/SKILL.md`（Massing / 比例 / 结构层级 / 立面 / 平面 / 构图 / 屋顶 / 深度）
-3. 现场观察：地面高度、水、坡度、已有建筑/玩家方块；**不要覆盖玩家正在用的东西**。
-4. 写设计（可写入 experiences 或临时设计文件）：
-   - 平面尺寸、朝向、层高、开间、屋顶类型/坡度、门窗位置
-   - 3–5 个主方块 + 1 个暖色点缀
-   - 分层施工顺序
-5. 配色小样：5×5 / 10×10，白天/夜晚/火把光各看一次（创造模式）。
+**Requirements → Massing → Proportion → Spatial Layout → Structure →
+Facade → Materials → Color & Shading → Decoration**
 
-## 施工流程
+- 先整体体块/轮廓，再局部细节。
+- **屋顶整体形态属于 Massing；屋顶构造、连接、泛水属于 Structure。**
+- Composition 和 Silhouette 在整体设计阶段检查，不等立面完成。
+- 内部功能需求在早期作为约束（program）；内部装修不提前于整体结构。
+- 后续阶段发现前面阶段的问题，回退修正；不要用装饰遮丑。
+- 装饰最后做；测试新流程时先做一栋**无装饰建筑**。
 
-1. 基础/石基 → 一层墙（先填实再挖门窗）→ 楼板（整方块 + 墙/梁支撑）→
-   二层墙 → 楼梯 → 山墙 → 屋顶 → 门窗/门廊/装饰 → 室内 → 庭院。
-2. 每完成一层用 `World.getBlock` 抽查关键点；失败项重试/补。
-3. 高处用临时台阶/平台，完工拆除。
-4. 生存模式：先备料（按 64 一组）、正确工具、掉落物扫一圈；不要为了赶工跳过支撑。
-5. 创造/命令模式：
-   - JS 生成 `/fill` / `/setblock`，分批 `sendCommand`；
-   - gamerule 用蛇形 `send_command_feedback` 关成功回显，结束恢复；
-   - 批量重刷同色墙先读 `World.getBlock`，只对不同的格子发 `setblock`，
-     避免 no-op 报错刷屏；
-   - 详见 `knowledge/game-mechanics/commands.md`。
+## 可信度标签（每条规则都要标）
 
-## 结构规则（硬性）
+- `[EXACT]`：明确的数学或 Minecraft 游戏机制。
+  例：1 格名义上 = 1m；方块/台阶/半砖形状；重力方块下落；方块可以悬空。
+- `[CONDITIONAL: 条件]`：只在特定风格/尺寸/条件下适用。
+  例：奇数面宽便于屋脊/门居中（仅对需要居中的双坡屋顶）。
+- `[HEURISTIC]`：经验/视觉判断，需要现场和截图确认；单次实验只能标 TESTED，
+  不能写成普遍规律。
 
-- 楼板：**整方块**；下方有墙或原木梁；不要用半砖平板当楼层。
-- 屋顶：楼梯/半砖坡面，靠墙、山墙、脊梁支撑；不要用平顶代替坡屋顶；出檐要有支撑逻辑。
-- 墙体：门窗洞由墙承重；柱子/窗台/檐托凸出 1 格增加层次。
-- 框架：深色木框是“线”，白墙是“面”；不要给每扇窗都加通高立木（会吃掉白墙）。
-- 做旧：同一色系 3–5 色，总变体 20–30%，下多上少；不要跨材质家族乱混。
+附加记录：
+- `verification`: UNTESTED / TESTED / VERIFIED
+- `scope`: 建筑类型 / 风格 / 尺寸
+- `evidence`: 来源视频、资料或 `experiences/` 日期
 
-## 验收
+书写约定：`[标签] 规则 —— v: TESTED; scope: ...; evidence: ...`。
+同一节可共享 evidence，但标签必须逐条；不要把单次案例的比例/坐标写进 Skill。
 
-- 截图：正面、侧面/3-4、室内；白天（必要时夜晚也看）。
-- 检查：楼板支撑、屋顶支撑、门窗、楼梯可达、家具朝向
-  （楼梯椅背 = `facing` 方向）、玩家已有方块未被破坏。
-- 玩家反馈后先分析原因，再小步修改；不要把一次修改直接写成新技能。
+## 阶段门与交付物
+
+| 阶段 | 交付物 | 通过条件 |
+|---|---|---|
+| 0 Requirements | 设计 brief：用途、风格、site、尺寸、约束、参考；program 功能清单 | 功能/风格/site/尺寸/权限明确 |
+| 1 Massing | Massing Diagram：体块尺寸/坐标/关系；轮廓/视觉重心；屋顶形态 | 从 4 个方向能读出主次体块 |
+| 2 Proportion | Proportion Table：层高/开间/屋顶/人体尺度 | 比例自洽；无被迫的固定比例 |
+| 3 Spatial Layout | Floor Plan：房间/动线/楼梯；必要时 Section | 功能可行、动线通、楼梯可达 |
+| 4 Structure | 结构层级/楼板/屋顶构造/门窗过梁/门廊 | 视觉荷载路径成立；机制与视觉规则分开 |
+| 5 Facade | Elevation：正面/侧面；开间/门窗/凹凸/焦点 | 节奏/焦点/开口成立；不加装饰 |
+| 6 Materials | 区域 → 材料家族 → Primary/Secondary/Accent | 材料服务结构/风格/层次 |
+| 7 Color & Shading | palette/明度/Shading 参数；游戏内截图 | 远/中/近截图确认，不以 RGB 数值代替观感 |
+| 8 Decoration | 家具/软装/旗帜/灯/花 | 结构/表面已完成；装饰不遮结构问题 |
+
+**正式建造前**必须写出设计表达包（见下）。每完成一个阶段做一次检查；
+验证结果、命令数、坐标、截图写进 `experiences/`，不写进 Skill。
+
+## 设计表达模板（文字/坐标/ASCII，不要求精美图片）
+
+### 1. Massing Diagram
+
+```
+Volumes:
+| name | x range | z range | w×d | height | role | operation |
+| MAIN | ...     | ...     | ... | ...    | 主   | Addition/... |
+Top view (z→):
+  [MAIN]  [WING]
+  [TOWER][PORCH]
+```
+检查：主次体块、重叠/连接、高度差、轮廓/视觉重心、屋顶形态。
+
+### 2. Floor Plan
+
+```
+z=...  ┌──────────┐
+       │ HALL  STAIR│
+       │  [ROOM]   │
+       └──────────┘
+图例：# 墙  . 空间  S 楼梯  D 门  W 窗
+```
+检查：功能分区、动线、楼梯核、房间尺寸、门窗位置（内部装修后置）。
+
+### 3. Elevation
+
+```
+Front (south): 层高线/门窗洞/柱梁/屋顶线
+Side  (east):  同上
+```
+检查：开间节奏、门窗对齐、过梁、1 格凹凸、焦点。
+
+### 4. Section（必要时）
+
+```
+高度方向：地面/楼板/墙顶/屋脊/烟囱
+```
+检查：层高、楼板/梁、屋顶支撑、楼梯净高。
+
+### 5. Proportion Table
+
+```
+| element | size | height | ratio | note |
+```
+检查：人体尺度、层高、开间、屋顶比例、塔/翼的主次。
+
+## 子 Skill 与职责边界
+
+| 子 Skill | 负责 | 不负责 |
+|---|---|---|
+| `structure/SKILL.md` | Requirements / Massing / Proportion / Spatial / Structure / Facade / Composition / Silhouette | 材料比例、具体 palette、装饰 |
+| `material-distribution/SKILL.md` | 结构/立面分区之后：区域 → 材料家族 → Primary/Secondary/Accent；放置逻辑 | 颜色排序、明度/Shading 数学 |
+| `color-and-shading/SKILL.md` | 材料之后：Palette/Hue/Value/Saturation、Shading 场与参数 | 建筑整体分区、结构/立面改动 |
+| `../../knowledge/architecture/decoration.md` | 装饰/软装/景观 | 结构/材料/颜色基础 |
+
+**重叠裁决**：
+- 渐变：material-distribution 定“哪个区域需要渐变”；color-and-shading 定
+  “明度场和边界/斑块参数”。
+- 材料 vs 颜色：material-distribution 选家族/角色/面积；color-and-shading 选
+  具体方块、明度和表面过渡。
+- 结构 vs 立面：structure 保证支撑/屋顶/过梁；facade 保证节奏/开口/凹凸。
+- 任何子 Skill 不得改变管线顺序；前面改了，后面重做。
+
+## Minecraft 机制 vs 视觉设计原则
+
+- `[EXACT]` Minecraft **不模拟大多数方块的结构荷载**：方块可以悬空；
+  楼板/屋顶“必须有支撑”是视觉/设计规则，不是游戏物理限制。
+- `[EXACT]` 重力方块（沙/砂砾等）会下落；水/岩浆会流动；方块状态
+  （楼梯/半砖/门/栅栏/玻璃板连接）是硬机制；光照/生成是硬机制。
+- `[HEURISTIC/CONDITIONAL]` 支撑、过梁、门廊自承重、泛水、出檐、
+  框架线、1 格凹凸是**视觉设计原则**；按风格/用途使用，不要说成
+  “游戏不允许”。
+- `[EXACT]` 1 格名义上 ≈ 1m；玩家约 2 格高、1 格宽；这用于人体尺度。
 
 ## 常见失败与修复
 
 | 失败 | 原因 | 修复 |
 |---|---|---|
-| 楼层看起来悬空 | 用半砖/平板当楼板 | 改用整方块楼板 + 墙/原木梁 |
-| 墙面发黑、像木屋 | 给每扇窗加通高立木 | 撤掉大部分立木，只留转角斜撑/门窗框 |
-| 做旧突兀 | 跨材质家族混色、替换 >30% | 同色系 3–5 色、20–30%、70/30→50/50→30/70 抖动 |
-| 渐变斑驳/像迷彩 | 整行色带 + 突兀的深色块 | `color-and-shading`：层叠 shading，删掉破坏一致性的块 |
-| 像一个盒子/结构不成立 | 没有 massing/结构层级 | `structure`：先羊毛草模 + 结构层级 + 屋顶梁 |
-| 草模/样板没做完就开新建筑 | 跳步 | 先收尾当前阶段，再做下一个；大建筑不能代替小样板 |
-| 墙面像随机撒块 | 逐格按概率替换变体 | `color-and-shading`：主色连续 + 辅助色成簇 + 裂缝/苔藓只在底部/接缝 |
-| 连续几栋都一个样 | 默认中世纪 | 换风格/形状/屋顶/材质（木+铜+叶、圆/锥、平台/树屋等） |
-| 命令刷屏 | gamerule 旧名 / setblock no-op | 用 `send_command_feedback`；先读方块再发 |
-| 方块读不到 | 区块未加载 | `/tp` 靠近后再验证 |
-| 椅子背对桌子 | 楼梯 `facing` 理解反了 | `facing` = 椅背方向，人朝反向坐 |
+| 建筑像一个盒子 | 没做 Massing/体块操作 | 先做 Massing Diagram；用加/减/挤出/退台 |
+| 先装饰后结构 | 跳过阶段门 | 回到 Structure/Facade；装饰最后 |
+| 强行奇数/固定比例/必定凹凸 | 把经验当硬规则 | 标 HEURISTIC/CONDITIONAL；按风格/尺寸判断 |
+| 把“支撑”说成游戏不允许悬空 | 混淆机制与视觉 | 标 EXACT/视觉；悬空是设计问题不是物理限制 |
+| 把单次案例比例写成通用 | 过度概括 | 标 TESTED + scope；比例放 knowledge/case-studies |
+| 渐变/墙面像随机撒块 | 没有明度场/层内随机 | 用 color-and-shading 的连续场与参数 |
+| 材料比例/明度比例混为一谈 | 没区分面积与感知 | 分别检查 material ratio 与 value hierarchy |
+| 连续几栋一个样 | 未先定风格/体块方向 | 先定风格/体块/材质；换轮廓/屋顶/材料 |
+
+## 测试与版本
+
+- 用一栋**无装饰建筑**测试本流程：Requirements → Massing → Proportion →
+  Spatial → Structure → Facade → Materials → Color & Shading；不做 Decoration。
+- 单次测试只标 TESTED；重复验证后再升级/标 VERIFIED。
+- 施工/验证/修改记录写 `experiences/`；Skill 只保留规则。
+- 修改后检查所有 Skill 之间的相对路径；未经用户确认不 push。
 
 ## 参考
 
-- `knowledge/architecture/proportions.md`
-- `knowledge/architecture/roofs.md`
-- `knowledge/architecture/decoration.md`
-- `knowledge/block-palette/color-theory.md`
-- `knowledge/block-palette/gradients.md`
-- `material-distribution/SKILL.md`（Primary/Secondary/Accent 与区域分布）
-- `color-and-shading/SKILL.md`（Hue/Value/Saturation、七对比、Shading 法）
-- `structure/SKILL.md`（Massing、比例、结构层级、立面、平面、构图、屋顶、深度）
-- `knowledge/game-mechanics/commands.md`
+- `structure/SKILL.md`
+- `material-distribution/SKILL.md`
+- `color-and-shading/SKILL.md`
+- `../../knowledge/architecture/`（proportions / roofs / decoration）
+- `../../knowledge/block-palette/`（color-theory / gradients / case-studies）
+- `../../knowledge/game-mechanics/commands.md`
+- 来源转写稿：`../../../youtube_transcripts/`（Snarple / AdieCraft / Zach Nagel）
