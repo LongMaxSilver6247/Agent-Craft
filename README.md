@@ -59,7 +59,8 @@ Agent-Craft/
         ├── 12-12-exam-04.md
         ├── 12-12-tower.md
         ├── 12-12-schematics.md
-        └── 12-12-bathhouse.md
+        ├── 12-12-bathhouse.md
+        └── 12-12-pavilion.md
 ```
 
 ## 各目录职责
