@@ -37,6 +37,7 @@ Agent-Craft/
 │       ├── block-interaction.md
 │       ├── baritone.md
 │       ├── world-query.md
+│       ├── litematica-schematics.md
 │       └── commands.md
 ├── memory/
 │   ├── identity.md
@@ -54,7 +55,8 @@ Agent-Craft/
         ├── 12-12-exam-02.md
         ├── 12-12-exam-03.md
         ├── 12-12-exam-04.md
-        └── 12-12-tower.md
+        ├── 12-12-tower.md
+        └── 12-12-schematics.md
 ```
 
 ## 各目录职责

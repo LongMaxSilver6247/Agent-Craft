@@ -1,5 +1,26 @@
 # CHANGELOG
 
+## 2026-12-12 — 用 Litematica 蓝图放置建筑
+
+**原因**：玩家装了 Litematica，放入 22 个 `.litematic` 蓝图，让我照着放出来。
+替代不可靠的"看图复刻"。
+
+**变更 / 结果**：
+- 路线定为：Litematica 只做解析，自己发 `setblock`。
+  `createFromFile`（必须在客户端线程）→ `getAreaPositions` →
+  `getSubRegionContainer(name).get(x,y,z)` → `BlockStateParser.serialize`。
+- 新增 `tools/place_schematic.js` 与
+  `knowledge/game-mechanics/litematica-schematics.md`。
+- 实放：中世纪钟楼 16×35×16 / 1450 方块；曲奇店 33×35×44 / 3872 方块。
+- 记录三条坑：`placeToWorld` 只写客户端（幽灵方块，`/fill` 删不掉）；
+  分块粘贴任务在单机不落地（UNVERIFIED）；
+  地面高程非全域一致（x≈1105 是 -33，x≈1200 以东是 -43）。
+- 未实现 block entity NBT，标记为已知缺口。
+- 截图 `screenshots/2026-12-12-schematics/`。
+- 未 push。
+
+**Git**：本地 commit；未 push。
+
 ## 2026-12-12 — 非正交体块练习：八角塔 + 45° 拱廊
 
 **原因**：玩家指出前几栋建筑越来越模板化，并要求"让命令量翻 10 倍一次"。
