@@ -1,5 +1,27 @@
 # CHANGELOG
 
+## 2026-12-12 — 把"半砖三态""植物高度""形状驱动"沉淀进 knowledge / skill
+
+**原因**：玩家问"你有将学到的内容记到 skill 或 knowledge 中吗"。检查后发现分析
+结论都记在 knowledge 的分析文里，但**能照着做的规则没有落到 roofs/skill**，
+形状驱动策略只停在 `experiences/`。
+
+**变更 / 结果**：
+- `knowledge/architecture/roofs.md` 新增"半砖屋面必须闭合"：bottom/top/double
+  三种状态的占高、全用 bottom 会每层留 0.5 缝、两条正路（bottom 外圈 +
+  double 内圈，或 top/bottom 交替）、以及"半砖占比高不等于屋面"（卡森豪宅
+  的 top 76.7% 是线脚）。
+- `knowledge/architecture/decoration.md` 新增植物高度规则：土在 y、植物在 y+1。
+- 新增 `knowledge/architecture/shape-driven.md`：形状驱动的适用条件、读参考
+  时该看的四个数、边心距判定、逐层收缩参数、蘑菇比例与镂空屋面两个失败。
+- `skills/minecraft-building/SKILL.md`：管线里加入"体块驱动 / 形状驱动"两条
+  策略；失败表补"屋顶每层镂空""花草埋在土里"两行；参考补 shape-driven。
+- `skills/minecraft-social/SKILL.md`：恢复两处被误删的边界规则（不抢玩家
+  屏幕/菜单、玩家接手即停止控制），此前工作区里是删除状态。
+- 未 push。
+
+**Git**：本地 commit；未 push。
+
 ## 2026-12-12 — 21 个蓝图的结构分析 + 两种分解法
 
 **原因**：玩家要求把其余建筑也拆开看，并学习别人的建筑怎么搭。

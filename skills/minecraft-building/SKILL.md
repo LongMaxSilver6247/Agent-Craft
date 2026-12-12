@@ -29,6 +29,14 @@ Facade → Materials → Color & Shading → Decoration**
 - 后续阶段发现前面阶段的问题，回退修正；不要用装饰遮丑。
 - 装饰最后做；测试新流程时先做一栋**无装饰建筑**。
 
+**两条并行的建造策略**（在 Massing 阶段就要选定，后面换会返工）：
+
+- **体块驱动**：先做加减/挤压/退台的长方体，再切立面。适合方正建筑、石构、
+  住宅。
+- **形状驱动**：先用半砖/楼梯/围栏一圈圈堆出轮廓，再用整块补结构。适合
+  多边形、曲面、层层出檐的塔。做法与失败案例见
+  `../../knowledge/architecture/shape-driven.md`。
+
 ## 可信度标签（每条规则都要标）
 
 - `[EXACT]`：明确的数学或 Minecraft 游戏机制。
@@ -150,6 +158,8 @@ Side  (east):  同上
 | 渐变/墙面像随机撒块 | 没有明度场/层内随机 | 用 color-and-shading 的连续场与参数 |
 | 材料比例/明度比例混为一谈 | 没区分面积与感知 | 分别检查 material ratio 与 value hierarchy |
 | 连续几栋一个样 | 未先定风格/体块方向 | 先定风格/体块/材质；换轮廓/屋顶/材料 |
+| 屋顶每层镂空 | 屋面全用 `[type=bottom]`，层间留 0.5 格 | bottom 外圈 + double 内圈，或 top/bottom 交替（见 roofs.md） |
+| 花草埋在土里 | 植物与土写在同一层 | 土在 y，植物在 y+1；脚本里分开算 |
 
 ## 测试与版本
 
@@ -164,7 +174,7 @@ Side  (east):  同上
 - `structure/SKILL.md`
 - `material-distribution/SKILL.md`
 - `color-and-shading/SKILL.md`
-- `../../knowledge/architecture/`（proportions / roofs / decoration）
+- `../../knowledge/architecture/`（proportions / roofs / decoration / shape-driven）
 - `../../knowledge/block-palette/`（color-theory / gradients / case-studies）
 - `../../knowledge/game-mechanics/commands.md`
 - 来源转写稿：`../../../youtube_transcripts/`（Snarple / AdieCraft / Zach Nagel）
