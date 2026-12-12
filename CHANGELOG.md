@@ -1,5 +1,22 @@
 # CHANGELOG
 
+## 2026-12-12 — Slanted Manor 主视图复刻尝试
+
+**原因**：玩家提供 Snarple "Slanted Manor" 主视图，要求按主视图复刻一个
+类似的屋子，不要求逐块一致。
+
+**变更 / 结果**：
+- 在 x631..669, z82..96 建成石基 + 中央三层 + 两翼侧坡顶 + 白墙角塔
+  + 两侧低翼的庄园；中央前山墙改为深色屋面 + 三扇白色老虎窗。
+- 材料：white_concrete / dark_oak / deepslate / stone_bricks /
+  orange_terracotta（后期改深木）/ waxed_copper / grass / azalea / vine。
+- 约 1674 条命令；截图 `screenshots/2026-12-12-slanted-manor/`。
+- 诚实差距：屋顶面积仍偏小、体量偏窄偏规则、石基绿植偏简单；只做到
+  “同材质语言”，没做到参考的密集屋顶/悬挑花园。单栋只标 TESTED。
+- 记录：`experiences/2026/12-12.md`；未 push。
+
+**Git**：本地 commit；未 push。
+
 ## 2026-12-12 — 弧形屋顶学习与小样（Building 101 Roofs）
 
 **原因**：玩家指出“屋顶要有弧度”是指屋顶剖面从平缓逐渐变陡，并提供了
