@@ -25,7 +25,8 @@ Agent-Craft/
 │   ├── architecture/
 │   │   ├── proportions.md
 │   │   ├── roofs.md
-│   │   └── decoration.md
+│   │   ├── decoration.md
+│   │   └── reading-other-builds.md
 │   ├── block-palette/
 │   │   ├── color-theory.md
 │   │   ├── gradients.md
@@ -56,7 +57,8 @@ Agent-Craft/
         ├── 12-12-exam-03.md
         ├── 12-12-exam-04.md
         ├── 12-12-tower.md
-        └── 12-12-schematics.md
+        ├── 12-12-schematics.md
+        └── 12-12-bathhouse.md
 ```
 
 ## 各目录职责
