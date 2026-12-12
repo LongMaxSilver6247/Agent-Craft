@@ -1,5 +1,25 @@
 # CHANGELOG
 
+## 2026-12-13 — 按实测三带排法重做屋面并验证闭合
+
+**原因**：上一轮只把半砖结论写进 knowledge，没照着建过。玩家要求试一次。
+
+**变更 / 结果**：
+- 逐块读 `六角亭` 中截面，确认参考的每一层是**三带**：
+  外 `bottom` → 中 `double` → 内 `top`；上一层的 `bottom` 压在下一层
+  `top` 那列上，在 y 平面上拼接。
+- 新增 `tools/banded_roof_pavilion.js` 与 `experiences/2026/12-13-banded-roof.md`：
+  在 (1970, 200) 建 15×15 四坡亭（786 块），4 层、每层三带、内收 2。
+- 验证：297 块屋面状态全对，72 组接缝列全部 `top@y` + `bottom@(y+1)`，
+  室内仰视无漏光。截图 `screenshots/2026-12-13-banded-roof/`。
+- `knowledge/architecture/roofs.md` 用实测三带替换"两条模糊正路"的说法，
+  并记录比例副作用：三带 × 内收 2 在 15 格跨度上会读成阶梯金字塔，
+  要改层数/内收，不是改状态。
+- `tools/structure_litematic.py` 补 `__main__` 守卫（import 时不再执行主流程）。
+- 未 push。
+
+**Git**：本地 commit；未 push。
+
 ## 2026-12-12 — 把"半砖三态""植物高度""形状驱动"沉淀进 knowledge / skill
 
 **原因**：玩家问"你有将学到的内容记到 skill 或 knowledge 中吗"。检查后发现分析

@@ -95,33 +95,37 @@ def sym(n):
     if any(k in n for k in ('bricks', 'stone', 'cobble', 'andesite', 'diorite', 'deepslate', 'granite', 'tuff')): return 'S'
     return 'o'
 
-path = sys.argv[1]
-b, size = blocks(path)
-sx, sy, sz = size
-print('size %dx%dx%d  blocks=%d' % (sx, sy, sz, len(b)))
+def _main():
+    path = sys.argv[1]
+    b, size = blocks(path)
+    sx, sy, sz = size
+    print('size %dx%dx%d  blocks=%d' % (sx, sy, sz, len(b)))
 
-print('\n-- layers (y: count, top materials) --')
-for y in range(sy - 1, -1, -1):
-    row = {k[1]: 0 for k in b}
-    layer = [(x, z, n) for (x, yy, z), n in b.items() if yy == y]
-    if not layer: continue
-    cnt = {}
-    for _, _, n in layer:
-        cnt[n.replace('minecraft:', '')] = cnt.get(n.replace('minecraft:', ''), 0) + 1
-    top = sorted(cnt.items(), key=lambda kv: -kv[1])[:4]
-    print('y=%2d n=%-4d %s' % (y, len(layer), ' '.join('%s:%d' % t for t in top)))
+    print('\n-- layers (y: count, top materials) --')
+    for y in range(sy - 1, -1, -1):
+        layer = [(x, z, n) for (x, yy, z), n in b.items() if yy == y]
+        if not layer: continue
+        cnt = {}
+        for _, _, n in layer:
+            cnt[n.replace('minecraft:', '')] = cnt.get(n.replace('minecraft:', ''), 0) + 1
+        top = sorted(cnt.items(), key=lambda kv: -kv[1])[:4]
+        print('y=%2d n=%-4d %s' % (y, len(layer), ' '.join('%s:%d' % t for t in top)))
 
-print('\n-- elevation (z horizontal, y vertical) at x=middle --')
-xmid = sx // 2
-for y in range(sy - 1, -1, -1):
-    line = ''.join(sym(b[(xmid, y, z)]) if (xmid, y, z) in b else '.' for z in range(sz))
-    print('y=%2d |%s|' % (y, line))
+    print('\n-- elevation (z horizontal, y vertical) at x=middle --')
+    xmid = sx // 2
+    for y in range(sy - 1, -1, -1):
+        line = ''.join(sym(b[(xmid, y, z)]) if (xmid, y, z) in b else '.' for z in range(sz))
+        print('y=%2d |%s|' % (y, line))
 
-print('\n-- plan of the most populated layers --')
-for y in range(sy - 1, -1, -1):
-    layer = [(x, z) for (x, yy, z) in b if yy == y]
-    if len(layer) < sx * sz * 0.25: continue
-    if len(layer) < 20: continue
-    print('plan y=%d  n=%d' % (y, len(layer)))
-    for z in range(sz):
-        print('   ' + ''.join(sym(b[(x, y, z)]) if (x, y, z) in b else '.' for x in range(sx)))
+    print('\n-- plan of the most populated layers --')
+    for y in range(sy - 1, -1, -1):
+        layer = [(x, z) for (x, yy, z) in b if yy == y]
+        if len(layer) < sx * sz * 0.25: continue
+        if len(layer) < 20: continue
+        print('plan y=%d  n=%d' % (y, len(layer)))
+        for z in range(sz):
+            print('   ' + ''.join(sym(b[(x, y, z)]) if (x, y, z) in b else '.' for x in range(sx)))
+
+
+if __name__ == '__main__':
+    _main()

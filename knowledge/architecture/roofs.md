@@ -116,6 +116,19 @@
   1. **bottom 外圈 + double 内圈**：外圈露出半格台阶感，内圈补实不透光。
   2. **top / bottom 交替**：`top@y` 占 y+0.5..y+1，`bottom@(y+1)` 占
      y+1..y+1.5，两块正好接上，不需要 double。
+- `[TESTED]` **参考的真实排法是三带**（六角亭 y=19/20 逐块读出的）：
+  同一层从外到内是 `bottom`（檐口）→ `double`（中间整块，做立面）→ `top`（内缘）；
+  上一层的 `bottom` 正好压在下一层 `top` 那一列上，两层在 y 平面上拼接。
+  实测截面（六角亭）：`y=17: bottom bottom full top top` →
+  `y=18: bottom bottom double top` → `y=19: bottom double top` →
+  `y=20: bottom double top`。
+- `[TESTED]` 我在 (1970, 200) 按这个排法建了 15×15 四坡亭验证
+  （`tools/banded_roof_pavilion.js`，786 块）：逐块读回 297 块屋面状态全对，
+  72 组接缝列全部是 `top@y` + `bottom@(y+1)`，室内仰视无漏光。
+  截图 `screenshots/2026-12-13-banded-roof/`。
+- `[TESTED]` 比例副作用：三带每层内收 2 格，屋面会读成**阶梯金字塔**。
+  六角亭不显呆板是因为它有 10 层、17 格跨度；15 格跨度只放 4 层就显得平。
+  小体量要做出坡度，得加层（外檐做到 9–11 格）或把内收改成 1，不是改状态。
 - `[HEURISTIC]` 屋顶型的建筑 double 占比通常很低（凤凰堂 4.8%、
   和风连廊 4.6%）——说明它们走的是交替路线；厚石构 double 占比高
   （唐屋 29.8%）——double 当整块填充料用。
