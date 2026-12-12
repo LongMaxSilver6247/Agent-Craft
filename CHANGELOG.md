@@ -1,5 +1,24 @@
 # CHANGELOG
 
+## 2026-12-12 — 无装饰测试建筑建成（宏观到微观流程）
+
+**原因**：验证重构后的 Requirements → Massing → Proportion → Spatial Layout →
+Structure → Facade → Materials → Color & Shading 流程，不做 Decoration。
+
+**变更 / 结果**：
+- 在 x523..540, z22..36 建成无装饰石木馆：MAIN 15×11（石基+木上层+
+  深板岩双坡）、WING 6×8（单坡）、TOWER 5×5（阶梯尖顶）、PORCH 4×2。
+- 基 y=-32；塔高 19、主楼 17、翼楼 11、门廊 7；主楼双坡脊沿 x；
+  翼楼单坡接主楼东墙；门廊自承重。
+- 石基连续明暗场：stone_bricks/andesite/cobblestone/deepslate/blackstone，
+  deepslate 过渡、黑石少量；上层 spruce + dark oak 框；深板岩屋顶。
+- 1052 条命令；截图 `screenshots/2026-12-12-test-house/`。
+- 问题：翼楼体量偏弱、塔楼贴主楼西墙、北/东窗偏密；单栋只标 TESTED。
+- 经验记录：`experiences/2026/12-12.md`。
+- 未 push。
+
+**Git**：本地 commit；未 push。
+
 ## 2026-12-12 — 重构三个建筑 Skill：宏观到微观流程
 
 **原因**：玩家要求按统一管线重构 building / structure / material-distribution /
