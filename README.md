@@ -26,7 +26,8 @@ Agent-Craft/
 │   │   ├── proportions.md
 │   │   ├── roofs.md
 │   │   ├── decoration.md
-│   │   └── reading-other-builds.md
+│   │   ├── reading-other-builds.md
+│   │   └── how-blueprints-are-built.md
 │   ├── block-palette/
 │   │   ├── color-theory.md
 │   │   ├── gradients.md
