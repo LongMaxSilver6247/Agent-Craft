@@ -1,5 +1,23 @@
 # CHANGELOG
 
+## 2026-12-12 — 清理 Skill：验证记录归入 experiences
+
+**原因**：玩家指出 Skill 不应包含验证记录、样板坐标、命令数和施工日志；
+这些属于 `experiences/`，Skill 只保留可复用流程。
+
+**变更**：
+- `color-and-shading/SKILL.md`：移除验证记录/样板坐标/命令数；保留 Shading
+  工作法、尺度规则、检查表、验证协议；A 石砖盘改为引用 knowledge。
+- `material-distribution/SKILL.md`：移除两轮验证记录；保留原则/流程/协议；
+  记录规则明确写进 experiences。
+- `structure/SKILL.md`：移除 Massing/城堡/小屋/庄园验证记录；保留 8 主题、
+  建筑师流程、失败表、验证协议；验证协议去掉具体尺寸。
+- `experiences/2026/11-29.md` 增加“Skill 验证记录归档”说明；
+  A palette 比例仍在 `knowledge/block-palette/gradients.md`。
+- 未 push。
+
+**Git**：本地 commit；未 push。
+
 ## 2026-11-29 — 实用 A-frame 木屋（对比）
 
 **原因**：玩家要求再搭一间实用的 A-frame 木屋，与奇幻树屋对比。

@@ -8,7 +8,8 @@ description: Distribute Primary/Secondary/Accent materials across building zones
 > 状态：v0.1（2026-11-29 建立）。**Color Palette ≠ Color Distribution。**
 > 本 Skill 只解决“材料放在哪里”；选哪些方块见 `../SKILL.md`、
 > `../color-and-shading/SKILL.md` 与 `knowledge/block-palette/`。
-> 首轮用 5 面测试墙验证中；只有重复有效的做法才升级为通用规则。
+> 验证记录、样板尺寸/坐标、命令数见 `experiences/2026/11-29.md`；
+> Skill 只保留可复用流程。
 
 ## 核心原则
 
@@ -92,7 +93,8 @@ description: Distribute Primary/Secondary/Accent materials across building zones
 - 哪些区域显得杂乱。
 - 具体原因。
 - 下次如何改进。
-- 只有经过实践验证有效的方法，才升级为通用建筑经验。
+- 以上写进 `experiences/YYYY/MM-DD.md`，不要写进 Skill；
+  只有经过多次实践验证有效的方法，才升级为通用建筑经验。
 
 ## 验证协议（首轮）
 
@@ -107,36 +109,10 @@ description: Distribute Primary/Secondary/Accent materials across building zones
 
 记录每种的第一眼观感、远/近效果、问题，并写进 `experiences/`。
 
-## 验证记录
+## 验证记录位置
 
-- 2026-11-29 首轮 5 面 9×5 墙（同一 4 色 palette：white_concrete / calcite /
-  polished_diorite / diorite）：
-  - Uniform：基线，干净但无节奏。
-  - Zoned：底部基础带 + 3 根壁柱，结构感最清楚；Accent 在壁柱中点。
-  - Structured Gradient：上白下灰方向明确；底部 diorite 斑点偏重。
-  - Organic：左下 / 右上 / 中部三块斑，白色主体连续；无孤立单块。
-  - Framed：dark oak 框架 + 十字装饰，结构最清楚；填充保持安静。
-- 首轮结论：先分区域再分材料；主体连续；Secondary 分区；Accent 集中；
-  渐变要有方向/停点；框架是结构不是装饰。仍为 v0.1，待重复验证。
-
-### 第二轮（17×9 大墙，2026-11-29）
-
-- 玩家反馈：9×5 太小，只有 Structured Gradient 勉强可用；Zoned 像竖条，
-  Organic 像随机斑块，Framed 像画框；要求把墙做大。
-- 17×9 重做：
-  - Uniform mix：4 色等量随机混合，无分区（问题基线）。
-  - Zoned：下 2 行基础带 + 上 1 行檐带 + 中间 6 行连续白墙；
-    齿状 calcite/diorite 点缀。水平分区清楚，效果明显改善。
-  - Gradient：上白 → calcite → polished → 下 diorite；多轮减少 diorite，
-    仍显斑驳/锯齿——diorite 的斑点纹理和缺少中间灰度是主因。
-  - Organic：底部湿斑 + 右上雨痕；calcite 晕圈、polished 核心、底部 diorite；
-    仍偏淡/孤立，斑块尺度不够。
-  - Framed：3 柱 + 顶部梁 + 石基座 + 2 个高面板 + 5×5 分层菱形；
-    去掉中横梁/完整底框后，画框/四格窗感减弱，结构更清楚。
-- 结论：尺寸不是唯一问题。Gradient 需要更平滑的中间灰度（可试
-  smooth_stone / light_gray_concrete）或更少 diorite；Organic 需要更大、
-  更连续的底部/边缘斑块；Zoned/Framed 的方向成立。仍为 v0.1，待第三轮
-  或玩家确认。
+验证记录、样板尺寸/坐标、命令数见 `experiences/2026/11-29.md`；
+Skill 只保留可复用流程。
 
 ## 参考
 
