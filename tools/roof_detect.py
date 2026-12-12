@@ -91,6 +91,7 @@ def detect(path):
     seq = [A[y] for y in ys if y >= eave]
     print('    area above eave: ' + ','.join(map(str, seq)))
 
-for p in sys.argv[1:]:
-    try: detect(p)
-    except Exception as e: print(os.path.basename(p) + ' ERROR ' + repr(e))
+if __name__ == '__main__':
+    for p in sys.argv[1:]:
+        try: detect(p)
+        except Exception as e: print(os.path.basename(p) + ' ERROR ' + repr(e))
