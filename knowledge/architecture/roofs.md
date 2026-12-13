@@ -138,6 +138,19 @@
 - 全量统计与逐栋数字见 `how-blueprints-are-built.md` 的"半砖不是一种方块"，
   工具 `tools/slab_states.py`。
 
+## 楼梯坡面：facing 是高的一侧（2026-12-13，TESTED）
+
+- `[EXACT]` 楼梯的 `facing` 表示**踏步高的一侧朝哪**，不是低的一侧。
+  - 南坡（檐口在南、往北升）→ `facing=north`；
+  - 北坡（檐口在北、往南升）→ `facing=south`；
+  - 东西坡同理。
+- `[TESTED]` 在世界里摆 `facing=north/south/east` 三个状态截图确认：
+  `screenshots/2026-12-13-waystation/06-stair-test.png`。
+- `[TESTED]` 双坡屋顶用楼梯做面层时，坡体要用整块（深板岩瓦等）填实，
+  楼梯只做表面一层；否则从室内/山墙侧会看穿。
+- 坡面证据：山间驿站双坡顶，檐 -30、脊 -24，每行升 1 格、收 1 格，
+  两侧各 7 行、共 15 行 × 19 列楼梯，全部朝向正确，无缺口。
+
 ## 来源
 
 - https://minecraft.pl/en/guides/building-guides/roofs-guide
