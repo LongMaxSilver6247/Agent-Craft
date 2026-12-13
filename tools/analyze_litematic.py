@@ -5,7 +5,7 @@ def rd(buf, p):
     t = buf[p]; p += 1
     if t == 0: return None, p
     nl = struct.unpack_from('>H', buf, p)[0]; p += 2
-    name = buf[p:p+nl].decode('utf-8'); p += nl
+    name = buf[p:p+nl].decode('utf-8', errors='replace'); p += nl
     v, p = payload(buf, p, t)
     return (name, v), p
 
@@ -21,7 +21,7 @@ def payload(buf, p, t):
         return list(buf[p:p+n]), p+n
     if t == 8:
         n = struct.unpack_from('>H', buf, p)[0]; p += 2
-        return buf[p:p+n].decode('utf-8'), p+n
+        return buf[p:p+n].decode('utf-8', errors='replace'), p+n
     if t == 9:
         et = buf[p]; p += 1
         n = struct.unpack_from('>i', buf, p)[0]; p += 4
