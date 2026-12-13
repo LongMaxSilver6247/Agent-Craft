@@ -1,0 +1,763 @@
+block	states	geometries	shape	first_dims	first_boxes
+acacia_button	24	16	thin	4x2x6	6..10,14..16,5..11
+acacia_door	32	4	thin	3x16x16	0..3,0..16,0..16
+acacia_fence	5	5	post	4x16x4	6..10,0..16,6..10
+acacia_fence_gate	16	12	composite	2x11x2 | 2x11x2 | 2x3x4 | 2x9x2 | 2x9x2 | 2x3x4 | 2x3x4 | 2x3x4	7..9,5..16,0..2;7..9,5..16,14..16;7..9,6..9,2..6;7..9,6..15,6..8;7..9,6..15,8..10;7..9,6..9,10..14;7..9,12..15,2..6;7..9,12..15,10..14
+acacia_hanging_sign	32	4	composite	14x10x2 | 3x6x0 | 3x4x0 | 3x6x0 | 3x4x0	1..15,0..10,7..9;3..6,10..16,4..4;3..6,11..15,12..12;10..13,10..16,12..12;10..13,11..15,4..4
+acacia_pressure_plate	2	2	thin	14x1x14	1..15,0..1,1..15
+acacia_sapling	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+acacia_shelf	24	8	composite	16x4x2 | 16x16x3 | 16x4x2	0..16,0..4,11..13;0..16,0..16,13..16;0..16,12..16,11..13
+acacia_sign	16	2	composite	16x8x2 | 2x9x2	0..16,9..17,7..9;7..9,0..9,7..9
+acacia_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+acacia_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+acacia_trapdoor	16	6	thin	16x3x16	0..16,0..3,0..16
+acacia_wall_hanging_sign	4	2	composite	4x2x16 | 2x10x14 | 0x2x2 | 0x2x2 | 0x3x2 | 0x3x2	6..10,14..16,0..16;7..9,0..10,1..15;8..8,10..12,2..4;8..8,10..12,12..14;8..8,11..14,2..4;8..8,11..14,12..14
+acacia_wall_sign	4	4	thin	2x8x16	14..16,4..12,0..16
+activator_rail	12	2	thin	16x0x16	0..16,9..9,0..16
+allium	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+amethyst_cluster	6	3	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+andesite_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+andesite_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+andesite_wall	9	9	post	8x16x8	4..12,0..16,4..12
+anvil	4	2	composite	16x6x10 | 12x4x12 | 10x1x8 | 8x5x4	0..16,10..16,3..13;2..14,0..4,2..14;3..13,4..5,4..12;4..12,5..10,6..10
+attached_melon_stem	4	4	composite	16x8x0 | 9x16x0 | 0x8x16	0..16,-1..7,8..8;7..16,0..16,8..8;8..8,-1..7,0..16
+attached_pumpkin_stem	4	4	composite	16x8x0 | 9x16x0 | 0x8x16	0..16,-1..7,8..8;7..16,0..16,8..8;8..8,-1..7,0..16
+azalea	1	1	composite	16x16x0 | 0x11x16 | 16x11x0 | 16x11x0 | 16x0x16 | 0x16x16 | 0x11x16	0..16,0..16,8..8;0..0,5..16,0..16;0..16,5..16,0..0;0..16,5..16,16..16;0..16,16..16,0..16;8..8,0..16,0..16;16..16,5..16,0..16
+azure_bluet	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+bamboo	4	3	thin	2x16x2	7..9,0..16,7..9
+bamboo_button	24	16	thin	4x2x6	6..10,14..16,5..11
+bamboo_door	32	4	thin	3x16x16	0..3,0..16,0..16
+bamboo_fence	5	5	post	4x16x4	6..10,0..16,6..10
+bamboo_fence_gate	16	12	composite	2x11x2 | 2x11x2 | 2x3x4 | 2x9x2 | 2x9x2 | 2x3x4 | 2x3x4 | 2x3x4	7..9,5..16,0..2;7..9,5..16,14..16;7..9,6..9,2..6;7..9,6..15,6..8;7..9,6..15,8..10;7..9,6..9,10..14;7..9,12..15,2..6;7..9,12..15,10..14
+bamboo_hanging_sign	32	4	composite	14x10x2 | 3x6x0 | 3x4x0 | 3x6x0 | 3x4x0	1..15,0..10,7..9;3..6,10..16,4..4;3..6,11..15,12..12;10..13,10..16,12..12;10..13,11..15,4..4
+bamboo_mosaic_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+bamboo_mosaic_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+bamboo_pressure_plate	2	2	thin	14x1x14	1..15,0..1,1..15
+bamboo_sapling	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+bamboo_shelf	24	8	composite	16x4x2 | 16x16x3 | 16x4x2	0..16,0..4,11..13;0..16,0..16,13..16;0..16,12..16,11..13
+bamboo_sign	16	2	composite	16x8x2 | 2x9x2	0..16,9..17,7..9;7..9,0..9,7..9
+bamboo_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+bamboo_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+bamboo_trapdoor	16	6	thin	16x3x16	0..16,0..3,0..16
+bamboo_wall_hanging_sign	4	2	composite	4x2x16 | 2x10x14 | 0x2x2 | 0x2x2 | 0x3x2 | 0x3x2	6..10,14..16,0..16;7..9,0..10,1..15;8..8,10..12,2..4;8..8,10..12,12..14;8..8,11..14,2..4;8..8,11..14,12..14
+bamboo_wall_sign	4	4	thin	2x8x16	14..16,4..12,0..16
+beacon	1	1	composite	16x16x16 | 12x3x12 | 10x11x10	0..16,0..16,0..16;2..14,0..3,2..14;3..13,3..14,3..13
+beetroots	4	1	composite	16x16x0 | 16x16x0 | 0x16x16 | 0x16x16	0..16,-1..15,4..4;0..16,-1..15,12..12;4..4,-1..15,0..16;12..12,-1..15,0..16
+bell	16	9	thin	2x3x2	7..9,13..16,7..9
+big_dripleaf	16	4	composite	0x4x16 | 16x4x0 | 16x4x0 | 16x0x16 | 0x15x6	0..0,11..15,0..16;0..16,11..15,0..0;0..16,11..15,16..16;0..16,15..15,0..16;12..12,0..15,5..11
+big_dripleaf_stem	4	4	thin	0x16x6	12..12,0..16,5..11
+birch_button	24	16	thin	4x2x6	6..10,14..16,5..11
+birch_door	32	4	thin	3x16x16	0..3,0..16,0..16
+birch_fence	5	5	post	4x16x4	6..10,0..16,6..10
+birch_fence_gate	16	12	composite	2x11x2 | 2x11x2 | 2x3x4 | 2x9x2 | 2x9x2 | 2x3x4 | 2x3x4 | 2x3x4	7..9,5..16,0..2;7..9,5..16,14..16;7..9,6..9,2..6;7..9,6..15,6..8;7..9,6..15,8..10;7..9,6..9,10..14;7..9,12..15,2..6;7..9,12..15,10..14
+birch_hanging_sign	32	4	composite	14x10x2 | 3x6x0 | 3x4x0 | 3x6x0 | 3x4x0	1..15,0..10,7..9;3..6,10..16,4..4;3..6,11..15,12..12;10..13,10..16,12..12;10..13,11..15,4..4
+birch_pressure_plate	2	2	thin	14x1x14	1..15,0..1,1..15
+birch_sapling	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+birch_shelf	24	8	composite	16x4x2 | 16x16x3 | 16x4x2	0..16,0..4,11..13;0..16,0..16,13..16;0..16,12..16,11..13
+birch_sign	16	2	composite	16x8x2 | 2x9x2	0..16,9..17,7..9;7..9,0..9,7..9
+birch_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+birch_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+birch_trapdoor	16	6	thin	16x3x16	0..16,0..3,0..16
+birch_wall_hanging_sign	4	2	composite	4x2x16 | 2x10x14 | 0x2x2 | 0x2x2 | 0x3x2 | 0x3x2	6..10,14..16,0..16;7..9,0..10,1..15;8..8,10..12,2..4;8..8,10..12,12..14;8..8,11..14,2..4;8..8,11..14,12..14
+birch_wall_sign	4	4	thin	2x8x16	14..16,4..12,0..16
+black_bed	8	4	composite	16x6x16 | 3x3x3 | 3x3x3	0..16,3..9,0..16;13..16,0..3,0..3;13..16,0..3,13..16
+black_candle	8	4	composite	2x6x2 | 0x1x0	7..9,0..6,7..9;8..8,6..7,8..8
+black_candle_cake	2	1	composite	14x8x14 | 2x6x2 | 0x1x0	1..15,0..8,1..15;7..9,8..14,7..9;8..8,14..15,8..8
+black_carpet	1	1	thin	16x1x16	0..16,0..1,0..16
+black_concrete_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+black_concrete_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+black_stained_glass_pane	9	5	thin	2x16x2	7..9,0..16,7..9
+black_wool_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+black_wool_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+blackstone_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+blackstone_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+blackstone_wall	9	9	post	8x16x8	4..12,0..16,4..12
+blue_bed	8	4	composite	16x6x16 | 3x3x3 | 3x3x3	0..16,3..9,0..16;13..16,0..3,0..3;13..16,0..3,13..16
+blue_candle	8	4	composite	2x6x2 | 0x1x0	7..9,0..6,7..9;8..8,6..7,8..8
+blue_candle_cake	2	1	composite	14x8x14 | 2x6x2 | 0x1x0	1..15,0..8,1..15;7..9,8..14,7..9;8..8,14..15,8..8
+blue_carpet	1	1	thin	16x1x16	0..16,0..1,0..16
+blue_concrete_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+blue_concrete_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+blue_orchid	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+blue_stained_glass_pane	9	5	thin	2x16x2	7..9,0..16,7..9
+blue_wool_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+blue_wool_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+brain_coral	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+brain_coral_fan	1	1	composite	16x0x16 | 16x0x16 | 16x0x16 | 16x0x16	-8..8,0..0,0..16;0..16,0..0,-8..8;0..16,0..0,8..24;8..24,0..0,0..16
+brain_coral_wall_fan	4	1	thin	16x0x16	0..16,8..8,0..16
+brewing_stand	7	3	composite	6x2x6 | 6x2x6 | 2x14x2 | 6x2x6	1..7,0..2,1..7;1..7,0..2,9..15;7..9,0..14,7..9;9..15,0..2,5..11
+brick_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+brick_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+brick_wall	9	9	post	8x16x8	4..12,0..16,4..12
+brown_bed	8	4	composite	16x6x16 | 3x3x3 | 3x3x3	0..16,3..9,0..16;13..16,0..3,0..3;13..16,0..3,13..16
+brown_candle	8	4	composite	2x6x2 | 0x1x0	7..9,0..6,7..9;8..8,6..7,8..8
+brown_candle_cake	2	1	composite	14x8x14 | 2x6x2 | 0x1x0	1..15,0..8,1..15;7..9,8..14,7..9;8..8,14..15,8..8
+brown_carpet	1	1	thin	16x1x16	0..16,0..1,0..16
+brown_concrete_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+brown_concrete_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+brown_mushroom	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+brown_mushroom_block	12	7	thin	16x16x0	0..16,0..16,0..0
+brown_stained_glass_pane	9	5	thin	2x16x2	7..9,0..16,7..9
+brown_wool_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+brown_wool_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+bubble_coral	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+bubble_coral_fan	1	1	composite	16x0x16 | 16x0x16 | 16x0x16 | 16x0x16	-8..8,0..0,0..16;0..16,0..0,-8..8;0..16,0..0,8..24;8..24,0..0,0..16
+bubble_coral_wall_fan	4	1	thin	16x0x16	0..16,8..8,0..16
+bush	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+cactus	1	1	composite	16x16x16 | 16x16x14 | 14x16x16	0..16,0..16,0..16;0..16,0..16,1..15;1..15,0..16,0..16
+cactus_flower	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+cake	7	7	partial	14x8x14	1..15,0..8,1..15
+campfire	8	4	composite	16x4x4 | 16x1x6 | 16x4x4 | 4x4x16 | 4x4x16	0..16,0..4,1..5;0..16,0..1,5..11;0..16,0..4,11..15;1..5,3..7,0..16;11..15,3..7,0..16
+candle	8	4	composite	2x6x2 | 0x1x0	7..9,0..6,7..9;8..8,6..7,8..8
+candle_cake	2	1	composite	14x8x14 | 2x6x2 | 0x1x0	1..15,0..8,1..15;7..9,8..14,7..9;8..8,14..15,8..8
+carrots	8	1	composite	16x16x0 | 16x16x0 | 0x16x16 | 0x16x16	0..16,-1..15,4..4;0..16,-1..15,12..12;4..4,-1..15,0..16;12..12,-1..15,0..16
+cauldron	1	1	composite	4x3x2 | 2x3x2 | 2x3x2 | 4x3x2 | 2x13x16 | 12x13x2 | 12x1x12 | 12x13x2 | 4x3x2 | 4x3x2 | 2x3x2 | 2x3x2 | 2x13x16	0..4,0..3,0..2;0..2,0..3,2..4;0..2,0..3,12..14;0..4,0..3,14..16;0..2,3..16,0..16;2..14,3..16,0..2;2..14,3..4,2..14;2..14,3..16,14..16;12..16,0..3,0..2;12..16,0..3,14..16;14..16,0..3,2..4;14..16,0..3,12..14;14..16,3..16,0..16
+cave_vines	2	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+cave_vines_plant	2	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+cherry_button	24	16	thin	4x2x6	6..10,14..16,5..11
+cherry_door	32	4	thin	3x16x16	0..3,0..16,0..16
+cherry_fence	5	5	post	4x16x4	6..10,0..16,6..10
+cherry_fence_gate	16	12	composite	2x11x2 | 2x11x2 | 2x3x4 | 2x9x2 | 2x9x2 | 2x3x4 | 2x3x4 | 2x3x4	7..9,5..16,0..2;7..9,5..16,14..16;7..9,6..9,2..6;7..9,6..15,6..8;7..9,6..15,8..10;7..9,6..9,10..14;7..9,12..15,2..6;7..9,12..15,10..14
+cherry_hanging_sign	32	4	composite	14x10x2 | 3x6x0 | 3x4x0 | 3x6x0 | 3x4x0	1..15,0..10,7..9;3..6,10..16,4..4;3..6,11..15,12..12;10..13,10..16,12..12;10..13,11..15,4..4
+cherry_pressure_plate	2	2	thin	14x1x14	1..15,0..1,1..15
+cherry_sapling	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+cherry_shelf	24	8	composite	16x4x2 | 16x16x3 | 16x4x2	0..16,0..4,11..13;0..16,0..16,13..16;0..16,12..16,11..13
+cherry_sign	16	2	composite	16x8x2 | 2x9x2	0..16,9..17,7..9;7..9,0..9,7..9
+cherry_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+cherry_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+cherry_trapdoor	16	6	thin	16x3x16	0..16,0..3,0..16
+cherry_wall_hanging_sign	4	2	composite	4x2x16 | 2x10x14 | 0x2x2 | 0x2x2 | 0x3x2 | 0x3x2	6..10,14..16,0..16;7..9,0..10,1..15;8..8,10..12,2..4;8..8,10..12,12..14;8..8,11..14,2..4;8..8,11..14,12..14
+cherry_wall_sign	4	4	thin	2x8x16	14..16,4..12,0..16
+chipped_anvil	4	2	composite	16x6x10 | 12x4x12 | 10x1x8 | 8x5x4	0..16,10..16,3..13;2..14,0..4,2..14;3..13,4..5,4..12;4..12,5..10,6..10
+chorus_flower	6	1	composite	2x12x12 | 12x14x12 | 12x12x2 | 12x12x2 | 12x2x12 | 2x12x12	0..2,2..14,2..14;2..14,0..14,2..14;2..14,2..14,0..2;2..14,2..14,14..16;2..14,14..16,2..14;14..16,2..14,2..14
+chorus_plant	12	11	partial	8x8x4	4..12,4..12,0..4
+cinnabar_brick_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+cinnabar_brick_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+cinnabar_brick_wall	9	9	post	8x16x8	4..12,0..16,4..12
+cinnabar_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+cinnabar_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+cinnabar_wall	9	9	post	8x16x8	4..12,0..16,4..12
+closed_eyeblossom	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+cobbled_deepslate_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+cobbled_deepslate_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+cobbled_deepslate_wall	9	9	post	8x16x8	4..12,0..16,4..12
+cobblestone_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+cobblestone_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+cobblestone_wall	9	9	post	8x16x8	4..12,0..16,4..12
+cobweb	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+cocoa	12	12	composite	4x4x0 | 4x5x4	0..4,12..16,8..8;1..5,7..12,6..10
+comparator	16	16	composite	16x2x16 | 2x5x2 | 2x5x2 | 2x3x2	0..16,0..2,0..16;3..5,2..7,4..6;3..5,2..7,10..12;12..14,2..5,7..9
+composter	9	8	composite	2x16x16 | 16x2x16 | 12x16x2 | 12x16x2 | 2x16x16	0..2,0..16,0..16;0..16,0..2,0..16;2..14,0..16,0..2;2..14,0..16,14..16;14..16,0..16,0..16
+copper_bars	10	10	composite	2x0x2 | 2x0x2	7..9,0..0,7..9;7..9,16..16,7..9
+copper_chain	3	3	composite	16x4x0 | 16x0x4	0..16,6..10,8..8;0..16,8..8,6..10
+copper_door	32	4	thin	3x16x16	0..3,0..16,0..16
+copper_lantern	2	2	composite	6x7x6 | 4x2x4 | 4x2x0 | 0x2x4	5..11,0..7,5..11;6..10,7..9,6..10;6..10,9..11,8..8;8..8,9..11,6..10
+copper_torch	1	1	thin	2x10x2	7..9,0..10,7..9
+copper_trapdoor	16	6	thin	16x3x16	0..16,0..3,0..16
+copper_wall_torch	4	4	thin	2x10x2	-1..1,4..14,7..9
+cornflower	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+crimson_button	24	16	thin	4x2x6	6..10,14..16,5..11
+crimson_door	32	4	thin	3x16x16	0..3,0..16,0..16
+crimson_fence	5	5	post	4x16x4	6..10,0..16,6..10
+crimson_fence_gate	16	12	composite	2x11x2 | 2x11x2 | 2x3x4 | 2x9x2 | 2x9x2 | 2x3x4 | 2x3x4 | 2x3x4	7..9,5..16,0..2;7..9,5..16,14..16;7..9,6..9,2..6;7..9,6..15,6..8;7..9,6..15,8..10;7..9,6..9,10..14;7..9,12..15,2..6;7..9,12..15,10..14
+crimson_fungus	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+crimson_hanging_sign	32	4	composite	14x10x2 | 3x6x0 | 3x4x0 | 3x6x0 | 3x4x0	1..15,0..10,7..9;3..6,10..16,4..4;3..6,11..15,12..12;10..13,10..16,12..12;10..13,11..15,4..4
+crimson_pressure_plate	2	2	thin	14x1x14	1..15,0..1,1..15
+crimson_roots	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+crimson_shelf	24	8	composite	16x4x2 | 16x16x3 | 16x4x2	0..16,0..4,11..13;0..16,0..16,13..16;0..16,12..16,11..13
+crimson_sign	16	2	composite	16x8x2 | 2x9x2	0..16,9..17,7..9;7..9,0..9,7..9
+crimson_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+crimson_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+crimson_trapdoor	16	6	thin	16x3x16	0..16,0..3,0..16
+crimson_wall_hanging_sign	4	2	composite	4x2x16 | 2x10x14 | 0x2x2 | 0x2x2 | 0x3x2 | 0x3x2	6..10,14..16,0..16;7..9,0..10,1..15;8..8,10..12,2..4;8..8,10..12,12..14;8..8,11..14,2..4;8..8,11..14,12..14
+crimson_wall_sign	4	4	thin	2x8x16	14..16,4..12,0..16
+cut_copper_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+cut_copper_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+cut_red_sandstone_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+cut_sandstone_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+cyan_bed	8	4	composite	16x6x16 | 3x3x3 | 3x3x3	0..16,3..9,0..16;13..16,0..3,0..3;13..16,0..3,13..16
+cyan_candle	8	4	composite	2x6x2 | 0x1x0	7..9,0..6,7..9;8..8,6..7,8..8
+cyan_candle_cake	2	1	composite	14x8x14 | 2x6x2 | 0x1x0	1..15,0..8,1..15;7..9,8..14,7..9;8..8,14..15,8..8
+cyan_carpet	1	1	thin	16x1x16	0..16,0..1,0..16
+cyan_concrete_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+cyan_concrete_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+cyan_stained_glass_pane	9	5	thin	2x16x2	7..9,0..16,7..9
+cyan_wool_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+cyan_wool_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+damaged_anvil	4	2	composite	16x6x10 | 12x4x12 | 10x1x8 | 8x5x4	0..16,10..16,3..13;2..14,0..4,2..14;3..13,4..5,4..12;4..12,5..10,6..10
+dandelion	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+dark_oak_button	24	16	thin	4x2x6	6..10,14..16,5..11
+dark_oak_door	32	4	thin	3x16x16	0..3,0..16,0..16
+dark_oak_fence	5	5	post	4x16x4	6..10,0..16,6..10
+dark_oak_fence_gate	16	12	composite	2x11x2 | 2x11x2 | 2x3x4 | 2x9x2 | 2x9x2 | 2x3x4 | 2x3x4 | 2x3x4	7..9,5..16,0..2;7..9,5..16,14..16;7..9,6..9,2..6;7..9,6..15,6..8;7..9,6..15,8..10;7..9,6..9,10..14;7..9,12..15,2..6;7..9,12..15,10..14
+dark_oak_hanging_sign	32	4	composite	14x10x2 | 3x6x0 | 3x4x0 | 3x6x0 | 3x4x0	1..15,0..10,7..9;3..6,10..16,4..4;3..6,11..15,12..12;10..13,10..16,12..12;10..13,11..15,4..4
+dark_oak_pressure_plate	2	2	thin	14x1x14	1..15,0..1,1..15
+dark_oak_sapling	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+dark_oak_shelf	24	8	composite	16x4x2 | 16x16x3 | 16x4x2	0..16,0..4,11..13;0..16,0..16,13..16;0..16,12..16,11..13
+dark_oak_sign	16	2	composite	16x8x2 | 2x9x2	0..16,9..17,7..9;7..9,0..9,7..9
+dark_oak_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+dark_oak_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+dark_oak_trapdoor	16	6	thin	16x3x16	0..16,0..3,0..16
+dark_oak_wall_hanging_sign	4	2	composite	4x2x16 | 2x10x14 | 0x2x2 | 0x2x2 | 0x3x2 | 0x3x2	6..10,14..16,0..16;7..9,0..10,1..15;8..8,10..12,2..4;8..8,10..12,12..14;8..8,11..14,2..4;8..8,11..14,12..14
+dark_oak_wall_sign	4	4	thin	2x8x16	14..16,4..12,0..16
+dark_prismarine_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+dark_prismarine_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+daylight_detector	2	1	partial	16x6x16	0..16,0..6,0..16
+dead_brain_coral	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+dead_brain_coral_fan	1	1	composite	16x0x16 | 16x0x16 | 16x0x16 | 16x0x16	-8..8,0..0,0..16;0..16,0..0,-8..8;0..16,0..0,8..24;8..24,0..0,0..16
+dead_brain_coral_wall_fan	4	1	thin	16x0x16	0..16,8..8,0..16
+dead_bubble_coral	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+dead_bubble_coral_fan	1	1	composite	16x0x16 | 16x0x16 | 16x0x16 | 16x0x16	-8..8,0..0,0..16;0..16,0..0,-8..8;0..16,0..0,8..24;8..24,0..0,0..16
+dead_bubble_coral_wall_fan	4	1	thin	16x0x16	0..16,8..8,0..16
+dead_bush	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+dead_fire_coral	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+dead_fire_coral_fan	1	1	composite	16x0x16 | 16x0x16 | 16x0x16 | 16x0x16	-8..8,0..0,0..16;0..16,0..0,-8..8;0..16,0..0,8..24;8..24,0..0,0..16
+dead_fire_coral_wall_fan	4	1	thin	16x0x16	0..16,8..8,0..16
+dead_horn_coral	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+dead_horn_coral_fan	1	1	composite	16x0x16 | 16x0x16 | 16x0x16 | 16x0x16	-8..8,0..0,0..16;0..16,0..0,-8..8;0..16,0..0,8..24;8..24,0..0,0..16
+dead_horn_coral_wall_fan	4	1	thin	16x0x16	0..16,8..8,0..16
+dead_tube_coral	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+dead_tube_coral_fan	1	1	composite	16x0x16 | 16x0x16 | 16x0x16 | 16x0x16	-8..8,0..0,0..16;0..16,0..0,-8..8;0..16,0..0,8..24;8..24,0..0,0..16
+dead_tube_coral_wall_fan	4	1	thin	16x0x16	0..16,8..8,0..16
+deepslate_brick_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+deepslate_brick_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+deepslate_brick_wall	9	9	post	8x16x8	4..12,0..16,4..12
+deepslate_tile_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+deepslate_tile_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+deepslate_tile_wall	9	9	post	8x16x8	4..12,0..16,4..12
+detector_rail	12	2	thin	16x0x16	0..16,9..9,0..16
+diorite_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+diorite_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+diorite_wall	9	9	post	8x16x8	4..12,0..16,4..12
+dirt_path	1	1	partial	16x15x16	0..16,0..15,0..16
+dragon_egg	1	1	composite	14x5x14 | 12x10x12 | 10x13x10 | 8x1x8 | 6x1x6 | 4x1x4	1..15,3..8,1..15;2..14,1..11,2..14;3..13,0..13,3..13;4..12,13..14,4..12;5..11,14..15,5..11;6..10,15..16,6..10
+dried_ghast	16	4	composite	10x10x10 | 2x1x3 | 2x1x3 | 2x1x3 | 2x1x3 | 3x1x2 | 3x1x2	3..13,0..10,3..13;5..7,0..1,0..3;5..7,0..1,13..16;9..11,0..1,0..3;9..11,0..1,13..16;13..16,0..1,5..7;13..16,0..1,9..11
+enchanting_table	1	1	partial	16x12x16	0..16,0..12,0..16
+end_portal_frame	8	2	partial	16x13x16	0..16,0..13,0..16
+end_rod	6	6	composite	4x1x4 | 2x15x2	6..10,15..16,6..10;7..9,0..15,7..9
+end_stone_brick_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+end_stone_brick_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+end_stone_brick_wall	9	9	post	8x16x8	4..12,0..16,4..12
+exposed_copper_bars	10	10	composite	2x0x2 | 2x0x2	7..9,0..0,7..9;7..9,16..16,7..9
+exposed_copper_chain	3	3	composite	16x4x0 | 16x0x4	0..16,6..10,8..8;0..16,8..8,6..10
+exposed_copper_door	32	4	thin	3x16x16	0..3,0..16,0..16
+exposed_copper_lantern	2	2	composite	6x7x6 | 4x2x4 | 4x2x0 | 0x2x4	5..11,0..7,5..11;6..10,7..9,6..10;6..10,9..11,8..8;8..8,9..11,6..10
+exposed_copper_trapdoor	16	6	thin	16x3x16	0..16,0..3,0..16
+exposed_cut_copper_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+exposed_cut_copper_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+exposed_lightning_rod	12	7	composite	4x4x4 | 2x12x2	6..10,0..4,6..10;7..9,4..16,7..9
+farmland	8	1	partial	16x15x16	0..16,0..15,0..16
+fern	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+fire	6	6	composite	16x22x0 | 16x22x0 | 0x22x16 | 0x22x16	0..16,0..22,7..7;0..16,0..22,9..9;7..7,0..22,0..16;9..9,0..22,0..16
+fire_coral	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+fire_coral_fan	1	1	composite	16x0x16 | 16x0x16 | 16x0x16 | 16x0x16	-8..8,0..0,0..16;0..16,0..0,-8..8;0..16,0..0,8..24;8..24,0..0,0..16
+fire_coral_wall_fan	4	1	thin	16x0x16	0..16,8..8,0..16
+firefly_bush	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+flower_pot	1	1	composite	1x6x6 | 4x6x1 | 4x4x4 | 4x6x1 | 1x6x6	5..6,0..6,5..11;6..10,0..6,5..6;6..10,0..4,6..10;6..10,0..6,10..11;10..11,0..6,5..11
+flowering_azalea	1	1	composite	16x16x0 | 0x11x16 | 16x11x0 | 16x11x0 | 16x0x16 | 0x16x16 | 0x11x16	0..16,0..16,8..8;0..0,5..16,0..16;0..16,5..16,0..0;0..16,5..16,16..16;0..16,16..16,0..16;8..8,0..16,0..16;16..16,5..16,0..16
+frogspawn	1	1	thin	16x0x16	0..16,0..0,0..16
+glass_pane	9	5	thin	2x16x2	7..9,0..16,7..9
+glow_item_frame	2	2	composite	12x1x1 | 1x10x1 | 12x1x1 | 10x10x0 | 1x10x1	2..14,2..3,15..16;2..3,3..13,15..16;2..14,13..14,15..16;3..13,3..13,16..16;13..14,3..13,15..16
+glow_lichen	7	6	thin	16x16x0	0..16,0..16,0..0
+golden_dandelion	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+granite_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+granite_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+granite_wall	9	9	post	8x16x8	4..12,0..16,4..12
+gray_bed	8	4	composite	16x6x16 | 3x3x3 | 3x3x3	0..16,3..9,0..16;13..16,0..3,0..3;13..16,0..3,13..16
+gray_candle	8	4	composite	2x6x2 | 0x1x0	7..9,0..6,7..9;8..8,6..7,8..8
+gray_candle_cake	2	1	composite	14x8x14 | 2x6x2 | 0x1x0	1..15,0..8,1..15;7..9,8..14,7..9;8..8,14..15,8..8
+gray_carpet	1	1	thin	16x1x16	0..16,0..1,0..16
+gray_concrete_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+gray_concrete_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+gray_stained_glass_pane	9	5	thin	2x16x2	7..9,0..16,7..9
+gray_wool_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+gray_wool_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+green_bed	8	4	composite	16x6x16 | 3x3x3 | 3x3x3	0..16,3..9,0..16;13..16,0..3,0..3;13..16,0..3,13..16
+green_candle	8	4	composite	2x6x2 | 0x1x0	7..9,0..6,7..9;8..8,6..7,8..8
+green_candle_cake	2	1	composite	14x8x14 | 2x6x2 | 0x1x0	1..15,0..8,1..15;7..9,8..14,7..9;8..8,14..15,8..8
+green_carpet	1	1	thin	16x1x16	0..16,0..1,0..16
+green_concrete_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+green_concrete_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+green_stained_glass_pane	9	5	thin	2x16x2	7..9,0..16,7..9
+green_wool_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+green_wool_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+grindstone	12	8	composite	12x12x8 | 6x6x2 | 6x6x2 | 4x7x2 | 4x7x2	2..14,0..12,4..12;5..11,3..9,2..4;5..11,3..9,12..14;6..10,9..16,2..4;6..10,9..16,12..14
+hanging_roots	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+heavy_core	1	1	partial	8x8x8	4..12,0..8,4..12
+heavy_weighted_pressure_plate	16	2	thin	14x1x14	1..15,0..1,1..15
+honey_block	1	1	composite	16x16x16 | 14x14x14	0..16,0..16,0..16;1..15,1..15,1..15
+hopper	5	5	composite	16x1x16 | 2x5x16 | 12x5x2 | 12x5x2 | 8x6x8 | 4x4x4 | 2x5x16	0..16,10..11,0..16;0..2,11..16,0..16;2..14,11..16,0..2;2..14,11..16,14..16;4..12,4..10,4..12;6..10,0..4,6..10;14..16,11..16,0..16
+horn_coral	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+horn_coral_fan	1	1	composite	16x0x16 | 16x0x16 | 16x0x16 | 16x0x16	-8..8,0..0,0..16;0..16,0..0,-8..8;0..16,0..0,8..24;8..24,0..0,0..16
+horn_coral_wall_fan	4	1	thin	16x0x16	0..16,8..8,0..16
+iron_bars	10	10	composite	2x0x2 | 2x0x2	7..9,0..0,7..9;7..9,16..16,7..9
+iron_chain	3	3	composite	16x4x0 | 16x0x4	0..16,6..10,8..8;0..16,8..8,6..10
+iron_door	32	4	thin	3x16x16	0..3,0..16,0..16
+iron_trapdoor	16	6	thin	16x3x16	0..16,0..3,0..16
+item_frame	2	2	composite	12x1x1 | 1x10x1 | 12x1x1 | 10x10x0 | 1x10x1	2..14,2..3,15..16;2..3,3..13,15..16;2..14,13..14,15..16;3..13,3..13,16..16;13..14,3..13,15..16
+jungle_button	24	16	thin	4x2x6	6..10,14..16,5..11
+jungle_door	32	4	thin	3x16x16	0..3,0..16,0..16
+jungle_fence	5	5	post	4x16x4	6..10,0..16,6..10
+jungle_fence_gate	16	12	composite	2x11x2 | 2x11x2 | 2x3x4 | 2x9x2 | 2x9x2 | 2x3x4 | 2x3x4 | 2x3x4	7..9,5..16,0..2;7..9,5..16,14..16;7..9,6..9,2..6;7..9,6..15,6..8;7..9,6..15,8..10;7..9,6..9,10..14;7..9,12..15,2..6;7..9,12..15,10..14
+jungle_hanging_sign	32	4	composite	14x10x2 | 3x6x0 | 3x4x0 | 3x6x0 | 3x4x0	1..15,0..10,7..9;3..6,10..16,4..4;3..6,11..15,12..12;10..13,10..16,12..12;10..13,11..15,4..4
+jungle_pressure_plate	2	2	thin	14x1x14	1..15,0..1,1..15
+jungle_sapling	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+jungle_shelf	24	8	composite	16x4x2 | 16x16x3 | 16x4x2	0..16,0..4,11..13;0..16,0..16,13..16;0..16,12..16,11..13
+jungle_sign	16	2	composite	16x8x2 | 2x9x2	0..16,9..17,7..9;7..9,0..9,7..9
+jungle_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+jungle_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+jungle_trapdoor	16	6	thin	16x3x16	0..16,0..3,0..16
+jungle_wall_hanging_sign	4	2	composite	4x2x16 | 2x10x14 | 0x2x2 | 0x2x2 | 0x3x2 | 0x3x2	6..10,14..16,0..16;7..9,0..10,1..15;8..8,10..12,2..4;8..8,10..12,12..14;8..8,11..14,2..4;8..8,11..14,12..14
+jungle_wall_sign	4	4	thin	2x8x16	14..16,4..12,0..16
+kelp	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+kelp_plant	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+ladder	4	4	thin	0x16x16	15..15,0..16,0..16
+lantern	2	2	composite	6x7x6 | 4x2x4 | 4x2x0 | 0x2x4	5..11,0..7,5..11;6..10,7..9,6..10;6..10,9..11,8..8;8..8,9..11,6..10
+large_amethyst_bud	6	3	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+large_fern	2	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+lava_cauldron	1	1	composite	4x3x2 | 2x3x2 | 2x3x2 | 4x3x2 | 2x13x16 | 12x13x2 | 12x1x12 | 12x13x2 | 12x11x12 | 4x3x2 | 4x3x2 | 2x3x2 | 2x3x2 | 2x13x16	0..4,0..3,0..2;0..2,0..3,2..4;0..2,0..3,12..14;0..4,0..3,14..16;0..2,3..16,0..16;2..14,3..16,0..2;2..14,3..4,2..14;2..14,3..16,14..16;2..14,4..15,2..14;12..16,0..3,0..2;12..16,0..3,14..16;14..16,0..3,2..4;14..16,0..3,12..14;14..16,3..16,0..16
+leaf_litter	16	9	thin	8x0x8	0..8,0..0,0..8
+lectern	4	4	composite	16x2x16 | 13x4x16 | 8x13x8	0..16,0..2,0..16;3..16,12..16,0..16;4..12,2..15,4..12
+lever	24	8	composite	8x3x6 | 2x10x2	4..12,13..16,5..11;7..9,5..15,7..9
+light_blue_bed	8	4	composite	16x6x16 | 3x3x3 | 3x3x3	0..16,3..9,0..16;13..16,0..3,0..3;13..16,0..3,13..16
+light_blue_candle	8	4	composite	2x6x2 | 0x1x0	7..9,0..6,7..9;8..8,6..7,8..8
+light_blue_candle_cake	2	1	composite	14x8x14 | 2x6x2 | 0x1x0	1..15,0..8,1..15;7..9,8..14,7..9;8..8,14..15,8..8
+light_blue_carpet	1	1	thin	16x1x16	0..16,0..1,0..16
+light_blue_concrete_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+light_blue_concrete_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+light_blue_stained_glass_pane	9	5	thin	2x16x2	7..9,0..16,7..9
+light_blue_wool_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+light_blue_wool_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+light_gray_bed	8	4	composite	16x6x16 | 3x3x3 | 3x3x3	0..16,3..9,0..16;13..16,0..3,0..3;13..16,0..3,13..16
+light_gray_candle	8	4	composite	2x6x2 | 0x1x0	7..9,0..6,7..9;8..8,6..7,8..8
+light_gray_candle_cake	2	1	composite	14x8x14 | 2x6x2 | 0x1x0	1..15,0..8,1..15;7..9,8..14,7..9;8..8,14..15,8..8
+light_gray_carpet	1	1	thin	16x1x16	0..16,0..1,0..16
+light_gray_concrete_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+light_gray_concrete_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+light_gray_stained_glass_pane	9	5	thin	2x16x2	7..9,0..16,7..9
+light_gray_wool_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+light_gray_wool_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+light_weighted_pressure_plate	16	2	thin	14x1x14	1..15,0..1,1..15
+lightning_rod	12	7	composite	4x4x4 | 2x12x2	6..10,0..4,6..10;7..9,4..16,7..9
+lilac	2	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+lily_of_the_valley	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+lily_pad	1	1	thin	16x0x16	0..16,0..0,0..16
+lime_bed	8	4	composite	16x6x16 | 3x3x3 | 3x3x3	0..16,3..9,0..16;13..16,0..3,0..3;13..16,0..3,13..16
+lime_candle	8	4	composite	2x6x2 | 0x1x0	7..9,0..6,7..9;8..8,6..7,8..8
+lime_candle_cake	2	1	composite	14x8x14 | 2x6x2 | 0x1x0	1..15,0..8,1..15;7..9,8..14,7..9;8..8,14..15,8..8
+lime_carpet	1	1	thin	16x1x16	0..16,0..1,0..16
+lime_concrete_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+lime_concrete_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+lime_stained_glass_pane	9	5	thin	2x16x2	7..9,0..16,7..9
+lime_wool_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+lime_wool_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+magenta_bed	8	4	composite	16x6x16 | 3x3x3 | 3x3x3	0..16,3..9,0..16;13..16,0..3,0..3;13..16,0..3,13..16
+magenta_candle	8	4	composite	2x6x2 | 0x1x0	7..9,0..6,7..9;8..8,6..7,8..8
+magenta_candle_cake	2	1	composite	14x8x14 | 2x6x2 | 0x1x0	1..15,0..8,1..15;7..9,8..14,7..9;8..8,14..15,8..8
+magenta_carpet	1	1	thin	16x1x16	0..16,0..1,0..16
+magenta_concrete_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+magenta_concrete_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+magenta_stained_glass_pane	9	5	thin	2x16x2	7..9,0..16,7..9
+magenta_wool_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+magenta_wool_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+mangrove_button	24	16	thin	4x2x6	6..10,14..16,5..11
+mangrove_door	32	4	thin	3x16x16	0..3,0..16,0..16
+mangrove_fence	5	5	post	4x16x4	6..10,0..16,6..10
+mangrove_fence_gate	16	12	composite	2x11x2 | 2x11x2 | 2x3x4 | 2x9x2 | 2x9x2 | 2x3x4 | 2x3x4 | 2x3x4	7..9,5..16,0..2;7..9,5..16,14..16;7..9,6..9,2..6;7..9,6..15,6..8;7..9,6..15,8..10;7..9,6..9,10..14;7..9,12..15,2..6;7..9,12..15,10..14
+mangrove_hanging_sign	32	4	composite	14x10x2 | 3x6x0 | 3x4x0 | 3x6x0 | 3x4x0	1..15,0..10,7..9;3..6,10..16,4..4;3..6,11..15,12..12;10..13,10..16,12..12;10..13,11..15,4..4
+mangrove_pressure_plate	2	2	thin	14x1x14	1..15,0..1,1..15
+mangrove_propagule	10	6	composite	8x6x0 | 2x9x0 | 0x9x2 | 0x6x8	4..12,9..15,8..8;7..9,0..9,8..8;8..8,0..9,7..9;8..8,9..15,4..12
+mangrove_roots	1	1	composite	0x16x16 | 16x0x16 | 16x16x0 | 16x16x0 | 16x16x0 | 16x0x16 | 0x16x16 | 0x16x16	0..0,0..16,0..16;0..16,0..0,0..16;0..16,0..16,0..0;0..16,0..16,8..8;0..16,0..16,16..16;0..16,16..16,0..16;8..8,0..16,0..16;16..16,0..16,0..16
+mangrove_shelf	24	8	composite	16x4x2 | 16x16x3 | 16x4x2	0..16,0..4,11..13;0..16,0..16,13..16;0..16,12..16,11..13
+mangrove_sign	16	2	composite	16x8x2 | 2x9x2	0..16,9..17,7..9;7..9,0..9,7..9
+mangrove_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+mangrove_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+mangrove_trapdoor	16	6	thin	16x3x16	0..16,0..3,0..16
+mangrove_wall_hanging_sign	4	2	composite	4x2x16 | 2x10x14 | 0x2x2 | 0x2x2 | 0x3x2 | 0x3x2	6..10,14..16,0..16;7..9,0..10,1..15;8..8,10..12,2..4;8..8,10..12,12..14;8..8,11..14,2..4;8..8,11..14,12..14
+mangrove_wall_sign	4	4	thin	2x8x16	14..16,4..12,0..16
+medium_amethyst_bud	6	3	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+melon_stem	8	8	composite	16x2x0 | 0x2x16	0..16,-1..1,8..8;8..8,-1..1,0..16
+moss_carpet	1	1	thin	16x1x16	0..16,0..1,0..16
+mossy_cobblestone_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+mossy_cobblestone_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+mossy_cobblestone_wall	9	9	post	8x16x8	4..12,0..16,4..12
+mossy_stone_brick_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+mossy_stone_brick_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+mossy_stone_brick_wall	9	9	post	8x16x8	4..12,0..16,4..12
+mud_brick_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+mud_brick_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+mud_brick_wall	9	9	post	8x16x8	4..12,0..16,4..12
+mushroom_stem	12	7	thin	16x16x0	0..16,0..16,0..0
+nether_brick_fence	5	5	post	4x16x4	6..10,0..16,6..10
+nether_brick_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+nether_brick_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+nether_brick_wall	9	9	post	8x16x8	4..12,0..16,4..12
+nether_portal	2	2	partial	16x16x4	0..16,0..16,6..10
+nether_sprouts	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+nether_wart	4	1	composite	16x16x0 | 16x16x0 | 0x16x16 | 0x16x16	0..16,-1..15,4..4;0..16,-1..15,12..12;4..4,-1..15,0..16;12..12,-1..15,0..16
+oak_button	24	16	thin	4x2x6	6..10,14..16,5..11
+oak_door	32	4	thin	3x16x16	0..3,0..16,0..16
+oak_fence	5	5	post	4x16x4	6..10,0..16,6..10
+oak_fence_gate	16	12	composite	2x11x2 | 2x11x2 | 2x3x4 | 2x9x2 | 2x9x2 | 2x3x4 | 2x3x4 | 2x3x4	7..9,5..16,0..2;7..9,5..16,14..16;7..9,6..9,2..6;7..9,6..15,6..8;7..9,6..15,8..10;7..9,6..9,10..14;7..9,12..15,2..6;7..9,12..15,10..14
+oak_hanging_sign	32	4	composite	14x10x2 | 3x6x0 | 3x4x0 | 3x6x0 | 3x4x0	1..15,0..10,7..9;3..6,10..16,4..4;3..6,11..15,12..12;10..13,10..16,12..12;10..13,11..15,4..4
+oak_pressure_plate	2	2	thin	14x1x14	1..15,0..1,1..15
+oak_sapling	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+oak_shelf	24	8	composite	16x4x2 | 16x16x3 | 16x4x2	0..16,0..4,11..13;0..16,0..16,13..16;0..16,12..16,11..13
+oak_sign	16	2	composite	16x8x2 | 2x9x2	0..16,9..17,7..9;7..9,0..9,7..9
+oak_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+oak_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+oak_trapdoor	16	6	thin	16x3x16	0..16,0..3,0..16
+oak_wall_hanging_sign	4	2	composite	4x2x16 | 2x10x14 | 0x2x2 | 0x2x2 | 0x3x2 | 0x3x2	6..10,14..16,0..16;7..9,0..10,1..15;8..8,10..12,2..4;8..8,10..12,12..14;8..8,11..14,2..4;8..8,11..14,12..14
+oak_wall_sign	4	4	thin	2x8x16	14..16,4..12,0..16
+open_eyeblossom	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+orange_bed	8	4	composite	16x6x16 | 3x3x3 | 3x3x3	0..16,3..9,0..16;13..16,0..3,0..3;13..16,0..3,13..16
+orange_candle	8	4	composite	2x6x2 | 0x1x0	7..9,0..6,7..9;8..8,6..7,8..8
+orange_candle_cake	2	1	composite	14x8x14 | 2x6x2 | 0x1x0	1..15,0..8,1..15;7..9,8..14,7..9;8..8,14..15,8..8
+orange_carpet	1	1	thin	16x1x16	0..16,0..1,0..16
+orange_concrete_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+orange_concrete_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+orange_stained_glass_pane	9	5	thin	2x16x2	7..9,0..16,7..9
+orange_tulip	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+orange_wool_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+orange_wool_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+oxeye_daisy	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+oxidized_copper_bars	10	10	composite	2x0x2 | 2x0x2	7..9,0..0,7..9;7..9,16..16,7..9
+oxidized_copper_chain	3	3	composite	16x4x0 | 16x0x4	0..16,6..10,8..8;0..16,8..8,6..10
+oxidized_copper_door	32	4	thin	3x16x16	0..3,0..16,0..16
+oxidized_copper_lantern	2	2	composite	6x7x6 | 4x2x4 | 4x2x0 | 0x2x4	5..11,0..7,5..11;6..10,7..9,6..10;6..10,9..11,8..8;8..8,9..11,6..10
+oxidized_copper_trapdoor	16	6	thin	16x3x16	0..16,0..3,0..16
+oxidized_cut_copper_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+oxidized_cut_copper_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+oxidized_lightning_rod	12	7	composite	4x4x4 | 2x12x2	6..10,0..4,6..10;7..9,4..16,7..9
+pale_hanging_moss	2	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+pale_moss_carpet	10	5	thin	16x1x16	0..16,0..1,0..16
+pale_oak_button	24	16	thin	4x2x6	6..10,14..16,5..11
+pale_oak_door	32	4	thin	3x16x16	0..3,0..16,0..16
+pale_oak_fence	5	5	post	4x16x4	6..10,0..16,6..10
+pale_oak_fence_gate	16	12	composite	2x11x2 | 2x11x2 | 2x3x4 | 2x9x2 | 2x9x2 | 2x3x4 | 2x3x4 | 2x3x4	7..9,5..16,0..2;7..9,5..16,14..16;7..9,6..9,2..6;7..9,6..15,6..8;7..9,6..15,8..10;7..9,6..9,10..14;7..9,12..15,2..6;7..9,12..15,10..14
+pale_oak_hanging_sign	32	4	composite	14x10x2 | 3x6x0 | 3x4x0 | 3x6x0 | 3x4x0	1..15,0..10,7..9;3..6,10..16,4..4;3..6,11..15,12..12;10..13,10..16,12..12;10..13,11..15,4..4
+pale_oak_pressure_plate	2	2	thin	14x1x14	1..15,0..1,1..15
+pale_oak_sapling	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+pale_oak_shelf	24	8	composite	16x4x2 | 16x16x3 | 16x4x2	0..16,0..4,11..13;0..16,0..16,13..16;0..16,12..16,11..13
+pale_oak_sign	16	2	composite	16x8x2 | 2x9x2	0..16,9..17,7..9;7..9,0..9,7..9
+pale_oak_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+pale_oak_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+pale_oak_trapdoor	16	6	thin	16x3x16	0..16,0..3,0..16
+pale_oak_wall_hanging_sign	4	2	composite	4x2x16 | 2x10x14 | 0x2x2 | 0x2x2 | 0x3x2 | 0x3x2	6..10,14..16,0..16;7..9,0..10,1..15;8..8,10..12,2..4;8..8,10..12,12..14;8..8,11..14,2..4;8..8,11..14,12..14
+pale_oak_wall_sign	4	4	thin	2x8x16	14..16,4..12,0..16
+peony	2	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+petrified_oak_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+pink_bed	8	4	composite	16x6x16 | 3x3x3 | 3x3x3	0..16,3..9,0..16;13..16,0..3,0..3;13..16,0..3,13..16
+pink_candle	8	4	composite	2x6x2 | 0x1x0	7..9,0..6,7..9;8..8,6..7,8..8
+pink_candle_cake	2	1	composite	14x8x14 | 2x6x2 | 0x1x0	1..15,0..8,1..15;7..9,8..14,7..9;8..8,14..15,8..8
+pink_carpet	1	1	thin	16x1x16	0..16,0..1,0..16
+pink_concrete_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+pink_concrete_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+pink_petals	16	16	composite	8x0x8 | 0x3x1 | 1x3x0 | 1x3x0 | 0x3x1 | 0x3x1 | 1x3x0	0..8,3..3,0..8;4..4,0..3,-3..-2;4..5,0..3,-2..-2;4..5,0..3,3..3;5..5,0..3,2..3;9..9,0..3,0..1;9..10,0..3,0..0
+pink_stained_glass_pane	9	5	thin	2x16x2	7..9,0..16,7..9
+pink_tulip	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+pink_wool_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+pink_wool_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+piston_head	24	12	composite	16x4x16 | 4x16x4	0..16,12..16,0..16;6..10,-4..12,6..10
+pitcher_crop	10	8	partial	6x4x6	5..11,-1..3,5..11
+pitcher_plant	2	1	composite	16x16x0 | 0x16x16	0..16,-5..11,8..8;8..8,-5..11,0..16
+pointed_dripstone	10	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+polished_andesite_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+polished_andesite_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+polished_blackstone_brick_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+polished_blackstone_brick_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+polished_blackstone_brick_wall	9	9	post	8x16x8	4..12,0..16,4..12
+polished_blackstone_button	24	16	thin	4x2x6	6..10,14..16,5..11
+polished_blackstone_pressure_plate	2	2	thin	14x1x14	1..15,0..1,1..15
+polished_blackstone_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+polished_blackstone_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+polished_blackstone_wall	9	9	post	8x16x8	4..12,0..16,4..12
+polished_cinnabar_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+polished_cinnabar_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+polished_cinnabar_wall	9	9	post	8x16x8	4..12,0..16,4..12
+polished_deepslate_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+polished_deepslate_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+polished_deepslate_wall	9	9	post	8x16x8	4..12,0..16,4..12
+polished_diorite_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+polished_diorite_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+polished_granite_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+polished_granite_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+polished_sulfur_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+polished_sulfur_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+polished_sulfur_wall	9	9	post	8x16x8	4..12,0..16,4..12
+polished_tuff_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+polished_tuff_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+polished_tuff_wall	9	9	post	8x16x8	4..12,0..16,4..12
+poplar_button	24	16	thin	4x2x6	6..10,14..16,5..11
+poplar_door	32	4	thin	3x16x16	0..3,0..16,0..16
+poplar_fence	5	5	post	4x16x4	6..10,0..16,6..10
+poplar_fence_gate	16	12	composite	2x11x2 | 2x11x2 | 2x3x4 | 2x9x2 | 2x9x2 | 2x3x4 | 2x3x4 | 2x3x4	7..9,5..16,0..2;7..9,5..16,14..16;7..9,6..9,2..6;7..9,6..15,6..8;7..9,6..15,8..10;7..9,6..9,10..14;7..9,12..15,2..6;7..9,12..15,10..14
+poplar_hanging_sign	32	4	composite	14x10x2 | 3x6x0 | 3x4x0 | 3x6x0 | 3x4x0	1..15,0..10,7..9;3..6,10..16,4..4;3..6,11..15,12..12;10..13,10..16,12..12;10..13,11..15,4..4
+poplar_pressure_plate	2	2	thin	14x1x14	1..15,0..1,1..15
+poplar_sapling	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+poplar_shelf	24	8	composite	16x4x2 | 16x16x3 | 16x4x2	0..16,0..4,11..13;0..16,0..16,13..16;0..16,12..16,11..13
+poplar_sign	16	2	composite	16x8x2 | 2x9x2	0..16,9..17,7..9;7..9,0..9,7..9
+poplar_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+poplar_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+poplar_trapdoor	16	6	thin	16x3x16	0..16,0..3,0..16
+poplar_wall_hanging_sign	4	2	composite	4x2x16 | 2x10x14 | 0x2x2 | 0x2x2 | 0x3x2 | 0x3x2	6..10,14..16,0..16;7..9,0..10,1..15;8..8,10..12,2..4;8..8,10..12,12..14;8..8,11..14,2..4;8..8,11..14,12..14
+poplar_wall_sign	4	4	thin	2x8x16	14..16,4..12,0..16
+poppy	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+potatoes	8	1	composite	16x16x0 | 16x16x0 | 0x16x16 | 0x16x16	0..16,-1..15,4..4;0..16,-1..15,12..12;4..4,-1..15,0..16;12..12,-1..15,0..16
+potted_acacia_sapling	1	1	composite	10x12x0 | 1x6x6 | 4x6x1 | 4x4x4 | 4x6x1 | 0x12x10 | 1x6x6	3..13,4..16,8..8;5..6,0..6,5..11;6..10,0..6,5..6;6..10,0..4,6..10;6..10,0..6,10..11;8..8,4..16,3..13;10..11,0..6,5..11
+potted_allium	1	1	composite	10x12x0 | 1x6x6 | 4x6x1 | 4x4x4 | 4x6x1 | 0x12x10 | 1x6x6	3..13,4..16,8..8;5..6,0..6,5..11;6..10,0..6,5..6;6..10,0..4,6..10;6..10,0..6,10..11;8..8,4..16,3..13;10..11,0..6,5..11
+potted_azalea_bush	1	1	composite	10x12x0 | 0x8x8 | 8x8x0 | 8x8x0 | 8x0x8 | 1x6x6 | 4x6x1 | 4x4x4 | 4x6x1 | 0x12x10 | 1x6x6 | 0x8x8	3..13,4..16,8..8;4..4,8..16,4..12;4..12,8..16,4..4;4..12,8..16,12..12;4..12,16..16,4..12;5..6,0..6,5..11;6..10,0..6,5..6;6..10,0..4,6..10;6..10,0..6,10..11;8..8,4..16,3..13;10..11,0..6,5..11;12..12,8..16,4..12
+potted_azure_bluet	1	1	composite	10x12x0 | 1x6x6 | 4x6x1 | 4x4x4 | 4x6x1 | 0x12x10 | 1x6x6	3..13,4..16,8..8;5..6,0..6,5..11;6..10,0..6,5..6;6..10,0..4,6..10;6..10,0..6,10..11;8..8,4..16,3..13;10..11,0..6,5..11
+potted_bamboo	1	1	composite	16x16x0 | 1x6x6 | 4x6x1 | 4x4x4 | 4x6x1 | 2x16x2 | 1x6x6	0..16,2..18,8..8;5..6,0..6,5..11;6..10,0..6,5..6;6..10,0..4,6..10;6..10,0..6,10..11;7..9,0..16,7..9;10..11,0..6,5..11
+potted_birch_sapling	1	1	composite	10x12x0 | 1x6x6 | 4x6x1 | 4x4x4 | 4x6x1 | 0x12x10 | 1x6x6	3..13,4..16,8..8;5..6,0..6,5..11;6..10,0..6,5..6;6..10,0..4,6..10;6..10,0..6,10..11;8..8,4..16,3..13;10..11,0..6,5..11
+potted_blue_orchid	1	1	composite	10x12x0 | 1x6x6 | 4x6x1 | 4x4x4 | 4x6x1 | 0x12x10 | 1x6x6	3..13,4..16,8..8;5..6,0..6,5..11;6..10,0..6,5..6;6..10,0..4,6..10;6..10,0..6,10..11;8..8,4..16,3..13;10..11,0..6,5..11
+potted_brown_mushroom	1	1	composite	10x12x0 | 1x6x6 | 4x6x1 | 4x4x4 | 4x6x1 | 0x12x10 | 1x6x6	3..13,4..16,8..8;5..6,0..6,5..11;6..10,0..6,5..6;6..10,0..4,6..10;6..10,0..6,10..11;8..8,4..16,3..13;10..11,0..6,5..11
+potted_cactus	1	1	composite	6x6x6 | 4x11x4	5..11,0..6,5..11;6..10,5..16,6..10
+potted_cherry_sapling	1	1	composite	10x12x0 | 1x6x6 | 4x6x1 | 4x4x4 | 4x6x1 | 0x12x10 | 1x6x6	3..13,4..16,8..8;5..6,0..6,5..11;6..10,0..6,5..6;6..10,0..4,6..10;6..10,0..6,10..11;8..8,4..16,3..13;10..11,0..6,5..11
+potted_closed_eyeblossom	1	1	composite	10x12x0 | 1x6x6 | 4x6x1 | 4x4x4 | 4x6x1 | 0x12x10 | 1x6x6	3..13,4..16,8..8;5..6,0..6,5..11;6..10,0..6,5..6;6..10,0..4,6..10;6..10,0..6,10..11;8..8,4..16,3..13;10..11,0..6,5..11
+potted_cornflower	1	1	composite	10x12x0 | 1x6x6 | 4x6x1 | 4x4x4 | 4x6x1 | 0x12x10 | 1x6x6	3..13,4..16,8..8;5..6,0..6,5..11;6..10,0..6,5..6;6..10,0..4,6..10;6..10,0..6,10..11;8..8,4..16,3..13;10..11,0..6,5..11
+potted_crimson_fungus	1	1	composite	10x12x0 | 1x6x6 | 4x6x1 | 4x4x4 | 4x6x1 | 0x12x10 | 1x6x6	3..13,4..16,8..8;5..6,0..6,5..11;6..10,0..6,5..6;6..10,0..4,6..10;6..10,0..6,10..11;8..8,4..16,3..13;10..11,0..6,5..11
+potted_crimson_roots	1	1	composite	10x12x0 | 1x6x6 | 4x6x1 | 4x4x4 | 4x6x1 | 0x12x10 | 1x6x6	3..13,4..16,8..8;5..6,0..6,5..11;6..10,0..6,5..6;6..10,0..4,6..10;6..10,0..6,10..11;8..8,4..16,3..13;10..11,0..6,5..11
+potted_dandelion	1	1	composite	10x12x0 | 1x6x6 | 4x6x1 | 4x4x4 | 4x6x1 | 0x12x10 | 1x6x6	3..13,4..16,8..8;5..6,0..6,5..11;6..10,0..6,5..6;6..10,0..4,6..10;6..10,0..6,10..11;8..8,4..16,3..13;10..11,0..6,5..11
+potted_dark_oak_sapling	1	1	composite	10x12x0 | 1x6x6 | 4x6x1 | 4x4x4 | 4x6x1 | 0x12x10 | 1x6x6	3..13,4..16,8..8;5..6,0..6,5..11;6..10,0..6,5..6;6..10,0..4,6..10;6..10,0..6,10..11;8..8,4..16,3..13;10..11,0..6,5..11
+potted_dead_bush	1	1	composite	10x12x0 | 1x6x6 | 4x6x1 | 4x4x4 | 4x6x1 | 0x12x10 | 1x6x6	3..13,4..16,8..8;5..6,0..6,5..11;6..10,0..6,5..6;6..10,0..4,6..10;6..10,0..6,10..11;8..8,4..16,3..13;10..11,0..6,5..11
+potted_fern	1	1	composite	10x12x0 | 1x6x6 | 4x6x1 | 4x4x4 | 4x6x1 | 0x12x10 | 1x6x6	3..13,4..16,8..8;5..6,0..6,5..11;6..10,0..6,5..6;6..10,0..4,6..10;6..10,0..6,10..11;8..8,4..16,3..13;10..11,0..6,5..11
+potted_flowering_azalea_bush	1	1	composite	10x12x0 | 0x8x8 | 8x8x0 | 8x8x0 | 8x0x8 | 1x6x6 | 4x6x1 | 4x4x4 | 4x6x1 | 0x12x10 | 1x6x6 | 0x8x8	3..13,4..16,8..8;4..4,8..16,4..12;4..12,8..16,4..4;4..12,8..16,12..12;4..12,16..16,4..12;5..6,0..6,5..11;6..10,0..6,5..6;6..10,0..4,6..10;6..10,0..6,10..11;8..8,4..16,3..13;10..11,0..6,5..11;12..12,8..16,4..12
+potted_golden_dandelion	1	1	composite	10x12x0 | 1x6x6 | 4x6x1 | 4x4x4 | 4x6x1 | 0x12x10 | 1x6x6	3..13,4..16,8..8;5..6,0..6,5..11;6..10,0..6,5..6;6..10,0..4,6..10;6..10,0..6,10..11;8..8,4..16,3..13;10..11,0..6,5..11
+potted_jungle_sapling	1	1	composite	10x12x0 | 1x6x6 | 4x6x1 | 4x4x4 | 4x6x1 | 0x12x10 | 1x6x6	3..13,4..16,8..8;5..6,0..6,5..11;6..10,0..6,5..6;6..10,0..4,6..10;6..10,0..6,10..11;8..8,4..16,3..13;10..11,0..6,5..11
+potted_lily_of_the_valley	1	1	composite	10x12x0 | 1x6x6 | 4x6x1 | 4x4x4 | 4x6x1 | 0x12x10 | 1x6x6	3..13,4..16,8..8;5..6,0..6,5..11;6..10,0..6,5..6;6..10,0..4,6..10;6..10,0..6,10..11;8..8,4..16,3..13;10..11,0..6,5..11
+potted_mangrove_propagule	1	1	composite	8x6x0 | 1x6x6 | 4x6x1 | 4x4x4 | 4x6x1 | 2x9x0 | 0x9x2 | 0x6x8 | 1x6x6	4..12,9..15,8..8;5..6,0..6,5..11;6..10,0..6,5..6;6..10,0..4,6..10;6..10,0..6,10..11;7..9,0..9,8..8;8..8,0..9,7..9;8..8,9..15,4..12;10..11,0..6,5..11
+potted_oak_sapling	1	1	composite	10x12x0 | 1x6x6 | 4x6x1 | 4x4x4 | 4x6x1 | 0x12x10 | 1x6x6	3..13,4..16,8..8;5..6,0..6,5..11;6..10,0..6,5..6;6..10,0..4,6..10;6..10,0..6,10..11;8..8,4..16,3..13;10..11,0..6,5..11
+potted_open_eyeblossom	1	1	composite	10x12x0 | 1x6x6 | 4x6x1 | 4x4x4 | 4x6x1 | 0x12x10 | 1x6x6	3..13,4..16,8..8;5..6,0..6,5..11;6..10,0..6,5..6;6..10,0..4,6..10;6..10,0..6,10..11;8..8,4..16,3..13;10..11,0..6,5..11
+potted_orange_tulip	1	1	composite	10x12x0 | 1x6x6 | 4x6x1 | 4x4x4 | 4x6x1 | 0x12x10 | 1x6x6	3..13,4..16,8..8;5..6,0..6,5..11;6..10,0..6,5..6;6..10,0..4,6..10;6..10,0..6,10..11;8..8,4..16,3..13;10..11,0..6,5..11
+potted_oxeye_daisy	1	1	composite	10x12x0 | 1x6x6 | 4x6x1 | 4x4x4 | 4x6x1 | 0x12x10 | 1x6x6	3..13,4..16,8..8;5..6,0..6,5..11;6..10,0..6,5..6;6..10,0..4,6..10;6..10,0..6,10..11;8..8,4..16,3..13;10..11,0..6,5..11
+potted_pale_oak_sapling	1	1	composite	10x12x0 | 1x6x6 | 4x6x1 | 4x4x4 | 4x6x1 | 0x12x10 | 1x6x6	3..13,4..16,8..8;5..6,0..6,5..11;6..10,0..6,5..6;6..10,0..4,6..10;6..10,0..6,10..11;8..8,4..16,3..13;10..11,0..6,5..11
+potted_pink_tulip	1	1	composite	10x12x0 | 1x6x6 | 4x6x1 | 4x4x4 | 4x6x1 | 0x12x10 | 1x6x6	3..13,4..16,8..8;5..6,0..6,5..11;6..10,0..6,5..6;6..10,0..4,6..10;6..10,0..6,10..11;8..8,4..16,3..13;10..11,0..6,5..11
+potted_poplar_sapling	1	1	composite	10x12x0 | 1x6x6 | 4x6x1 | 4x4x4 | 4x6x1 | 0x12x10 | 1x6x6	3..13,4..16,8..8;5..6,0..6,5..11;6..10,0..6,5..6;6..10,0..4,6..10;6..10,0..6,10..11;8..8,4..16,3..13;10..11,0..6,5..11
+potted_poppy	1	1	composite	10x12x0 | 1x6x6 | 4x6x1 | 4x4x4 | 4x6x1 | 0x12x10 | 1x6x6	3..13,4..16,8..8;5..6,0..6,5..11;6..10,0..6,5..6;6..10,0..4,6..10;6..10,0..6,10..11;8..8,4..16,3..13;10..11,0..6,5..11
+potted_red_mushroom	1	1	composite	10x12x0 | 1x6x6 | 4x6x1 | 4x4x4 | 4x6x1 | 0x12x10 | 1x6x6	3..13,4..16,8..8;5..6,0..6,5..11;6..10,0..6,5..6;6..10,0..4,6..10;6..10,0..6,10..11;8..8,4..16,3..13;10..11,0..6,5..11
+potted_red_tulip	1	1	composite	10x12x0 | 1x6x6 | 4x6x1 | 4x4x4 | 4x6x1 | 0x12x10 | 1x6x6	3..13,4..16,8..8;5..6,0..6,5..11;6..10,0..6,5..6;6..10,0..4,6..10;6..10,0..6,10..11;8..8,4..16,3..13;10..11,0..6,5..11
+potted_spruce_sapling	1	1	composite	10x12x0 | 1x6x6 | 4x6x1 | 4x4x4 | 4x6x1 | 0x12x10 | 1x6x6	3..13,4..16,8..8;5..6,0..6,5..11;6..10,0..6,5..6;6..10,0..4,6..10;6..10,0..6,10..11;8..8,4..16,3..13;10..11,0..6,5..11
+potted_torchflower	1	1	composite	10x12x0 | 1x6x6 | 4x6x1 | 4x4x4 | 4x6x1 | 0x12x10 | 1x6x6	3..13,4..16,8..8;5..6,0..6,5..11;6..10,0..6,5..6;6..10,0..4,6..10;6..10,0..6,10..11;8..8,4..16,3..13;10..11,0..6,5..11
+potted_warped_fungus	1	1	composite	10x12x0 | 1x6x6 | 4x6x1 | 4x4x4 | 4x6x1 | 0x12x10 | 1x6x6	3..13,4..16,8..8;5..6,0..6,5..11;6..10,0..6,5..6;6..10,0..4,6..10;6..10,0..6,10..11;8..8,4..16,3..13;10..11,0..6,5..11
+potted_warped_roots	1	1	composite	10x12x0 | 1x6x6 | 4x6x1 | 4x4x4 | 4x6x1 | 0x12x10 | 1x6x6	3..13,4..16,8..8;5..6,0..6,5..11;6..10,0..6,5..6;6..10,0..4,6..10;6..10,0..6,10..11;8..8,4..16,3..13;10..11,0..6,5..11
+potted_white_tulip	1	1	composite	10x12x0 | 1x6x6 | 4x6x1 | 4x4x4 | 4x6x1 | 0x12x10 | 1x6x6	3..13,4..16,8..8;5..6,0..6,5..11;6..10,0..6,5..6;6..10,0..4,6..10;6..10,0..6,10..11;8..8,4..16,3..13;10..11,0..6,5..11
+potted_wither_rose	1	1	composite	10x12x0 | 1x6x6 | 4x6x1 | 4x4x4 | 4x6x1 | 0x12x10 | 1x6x6	3..13,4..16,8..8;5..6,0..6,5..11;6..10,0..6,5..6;6..10,0..4,6..10;6..10,0..6,10..11;8..8,4..16,3..13;10..11,0..6,5..11
+powder_snow	1	1	composite	0x16x16 | 16x0x16 | 16x16x0 | 16x16x0 | 16x0x16 | 0x16x16	0..0,0..16,0..16;0..16,0..0,0..16;0..16,0..16,0..0;0..16,0..16,16..16;0..16,16..16,0..16;16..16,0..16,0..16
+powder_snow_cauldron	3	3	composite	4x3x2 | 2x3x2 | 2x3x2 | 4x3x2 | 2x13x16 | 12x13x2 | 12x1x12 | 12x13x2 | 12x5x12 | 4x3x2 | 4x3x2 | 2x3x2 | 2x3x2 | 2x13x16	0..4,0..3,0..2;0..2,0..3,2..4;0..2,0..3,12..14;0..4,0..3,14..16;0..2,3..16,0..16;2..14,3..16,0..2;2..14,3..4,2..14;2..14,3..16,14..16;2..14,4..9,2..14;12..16,0..3,0..2;12..16,0..3,14..16;14..16,0..3,2..4;14..16,0..3,12..14;14..16,3..16,0..16
+powered_rail	12	2	thin	16x0x16	0..16,9..9,0..16
+prismarine_brick_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+prismarine_brick_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+prismarine_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+prismarine_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+prismarine_wall	9	9	post	8x16x8	4..12,0..16,4..12
+pumpkin_stem	8	8	composite	16x2x0 | 0x2x16	0..16,-1..1,8..8;8..8,-1..1,0..16
+purple_bed	8	4	composite	16x6x16 | 3x3x3 | 3x3x3	0..16,3..9,0..16;13..16,0..3,0..3;13..16,0..3,13..16
+purple_candle	8	4	composite	2x6x2 | 0x1x0	7..9,0..6,7..9;8..8,6..7,8..8
+purple_candle_cake	2	1	composite	14x8x14 | 2x6x2 | 0x1x0	1..15,0..8,1..15;7..9,8..14,7..9;8..8,14..15,8..8
+purple_carpet	1	1	thin	16x1x16	0..16,0..1,0..16
+purple_concrete_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+purple_concrete_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+purple_stained_glass_pane	9	5	thin	2x16x2	7..9,0..16,7..9
+purple_wool_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+purple_wool_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+purpur_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+purpur_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+quartz_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+quartz_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+rail	10	2	thin	16x0x16	0..16,9..9,0..16
+red_bed	8	4	composite	16x6x16 | 3x3x3 | 3x3x3	0..16,3..9,0..16;13..16,0..3,0..3;13..16,0..3,13..16
+red_candle	8	4	composite	2x6x2 | 0x1x0	7..9,0..6,7..9;8..8,6..7,8..8
+red_candle_cake	2	1	composite	14x8x14 | 2x6x2 | 0x1x0	1..15,0..8,1..15;7..9,8..14,7..9;8..8,14..15,8..8
+red_carpet	1	1	thin	16x1x16	0..16,0..1,0..16
+red_concrete_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+red_concrete_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+red_mushroom	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+red_mushroom_block	12	7	thin	16x16x0	0..16,0..16,0..0
+red_nether_brick_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+red_nether_brick_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+red_nether_brick_wall	9	9	post	8x16x8	4..12,0..16,4..12
+red_sandstone_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+red_sandstone_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+red_sandstone_wall	9	9	post	8x16x8	4..12,0..16,4..12
+red_shrub	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+red_stained_glass_pane	9	5	thin	2x16x2	7..9,0..16,7..9
+red_tulip	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+red_wool_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+red_wool_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+redstone_torch	2	2	thin	2x10x2	7..9,0..10,7..9
+redstone_wall_torch	8	8	thin	2x10x2	-1..1,4..14,7..9
+redstone_wire	9	6	thin	16x0x16	0..16,0..0,0..16
+repeater	64	60	composite	16x2x16 | 2x5x2 | 2x5x2	0..16,0..2,0..16;8..10,2..7,7..9;12..14,2..7,7..9
+resin_brick_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+resin_brick_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+resin_brick_wall	9	9	post	8x16x8	4..12,0..16,4..12
+resin_clump	7	6	thin	16x16x0	0..16,0..16,0..0
+rose_bush	2	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+sandstone_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+sandstone_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+sandstone_wall	9	9	post	8x16x8	4..12,0..16,4..12
+scaffolding	2	2	composite	2x16x2 | 2x16x2 | 2x2x12 | 16x0x16 | 12x2x2 | 12x2x2 | 2x16x2 | 2x16x2 | 2x2x12	0..2,0..16,0..2;0..2,0..16,14..16;0..2,14..16,2..14;0..16,16..16,0..16;2..14,14..16,0..2;2..14,14..16,14..16;14..16,0..16,0..2;14..16,0..16,14..16;14..16,14..16,2..14
+sculk_shrieker	2	1	composite	16x8x16 | 0x7x14 | 14x7x0 | 14x7x14 | 14x7x0 | 14x0x14 | 0x7x14	0..16,0..8,0..16;1..1,8..15,1..15;1..15,8..15,1..1;1..15,8..15,1..15;1..15,8..15,15..15;1..15,15..15,1..15;15..15,8..15,1..15
+sculk_vein	7	6	thin	16x16x0	0..16,0..16,0..0
+sea_pickle	8	8	composite	4x6x4 | 4x0x4	6..10,0..6,6..10;6..10,6..6,6..10
+seagrass	1	1	composite	16x16x0 | 16x16x0 | 0x16x16 | 0x16x16	0..16,0..16,4..4;0..16,0..16,12..12;4..4,0..16,0..16;12..12,0..16,0..16
+shelf_mushroom	8	8	composite	7x2x10 | 4x1x6	9..16,9..11,3..13;12..16,8..9,5..11
+short_dry_grass	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+short_grass	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+slime_block	1	1	composite	16x16x16 | 10x10x10	0..16,0..16,0..16;3..13,3..13,3..13
+small_amethyst_bud	6	3	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+small_dripleaf	8	6	thin	0x16x8	8..8,0..16,4..12
+smooth_quartz_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+smooth_quartz_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+smooth_red_sandstone_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+smooth_red_sandstone_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+smooth_sandstone_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+smooth_sandstone_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+smooth_stone_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+sniffer_egg	3	1	partial	14x16x12	1..15,0..16,2..14
+snow	8	8	composite	16x2x16 | -16x2x16	0..16,0..2,0..16;16..0,0..2,0..16
+soul_campfire	8	4	composite	16x4x4 | 16x1x6 | 16x4x4 | 4x4x16 | 4x4x16	0..16,0..4,1..5;0..16,0..1,5..11;0..16,0..4,11..15;1..5,3..7,0..16;11..15,3..7,0..16
+soul_fire	1	1	thin	0x22x16	16..16,0..22,0..16
+soul_lantern	2	2	composite	6x7x6 | 4x2x4 | 4x2x0 | 0x2x4	5..11,0..7,5..11;6..10,7..9,6..10;6..10,9..11,8..8;8..8,9..11,6..10
+soul_torch	1	1	thin	2x10x2	7..9,0..10,7..9
+soul_wall_torch	4	4	thin	2x10x2	-1..1,4..14,7..9
+spawner	1	1	composite	16x16x16 | -16x16x16	0..16,0..16,0..16;16..0,0..16,0..16
+spore_blossom	1	1	composite	16x0x16 | 16x0x16 | 16x0x16 | 14x0x14 | 16x0x16	-8..8,16..16,0..16;0..16,16..16,-8..8;0..16,16..16,8..24;1..15,16..16,1..15;8..24,16..16,0..16
+spruce_button	24	16	thin	4x2x6	6..10,14..16,5..11
+spruce_door	32	4	thin	3x16x16	0..3,0..16,0..16
+spruce_fence	5	5	post	4x16x4	6..10,0..16,6..10
+spruce_fence_gate	16	12	composite	2x11x2 | 2x11x2 | 2x3x4 | 2x9x2 | 2x9x2 | 2x3x4 | 2x3x4 | 2x3x4	7..9,5..16,0..2;7..9,5..16,14..16;7..9,6..9,2..6;7..9,6..15,6..8;7..9,6..15,8..10;7..9,6..9,10..14;7..9,12..15,2..6;7..9,12..15,10..14
+spruce_hanging_sign	32	4	composite	14x10x2 | 3x6x0 | 3x4x0 | 3x6x0 | 3x4x0	1..15,0..10,7..9;3..6,10..16,4..4;3..6,11..15,12..12;10..13,10..16,12..12;10..13,11..15,4..4
+spruce_pressure_plate	2	2	thin	14x1x14	1..15,0..1,1..15
+spruce_sapling	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+spruce_shelf	24	8	composite	16x4x2 | 16x16x3 | 16x4x2	0..16,0..4,11..13;0..16,0..16,13..16;0..16,12..16,11..13
+spruce_sign	16	2	composite	16x8x2 | 2x9x2	0..16,9..17,7..9;7..9,0..9,7..9
+spruce_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+spruce_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+spruce_trapdoor	16	6	thin	16x3x16	0..16,0..3,0..16
+spruce_wall_hanging_sign	4	2	composite	4x2x16 | 2x10x14 | 0x2x2 | 0x2x2 | 0x3x2 | 0x3x2	6..10,14..16,0..16;7..9,0..10,1..15;8..8,10..12,2..4;8..8,10..12,12..14;8..8,11..14,2..4;8..8,11..14,12..14
+spruce_wall_sign	4	4	thin	2x8x16	14..16,4..12,0..16
+stone_brick_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+stone_brick_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+stone_brick_wall	9	9	post	8x16x8	4..12,0..16,4..12
+stone_button	24	16	thin	4x2x6	6..10,14..16,5..11
+stone_pressure_plate	2	2	thin	14x1x14	1..15,0..1,1..15
+stone_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+stone_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+stonecutter	4	2	composite	16x9x16 | 0x7x14	0..16,0..9,0..16;8..8,9..16,1..15
+straw_bed	8	8	composite	16x0x3 | 16x4x16 | 16x0x3 | 3x0x16	0..16,0..0,-3..0;0..16,0..4,0..16;0..16,0..0,16..19;16..19,0..0,0..16
+sugar_cane	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+sulfur_brick_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+sulfur_brick_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+sulfur_brick_wall	9	9	post	8x16x8	4..12,0..16,4..12
+sulfur_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+sulfur_spike	10	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+sulfur_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+sulfur_wall	9	9	post	8x16x8	4..12,0..16,4..12
+sunflower	2	2	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+sweet_berry_bush	4	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+tall_dry_grass	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+tall_grass	2	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+tall_seagrass	2	1	composite	16x16x0 | 16x16x0 | 0x16x16 | 0x16x16	0..16,0..16,4..4;0..16,0..16,12..12;4..4,0..16,0..16;12..12,0..16,0..16
+torch	1	1	thin	2x10x2	7..9,0..10,7..9
+torchflower	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+torchflower_crop	2	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+trial_spawner	12	1	composite	16x16x16 | -16x16x16	0..16,0..16,0..16;16..0,0..16,0..16
+tripwire	32	15	composite	0x0x4 | 0x0x4 | 0x0x4 | 0x0x4	8..8,2..2,0..4;8..8,2..2,4..8;8..8,2..2,8..12;8..8,2..2,12..16
+tripwire_hook	16	16	composite	4x1x4 | 0x1x2 | 1x1x0 | 1x1x0 | 0x1x2 | 4x2x2 | 2x8x4	8..12,4..5,6..10;9..9,4..5,7..9;9..10,4..5,7..7;9..10,4..5,9..9;10..10,4..5,7..9;10..14,5..7,7..9;14..16,1..9,6..10
+tube_coral	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+tube_coral_fan	1	1	composite	16x0x16 | 16x0x16 | 16x0x16 | 16x0x16	-8..8,0..0,0..16;0..16,0..0,-8..8;0..16,0..0,8..24;8..24,0..0,0..16
+tube_coral_wall_fan	4	1	thin	16x0x16	0..16,8..8,0..16
+tuff_brick_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+tuff_brick_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+tuff_brick_wall	9	9	post	8x16x8	4..12,0..16,4..12
+tuff_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+tuff_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+tuff_wall	9	9	post	8x16x8	4..12,0..16,4..12
+turtle_egg	12	4	partial	4x7x4	8..12,0..7,5..9
+twisting_vines	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+twisting_vines_plant	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+vault	32	2	composite	16x16x16 | 16x13x16	0..16,0..16,0..16;0..16,3..16,0..16
+vine	6	5	thin	16x16x0	0..16,0..16,1..1
+wall_torch	4	4	thin	2x10x2	-1..1,4..14,7..9
+warped_button	24	16	thin	4x2x6	6..10,14..16,5..11
+warped_door	32	4	thin	3x16x16	0..3,0..16,0..16
+warped_fence	5	5	post	4x16x4	6..10,0..16,6..10
+warped_fence_gate	16	12	composite	2x11x2 | 2x11x2 | 2x3x4 | 2x9x2 | 2x9x2 | 2x3x4 | 2x3x4 | 2x3x4	7..9,5..16,0..2;7..9,5..16,14..16;7..9,6..9,2..6;7..9,6..15,6..8;7..9,6..15,8..10;7..9,6..9,10..14;7..9,12..15,2..6;7..9,12..15,10..14
+warped_fungus	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+warped_hanging_sign	32	4	composite	14x10x2 | 3x6x0 | 3x4x0 | 3x6x0 | 3x4x0	1..15,0..10,7..9;3..6,10..16,4..4;3..6,11..15,12..12;10..13,10..16,12..12;10..13,11..15,4..4
+warped_pressure_plate	2	2	thin	14x1x14	1..15,0..1,1..15
+warped_roots	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+warped_shelf	24	8	composite	16x4x2 | 16x16x3 | 16x4x2	0..16,0..4,11..13;0..16,0..16,13..16;0..16,12..16,11..13
+warped_sign	16	2	composite	16x8x2 | 2x9x2	0..16,9..17,7..9;7..9,0..9,7..9
+warped_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+warped_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+warped_trapdoor	16	6	thin	16x3x16	0..16,0..3,0..16
+warped_wall_hanging_sign	4	2	composite	4x2x16 | 2x10x14 | 0x2x2 | 0x2x2 | 0x3x2 | 0x3x2	6..10,14..16,0..16;7..9,0..10,1..15;8..8,10..12,2..4;8..8,10..12,12..14;8..8,11..14,2..4;8..8,11..14,12..14
+warped_wall_sign	4	4	thin	2x8x16	14..16,4..12,0..16
+water_cauldron	3	3	composite	4x3x2 | 2x3x2 | 2x3x2 | 4x3x2 | 2x13x16 | 12x13x2 | 12x1x12 | 12x13x2 | 12x5x12 | 4x3x2 | 4x3x2 | 2x3x2 | 2x3x2 | 2x13x16	0..4,0..3,0..2;0..2,0..3,2..4;0..2,0..3,12..14;0..4,0..3,14..16;0..2,3..16,0..16;2..14,3..16,0..2;2..14,3..4,2..14;2..14,3..16,14..16;2..14,4..9,2..14;12..16,0..3,0..2;12..16,0..3,14..16;14..16,0..3,2..4;14..16,0..3,12..14;14..16,3..16,0..16
+waxed_copper_bars	10	10	composite	2x0x2 | 2x0x2	7..9,0..0,7..9;7..9,16..16,7..9
+waxed_copper_chain	3	3	composite	16x4x0 | 16x0x4	0..16,6..10,8..8;0..16,8..8,6..10
+waxed_copper_door	32	4	thin	3x16x16	0..3,0..16,0..16
+waxed_copper_lantern	2	2	composite	6x7x6 | 4x2x4 | 4x2x0 | 0x2x4	5..11,0..7,5..11;6..10,7..9,6..10;6..10,9..11,8..8;8..8,9..11,6..10
+waxed_copper_trapdoor	16	6	thin	16x3x16	0..16,0..3,0..16
+waxed_cut_copper_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+waxed_cut_copper_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+waxed_exposed_copper_bars	10	10	composite	2x0x2 | 2x0x2	7..9,0..0,7..9;7..9,16..16,7..9
+waxed_exposed_copper_chain	3	3	composite	16x4x0 | 16x0x4	0..16,6..10,8..8;0..16,8..8,6..10
+waxed_exposed_copper_door	32	4	thin	3x16x16	0..3,0..16,0..16
+waxed_exposed_copper_lantern	2	2	composite	6x7x6 | 4x2x4 | 4x2x0 | 0x2x4	5..11,0..7,5..11;6..10,7..9,6..10;6..10,9..11,8..8;8..8,9..11,6..10
+waxed_exposed_copper_trapdoor	16	6	thin	16x3x16	0..16,0..3,0..16
+waxed_exposed_cut_copper_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+waxed_exposed_cut_copper_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+waxed_exposed_lightning_rod	12	7	composite	4x4x4 | 2x12x2	6..10,0..4,6..10;7..9,4..16,7..9
+waxed_lightning_rod	12	7	composite	4x4x4 | 2x12x2	6..10,0..4,6..10;7..9,4..16,7..9
+waxed_oxidized_copper_bars	10	10	composite	2x0x2 | 2x0x2	7..9,0..0,7..9;7..9,16..16,7..9
+waxed_oxidized_copper_chain	3	3	composite	16x4x0 | 16x0x4	0..16,6..10,8..8;0..16,8..8,6..10
+waxed_oxidized_copper_door	32	4	thin	3x16x16	0..3,0..16,0..16
+waxed_oxidized_copper_lantern	2	2	composite	6x7x6 | 4x2x4 | 4x2x0 | 0x2x4	5..11,0..7,5..11;6..10,7..9,6..10;6..10,9..11,8..8;8..8,9..11,6..10
+waxed_oxidized_copper_trapdoor	16	6	thin	16x3x16	0..16,0..3,0..16
+waxed_oxidized_cut_copper_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+waxed_oxidized_cut_copper_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+waxed_oxidized_lightning_rod	12	7	composite	4x4x4 | 2x12x2	6..10,0..4,6..10;7..9,4..16,7..9
+waxed_weathered_copper_bars	10	10	composite	2x0x2 | 2x0x2	7..9,0..0,7..9;7..9,16..16,7..9
+waxed_weathered_copper_chain	3	3	composite	16x4x0 | 16x0x4	0..16,6..10,8..8;0..16,8..8,6..10
+waxed_weathered_copper_door	32	4	thin	3x16x16	0..3,0..16,0..16
+waxed_weathered_copper_lantern	2	2	composite	6x7x6 | 4x2x4 | 4x2x0 | 0x2x4	5..11,0..7,5..11;6..10,7..9,6..10;6..10,9..11,8..8;8..8,9..11,6..10
+waxed_weathered_copper_trapdoor	16	6	thin	16x3x16	0..16,0..3,0..16
+waxed_weathered_cut_copper_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+waxed_weathered_cut_copper_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+waxed_weathered_lightning_rod	12	7	composite	4x4x4 | 2x12x2	6..10,0..4,6..10;7..9,4..16,7..9
+weathered_copper_bars	10	10	composite	2x0x2 | 2x0x2	7..9,0..0,7..9;7..9,16..16,7..9
+weathered_copper_chain	3	3	composite	16x4x0 | 16x0x4	0..16,6..10,8..8;0..16,8..8,6..10
+weathered_copper_door	32	4	thin	3x16x16	0..3,0..16,0..16
+weathered_copper_lantern	2	2	composite	6x7x6 | 4x2x4 | 4x2x0 | 0x2x4	5..11,0..7,5..11;6..10,7..9,6..10;6..10,9..11,8..8;8..8,9..11,6..10
+weathered_copper_trapdoor	16	6	thin	16x3x16	0..16,0..3,0..16
+weathered_cut_copper_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+weathered_cut_copper_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+weathered_lightning_rod	12	7	composite	4x4x4 | 2x12x2	6..10,0..4,6..10;7..9,4..16,7..9
+weeping_vines	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+weeping_vines_plant	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+wheat	8	1	composite	16x16x0 | 16x16x0 | 0x16x16 | 0x16x16	0..16,-1..15,4..4;0..16,-1..15,12..12;4..4,-1..15,0..16;12..12,-1..15,0..16
+white_bed	8	4	composite	16x6x16 | 3x3x3 | 3x3x3	0..16,3..9,0..16;13..16,0..3,0..3;13..16,0..3,13..16
+white_candle	8	4	composite	2x6x2 | 0x1x0	7..9,0..6,7..9;8..8,6..7,8..8
+white_candle_cake	2	1	composite	14x8x14 | 2x6x2 | 0x1x0	1..15,0..8,1..15;7..9,8..14,7..9;8..8,14..15,8..8
+white_carpet	1	1	thin	16x1x16	0..16,0..1,0..16
+white_concrete_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+white_concrete_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+white_stained_glass_pane	9	5	thin	2x16x2	7..9,0..16,7..9
+white_tulip	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+white_wool_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+white_wool_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+wildflowers	16	16	composite	8x0x8 | 0x3x1 | 1x3x0 | 1x3x0 | 0x3x1 | 0x3x1 | 1x3x0	0..8,3..3,0..8;4..4,0..3,-3..-2;4..5,0..3,-2..-2;4..5,0..3,3..3;5..5,0..3,2..3;9..9,0..3,0..1;9..10,0..3,0..0
+wither_rose	1	1	composite	14x16x0 | 0x16x14	1..15,0..16,8..8;8..8,0..16,1..15
+yellow_bed	8	4	composite	16x6x16 | 3x3x3 | 3x3x3	0..16,3..9,0..16;13..16,0..3,0..3;13..16,0..3,13..16
+yellow_candle	8	4	composite	2x6x2 | 0x1x0	7..9,0..6,7..9;8..8,6..7,8..8
+yellow_candle_cake	2	1	composite	14x8x14 | 2x6x2 | 0x1x0	1..15,0..8,1..15;7..9,8..14,7..9;8..8,14..15,8..8
+yellow_carpet	1	1	thin	16x1x16	0..16,0..1,0..16
+yellow_concrete_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+yellow_concrete_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
+yellow_stained_glass_pane	9	5	thin	2x16x2	7..9,0..16,7..9
+yellow_wool_slab	3	3	slab	16x8x16	0..16,0..8,0..16
+yellow_wool_stairs	40	24	composite	16x8x16 | 8x8x8 | 16x8x8	0..16,0..8,0..16;0..8,8..16,0..8;0..16,8..16,8..16
