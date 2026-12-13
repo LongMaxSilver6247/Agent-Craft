@@ -1,5 +1,28 @@
 # CHANGELOG
 
+## 2026-12-13 — 角色反查表（需求 → 候选方块）
+
+**原因**：玩家要求把"我要一道碎面基座 / 平坦大面 / 暖色墙"这类需求，
+直接反查成候选方块与用量。
+
+**变更 / 结果**：
+- `tools/block_catalog.py` 增加 RGB、色相、色系三列并重建目录。
+- 新增 `tools/role_index.py`：
+  - 纹理类（flat/mid/crushed，按 run+edge）、明度（dark/mid/light）、
+    色系（neutral/warm/cool + 具体色相）、角色（base/wall/roof/trim/thin/
+    rail/floor/slab/stairs/post）五套分类；
+  - 候选按"被多少栋建筑使用"排序，默认 min_count=200、min_files=2；
+  - 默认只保留建材（名称白名单 + 功能方块黑名单，排除树叶/草/地形），
+    `--include-nonmaterial` 可关闭；
+  - `--write-md` 生成 `analysis/role_index.md`。
+- 修正 `block_assets.shape_of`：非后缀方块改用并集包围盒，讲台/脚手架不再
+  被误判为整块。
+- 新增 `knowledge/block-palette/role-index.md`：分类阈值、查询示例、
+  三个实际查询结果与已知偏差。
+- 未 push。
+
+**Git**：本地 commit；未 push。
+
 ## 2026-12-13 — 用本地资产做全量方块目录 + 石类分析
 
 **原因**：玩家把游戏资产解压到 `D:\AgentCraft\assets`，要求直接用 Python 分析。

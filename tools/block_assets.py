@@ -189,6 +189,9 @@ def shape_of(block):
     g = geometry(block)
     if not g['parts']:
         return '?'
-    # the smallest part is the distinctive one (slab bottom, etc.)
-    bbox = min(g['parts'], key=lambda b: (b[3] - b[0]) * (b[4] - b[1]) * (b[5] - b[2]))
-    return classify_shape(bbox)
+    # Union of all parts. Named component suffixes above already handle the
+    # cases where the union lies (stairs, slabs); for ordinary blocks the
+    # union is the honest silhouette (a lectern is not a full cube).
+    xs0 = min(p[0] for p in g['parts']); ys0 = min(p[1] for p in g['parts']); zs0 = min(p[2] for p in g['parts'])
+    xs1 = max(p[3] for p in g['parts']); ys1 = max(p[4] for p in g['parts']); zs1 = max(p[5] for p in g['parts'])
+    return classify_shape((xs0, ys0, zs0, xs1, ys1, zs1))
