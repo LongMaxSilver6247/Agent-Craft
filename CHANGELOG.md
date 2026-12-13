@@ -1,5 +1,26 @@
 # CHANGELOG
 
+## 2026-12-13 — 用本地资产做全量方块目录 + 石类分析
+
+**原因**：玩家把游戏资产解压到 `D:\AgentCraft\assets`，要求直接用 Python 分析。
+
+**变更 / 结果**：
+- 新增 `tools/block_assets.py`：沿 `blockstates → models → textures` 解析真实
+  几何与贴图，不靠文件名猜（`smooth_sandstone` 实际用 `sandstone_top`）。
+- 新增 `tools/block_catalog.py`：扫全部蓝图，输出每种方块的使用量、形状类、
+  贴图数值、高度带 → `analysis/block_catalog.tsv`（1022 种）。
+- 重写 `tools/block_visuals.py`：改读本地资产，补不透明占比。
+- 形状解析修正：楼梯的并集是整块，单看 bbox 会误判为 full；改为
+  先按 `_slab/_stairs/_fence/_wall/_pane/_trapdoor/_door/...` 分类。
+- `knowledge/block-palette/block-roles.md` 新增石类一节：
+  - 纹理三类：平料（run≥3.5, edge≤40）、碎料（run≤2.0, edge≥45）、中间；
+  - "polished" 不等于平：抛光闪长岩 1.4/61，比圆石还碎；
+  - 高度带→角色：低≥70% 基座、中≥50% 墙体、高≥35% 屋面、三段均匀通体线脚；
+  - 与语料用量对齐（石砖 36k、平滑砂岩 31k、石英 25k…）。
+- 未 push。
+
+**Git**：本地 commit；未 push。
+
 ## 2026-12-13 — 六种木材对照墙 + 场内色差实测
 
 **原因**：继续"方块视觉语言"词条，玩家同意先做木材组。

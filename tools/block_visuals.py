@@ -1,31 +1,27 @@
 """Measure the visual language of a block from its texture.
 
-For each requested block, find its texture inside the client jar and report the
-numbers a builder actually reacts to: average colour and luminance, saturation,
-contrast, texture edge density, and the mean run length of similar pixels
-(a proxy for pattern scale: bricks are large, dirt is fine).
+Reads the extracted Minecraft assets (textures/block/*.png) and reports the
+numbers a builder reacts to: average colour and luminance, saturation,
+contrast, texture edge density, mean run length of similar pixels (pattern
+scale) and the share of opaque pixels.
 
 Usage:
   python tools/block_visuals.py spruce_trapdoor stone_bricks
-  python tools/block_visuals.py --jar "path/to/client.jar" --blocks-file list.txt
-
-The default jar is the patched client bundled with the local NeoForge meta.
-Textures are from that jar's version; classic blocks barely change between
-26.1 and 26.3.
+  python tools/block_visuals.py --assets "D:/AgentCraft/assets/minecraft" oak_planks
 """
-import sys, os, io, zipfile, statistics
+import sys, os, statistics
 
 from PIL import Image
 
-DEFAULT_JAR = (r'D:/Modrinth App/meta/libraries/net/neoforged/'
-               r'minecraft-client-patched/26.1.0.19-beta/'
-               r'minecraft-client-patched-26.1.0.19-beta.jar')
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import block_assets
 
+DEFAULT_ASSETS = r'D:/AgentCraft/assets/minecraft'
 PREFERRED_SUFFIXES = ['', '_top', '_side', '_front', '_bottom', '_stage0']
 STRIP_PREFIXES = ['waxed_', 'stripped_', 'smooth_']
 STRIP_SUFFIXES = ['_slab', '_stairs', '_wall', '_door', '_trapdoor', '_fence',
                   '_pane', '_button', '_pressure_plate', '_sign', '_bars',
-                  '_carpet', '_plate', '_bricks']
+                  '_carpet', '_plate']
 
 
 def candidate_names(name):
@@ -36,9 +32,7 @@ def candidate_names(name):
     for s in STRIP_SUFFIXES:
         if name.endswith(s):
             out.append(name[:-len(s)])
-    # cut_copper -> copper
     out += [n.replace('cut_copper', 'copper') for n in list(out)]
-    # dedupe, keep order
     seen, res = set(), []
     for n in out:
         if n not in seen:
@@ -46,33 +40,30 @@ def candidate_names(name):
     return res
 
 
-def find_texture(z, name):
-    base = 'assets/minecraft/textures/block/'
-    names = set(n for n in z.namelist() if n.startswith(base) and n.endswith('.png'))
-    wanted = []
+def texture_dir(assets):
+    return os.path.join(assets, 'textures', 'block')
+
+
+def find_texture(assets, name):
+    d = texture_dir(assets)
+    if not os.path.isdir(d):
+        return []
+    have = set(os.listdir(d))
     for cand in candidate_names(name):
         for suf in PREFERRED_SUFFIXES:
-            p = base + cand + suf + '.png'
-            if p in names and p not in wanted:
-                wanted.append(p)
-        if wanted:
-            break
-    if not wanted:
-        for cand in candidate_names(name):
-            wanted = [n for n in names if os.path.basename(n).startswith(cand + '.')][:3]
-            if wanted:
-                break
-    return wanted[:3]
+            f = cand + suf + '.png'
+            if f in have:
+                return [os.path.join(d, f)]
+    return []
 
 
-def rgb_metrics(im):
-    im = im.convert('RGBA')
+def rgb_metrics(path):
+    im = Image.open(path).convert('RGBA')
     w, h = im.size
     px = im.load()
-    vals = []
-    lum = []
-    sat = []
+    vals, lum, sat = [], [], []
     Lg = [[None] * w for _ in range(h)]
+    total_px = w * h
     for y in range(h):
         for x in range(w):
             r, g, b, a = px[x, y]
@@ -89,7 +80,6 @@ def rgb_metrics(im):
     ar = sum(v[0] for v in vals) / len(vals)
     ag = sum(v[1] for v in vals) / len(vals)
     ab = sum(v[2] for v in vals) / len(vals)
-    # edge density and run length on a quantised luminance grid
     q = [[None if Lg[y][x] is None else int(Lg[y][x] // 24) for x in range(w)] for y in range(h)]
     edges = total = 0
     runs = []
@@ -110,55 +100,54 @@ def rgb_metrics(im):
             run += 1
         if run:
             runs.append(run)
-    edge_density = edges / max(1, total)
-    run_mean = statistics.mean(runs) if runs else 0
     return {
         'size': '%dx%d' % (w, h),
         'rgb': (round(ar), round(ag), round(ab)),
         'L': round(statistics.mean(lum)),
         'L_sd': round(statistics.pstdev(lum)),
         'sat': round(100 * statistics.mean(sat)),
-        'edge': round(100 * edge_density),
-        'run': round(run_mean, 1),
+        'edge': round(100 * (edges / max(1, total))),
+        'run': round(statistics.mean(runs) if runs else 0, 1),
+        'opaque': round(100 * len(vals) / total_px),
     }
 
 
-def describe(jar, block):
-    z = zipfile.ZipFile(jar)
-    found = find_texture(z, block)
-    if not found:
-        return None
+def describe(assets, block):
+    # Authoritative route: blockstates -> models -> textures.
+    paths = block_assets.texture_paths(block)
+    # Fallback for blocks whose model lives outside the vanilla namespace.
+    if not paths:
+        paths = find_texture(assets, block)
     out = []
-    for path in found:
+    for p in paths:
         try:
-            im = Image.open(io.BytesIO(z.read(path)))
-            m = rgb_metrics(im)
+            m = rgb_metrics(p)
             if m:
-                m['file'] = os.path.basename(path)
+                m['file'] = os.path.basename(p)
                 out.append(m)
         except Exception as e:
-            out.append({'file': os.path.basename(path), 'error': repr(e)[:40]})
+            out.append({'file': os.path.basename(p), 'error': repr(e)[:60]})
     return out
 
 
 def main():
     args = sys.argv[1:]
-    jar = DEFAULT_JAR
-    if '--jar' in args:
-        i = args.index('--jar'); jar = args[i + 1]; del args[i:i + 2]
+    assets = DEFAULT_ASSETS
+    if '--assets' in args:
+        i = args.index('--assets'); assets = args[i + 1]; del args[i:i + 2]
     blocks = [a for a in args if not a.startswith('--')]
-    print('%-22s %-18s %4s %4s %4s %4s %4s' % ('block', 'texture', 'L', 'sd', 'sat', 'edge', 'run'))
+    print('%-24s %-20s %3s %3s %4s %4s %5s %5s' % ('block', 'texture', 'L', 'sd', 'sat', 'edge', 'run', 'opaque'))
     for b in blocks:
-        res = describe(jar, b)
+        res = describe(assets, b)
         if not res:
-            print('%-22s (no texture)' % b)
+            print('%-24s (no texture)' % b)
             continue
         for m in res:
             if 'error' in m:
-                print('%-22s %-18s ERROR %s' % (b, m['file'], m['error']))
+                print('%-24s %-20s ERROR %s' % (b, m['file'], m['error']))
                 continue
-            print('%-22s %-18s %4d %4d %4d %4d %4.1f  rgb%s' % (
-                b, m['file'], m['L'], m['L_sd'], m['sat'], m['edge'], m['run'], m['rgb']))
+            print('%-24s %-20s %3d %3d %4d %4d %5.1f %4d%%  rgb%s' % (
+                b, m['file'], m['L'], m['L_sd'], m['sat'], m['edge'], m['run'], m['opaque'], m['rgb']))
 
 
 if __name__ == '__main__':
