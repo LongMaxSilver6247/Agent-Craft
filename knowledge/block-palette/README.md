@@ -101,6 +101,7 @@ knowledge/block-palette/
 | `tools/block_roles.py` | 单方块的状态、邻接、竖横/开合比例、高度带 | 终端（`--by` / `--cross`） |
 | `tools/block_geometry.py` | 每个状态的真实几何盒（顶点、components） | `analysis/block_geometry.tsv`；`--block` 查单个 |
 | `tools/role_index.py` | 按形状/纹理/明度/色系/高度带反查候选方块 | `analysis/role_index.md`；`--role ... --texture ...` |
+| `tools/block_swatch_sheet.py` | 按 `block_catalog.tsv` 的 rgb 值排序，把所有方块真实贴图拼成色卡总览图（`--sort hue/rgb/value`） | `analysis/block_swatch_sheet.png` + `analysis/block_swatch_index.tsv` |
 | `tools/litematic_states.py` | 保留方块状态的 `.litematic` 解析 | 模块 |
 | `tools/analyze_litematic.py` / `structure_litematic.py` | 蓝图总览 / 分层结构 | 终端 |
 

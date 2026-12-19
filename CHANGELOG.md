@@ -1,5 +1,23 @@
 # CHANGELOG
 
+## 2026-12-19 — 方块贴图色卡总览脚本
+
+**原因**：玩家想通过 `block_catalog.tsv` 按 RGB 值排序，把所有方块的真实贴图
+拼成一张图看实际视觉效果。
+
+**变更 / 结果**：
+- 新增 `tools/block_swatch_sheet.py`：读取 `analysis/block_catalog.tsv` 的 `rgb`
+  列（平均 sRGB）算 HSV；默认按 12 个 30° 色相带 + 中性色带排序（带内按明度/饱和
+  度），每个贴图经 blockstates→models→textures 解析，动画/长条贴图取首帧、32×32
+  缩到 16×16、最近邻放大到 48px，透明像素垫棋盘格，按组换行排成 40 列色卡。
+  支持 `--sort rgb`（按 R,G,B 字面排序）/ `--sort value`、列数/格子大小/输出路径。
+- 生成 `analysis/block_swatch_sheet.png`（2084×1720，1063 种方块；10 个无 rgb
+  的模组/无贴图方块跳过）与 `analysis/block_swatch_index.tsv`（位置→方块/hex/
+  hue/sat/val/纹理/指标）。
+- `knowledge/block-palette/README.md` 工具表补一行。
+
+**Git**：本地 commit；未 push。
+
 ## 2026-12-19 — 重新着色第三版：按实际 RGB/Lab 做陶瓦渐变
 
 **原因**：玩家指出 v3 颜色没有过渡——粉色直接跳红色、浅蓝直接跳深蓝，质疑我又按
