@@ -71,9 +71,18 @@ balconies/
 | `oak_fence` / `spruce_fence` | 竖直连接 | **细竖梃/mullion**，4/16 宽把窗洞分成两扇；与 `stone_brick_wall`(8/16) 交替成“粗-细-粗”的窗套柱身，产生收分线脚 | Simple Window 1 外侧列 `W(y1) - F(y2) - W(y3)`；Simple Window 2 两侧三条竖栅做格架 |
 | `spruce_fence_gate` | 关闭 | 窗顶**中间横档/小格栅**（tracery），两侧接 fence 横梁，下面挂灯/装饰 | Thin Window 顶部 y5: `F G F`，上面再压 3 块活板门薄檐 |
 | `*_wall`（stone_brick_wall / 深板岩 wall） | up/连接 | 石质**小柱/窗棂**，比 fence 粗（8/16）；哥特窗做侧柱/中梃，顶端用楼梯收尖拱 | Simple Window 1 两侧；Gothic Window 两侧 polished_deepslate_wall + deepslate_tile_wall 叠柱 |
-| `trapdoor` | `open=true` 竖直 | **木窗扇/百叶**（3/16 薄板）：Simple Window1/2 在洞内侧成对 `facing=east/west` 镜像、上下 `half=top/bottom` 拼成两扇；Modern Thin Window2 整排上下两段竖百叶（遮阳/隐私/立面节奏） | Simple window1 z=1 层 x1/x2 y1-2；Modern Thin Window2 z=0 y1/y3 |
-| `trapdoor` | `open=false, half=top/bottom` | **水平薄板**（比半砖薄）：窗台挑边、薄檐盖板、花槽/花架托板 | Simple Window1 上下角 `half=top/bottom`；Thin Window y6 三连薄檐；Simple Window3 y1 三连花槽托板 |
+| `trapdoor` | `open=true` 竖直 | **薄墙板/窗扉皆可，但投影里主要是薄墙**：3/16 厚用来勾勒曲线、做外凸窗框竖边/收边；Simple Window1/2 在洞内侧成对镜像（玩家纠正：不是当窗扇用），Modern Thin Window2 整排上下两段更像竖薄墙/百叶。**只有苍白橡木/深色橡木/云杉木活板门是不透明实心**；其它材质有镂空，做薄墙只用前三种。 | Simple window1 z=1 层 x1/x2 y1-2；Modern Thin Window2 z=0 y1/y3 |
+| `*_shelf`（展示架） | `facing=east/west` | **折边薄墙**：截面像 `[`（左靠墙）或 `]`（右靠墙），3/16 薄片带小折边；用于外凸窗框的垂直边、圆角/阶梯转角、薄搁板/花箱。玩家在童话木屋前窗用它做外凸弧框、配合 hanging_sign 竖条与楼梯收口。 | 童话木屋 N 面上下窗（2026-12-19 玩家手改） |
+| `trapdoor` | `open=false, half=top/bottom` | **水平薄板**（比半砖薄）：窗台挑边、薄檐盖板、花槽/花架托板；实际用材同样选不透明三种（pale/dark oak/spruce） | Simple Window1 上下角 `half=top/bottom`；Thin Window y6 三连薄檐；Simple Window3 y1 三连花槽托板 |
 | `stairs` | 朝墙/朝外 | 窗楣/窗台的**斜面收口**（小pediment），和 trapdoor 薄板叠出厚度 | Simple Window1 y0/y4；Simple Window2 y5 山形；Gothic Window 尖拱 |
 
 结论：fence/wall 解决“**细竖向分格 + 粗细对比**”，trapdoor 解决“**厚度很薄的板件（窗扇/百叶/窗台/薄檐/花槽）**”，
 stairs/slab 解决“**斜面收口**”。不能只把它们当装饰随手塞在窗边一格。
+
+
+### 纠正（玩家反馈，2026-12-19）
+
+玩家指出投影里的活板门**不是窗扉，而是做薄墙勾勒曲线**；展示架也可当薄墙（形状像 `[`/`]`），
+常用于窗户外凸框的垂直边；因为小窗用完整方块做框太大，才用 3/16 薄片。材质上只有
+**pale_oak_trapdoor / dark_oak_trapdoor / spruce_trapdoor** 没有透明/镂空部分，做薄片只用这三种。
+大窗户的窗台用台阶/半砖即可，不必强行用活板门薄片。

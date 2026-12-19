@@ -101,11 +101,15 @@
   * `fence`（4/16 细柱）/`fence_gate`/`wall`（8/16 柱）：竖梃、细窗框柱、与粗石墙块
     交替做有收分的窗套柱身（Simple Window1: wall–fence–wall），或窗顶横档/格架
     （Thin Window: fence + fence_gate 横梁托顶盖）；哥特窗用 `*_wall` 做小柱/窗棂。
-  * `trapdoor` 竖直 `open=true`：木窗扇/百叶（Simple Window1/2 成对 facing 镜像，
-    Modern Thin Window2 整排竖向遮阳百叶）。
+  * `trapdoor` 竖直 `open=true`：**薄墙/曲线描边为主**（玩家纠正：投影里不是当窗扇，
+    而是 3/16 薄墙用于外凸窗框竖边/曲线；Simple Window1/2 镜像成对、Modern Thin Window2
+    整排竖薄墙/百叶）。做薄片只用**苍白橡木/深色橡木/云杉木活板门**（不透明无镂空）。
   * `trapdoor` 水平 `open=false` + `half=top/bottom`：**3/16 薄板**——比半砖更薄，
     做窗台薄挑边/薄檐盖板（Simple Window1/Thin Window 顶部），或花槽/花架搁板
-    （Simple Window3 三格连成花槽托板）；半砖做窗台反而偏厚重。
+    （Simple Window3 三格连成花槽托板）；大窗窗台用台阶/半砖即可。
+  * `shelf`（展示架）：截面像 `[`（左靠墙）或 `]`（右靠墙）的**折边薄墙**，适合做
+    外凸窗框垂直边、圆角/阶梯转角、薄花箱托板；与 hanging_sign、stairs 组合可做
+    有深度的窗套（玩家手改童话木屋前窗，2026-12-19）。
   * 窗台/窗楣用 stairs 做弧形收口（Simple Window1 上下端）与闭合活板门配合。
 - `[TESTED]` **自然石径**（玩家示范）：不要 `polished_andesite` 这类自带描边的
   方块；用 `gravel/cobblestone/stone/tuff/mossy_stone_bricks/stone_bricks/

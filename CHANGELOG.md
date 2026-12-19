@@ -1,5 +1,22 @@
 # CHANGELOG
 
+## 2026-12-19 — 评价玩家手改童话木屋；纠正活板门/展示架薄墙用法
+
+**原因**：玩家手改了童话木屋，并纠正：windows 投影里的活板门不是窗扉，而是 3/16 薄墙
+用于勾勒曲线/外凸窗框竖边；展示架（`[`/`]` 折边薄墙）也可做薄墙；只有苍白橡木/深色橡木/
+云杉木活板门不透明；大窗窗台可用半砖/台阶。玩家让我评价其修改。
+
+**变更 / 结果**：
+- 新增 `experiences/2026/12-19-storybook-user-edit.md`：逐项记录玩家修改（前窗 shelves+
+  hanging_sign 外凸弧框、花箱藤蔓、木格窗框、半木构架、深色橡木双开门+铁链吊灯+凝灰岩砖
+  门廊柱、塔楼 chiseled_tuff_bricks 带、烟囱收分挑冠、塔帽 deepslate_tile_wall 尖饰、
+  自然石径/花草、不透明 spruce/dark_oak 活板门统一）及评价。
+- 纠正 `knowledge/architecture/component-anatomy.md` 与 `gradients.md`：活板门薄墙/不透明
+  材质限制、新增 shelf 折边薄墙用途；截图 `screenshots/2026-12-19-storybook-user-edit/`
+  （01–09）。控制已交还，OliviaLin 落在屋前东北侧草地。
+
+**Git**：本地 commit；未 push。
+
 ## 2026-12-19 — 童话木屋二次返工：深板岩瓦曲线屋顶、去铜、塔楼石墙明暗、窗饰修正
 
 **原因**：玩家指出屋顶仍是直线拼接、铜色与木屋不配、尖顶金块/灯笼多余、塔楼一楼石墙没有明暗，
