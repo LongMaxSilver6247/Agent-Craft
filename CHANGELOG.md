@@ -1,5 +1,51 @@
 # CHANGELOG
 
+## 2026-12-19 — 整理新增的方块视觉知识，合并重复内容
+
+**原因**：玩家在仓库里新增了 `knowledge/block_visual_intelligence/`（框架）与
+`knowledge/block-palette/block-visual.md`（46KB 单体文档），与旧的
+`block-palette/`（block-roles / block-geometry / role-index / color-theory / gradients /
+case-studies）和 `skills/minecraft-building/` 大量重叠。要求观察新内容后做适当调整。
+
+**观察与判断**：
+- 三套并行的"方块视觉理论"（单体文档 §§0–6、11–17 ≈ 新框架目录 ≈ 旧 block-roles 四条证据）。
+- 三套角色分类（旧 8 角色 / 单体文档三维度 / 新框架 10 角色）；两套噪声分层
+  （单体文档 4 层 vs 新框架 3 层）；两套词条模板；两套来源声明。
+- 新内容把本仓库工具测出的数据标为 "USER-PROVIDED / 用户已有总结 / 未重新计算"，
+  与事实不符（工具、TSV、截图都在）。
+- 新内容称"已有 97 个蓝图"，与现状（152 个蓝图）不一致：统计表是第一批 97 个
+  蓝图的快照，第二批 55 个未重算。
+- 新框架把 SKILL.md 放在 knowledge/ 下，与仓库"skills=流程、knowledge=知识"约定冲突。
+- 实测数据核对：石类表与 `analysis/block_catalog.tsv` 一致；"深色橡木/白桦 ΔE>20"
+  并未直接测量（只测了相邻档），已改为"未直接测量"。
+
+**调整**：
+- 新框架的方法文档并入 `knowledge/block-palette/`：
+  `fundamentals/`（visual-properties 并入四类证据/透明/渲染；geometry 并入几何类别；
+  texture 并入纹理类型 + 写清 `block_visuals.py` 指标口径——L 是 sRGB 加权亮度均值，
+  不是 CIELAB L\*；color；visual-noise 统一为四层并注明旧三层对照；block-states）、
+  `analysis/`（统一三维角色体系；spatial-context 并入高度带；distance-perception 并入
+  木材族 45 格实测；新增 corpus-evidence 语料方法与口径）、`experiments/`（补窗台实验示例）、
+  `templates/`（block-entry 模板合并单体文档 YAML schema）。
+- 单体 `block-visual.md` 的独有内容（工具表、数据快照、三层体系、研究计划、最终目标）
+  迁到 `block-palette/README.md`（新入口：路由/来源/工具/写作约定）与 `research-plan.md`。
+- `component-examples` 移到 `knowledge/architecture/component-anatomy.md`。
+- 执行流程移为子 Skill `skills/minecraft-building/block-visual/SKILL.md`（修正相对路径，
+  标签与总 Skill 对齐：`rule_type` 增加 OBSERVATION，`verification` 沿用三级）。
+- 更新 `skills/minecraft-building/SKILL.md`（子 Skill 表、重叠裁决、失败案例、标签、参考）
+  及 `material-distribution` / `color-and-shading` 的引用；更新仓库 `README.md` 目录树。
+- `block-roles.md`：标注语料快照=97 个首批蓝图、截图在仓库外、`chiseled_tuff_bricks`
+  files=1 的降权提示、ΔE 未测项修正；下一步指向 research-plan。
+- 备份：新增原文已完整备份到本地 `D:\AgentCraft\archive\backup-2026-12-19\`。
+
+**未完成（等待玩家确认）**：
+- 合并后的重复文件 `knowledge/block-palette/block-visual.md` 与
+  `knowledge/block_visual_intelligence/` 目前保留原文并加了"已合并"横幅；
+  删除需要玩家明确同意（自动权限拦截了删除）。
+- 语料统计尚未用 152 个蓝图重算（会改动 block-roles / role-index 的数字）。
+
+**Git**：本地 commit；未 push。
+
 ## 2026-12-13 — 欧式酒馆：给单调的南坡屋顶补渐变
 
 **原因**：玩家指出酒馆一侧屋顶只有单调暗海晶石，另一侧有 shading gradient。

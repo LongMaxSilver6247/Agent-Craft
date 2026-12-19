@@ -5,11 +5,11 @@ description: Macro-to-micro Minecraft building workflow: requirements, massing, 
 
 # Minecraft Building — Macro to Micro
 
-> 状态：v0.3（2026-12-12 重构）。来源：AdieCraft / Zach Nagel / Snarple
+> 状态：v0.4（2026-12-19 并入方块视觉子 Skill）。来源：AdieCraft / Zach Nagel / Snarple
 > 转写稿 + 本服实践。Skill 只保留可复用流程与规则；验证记录、坐标、
 > 命令数、施工日志在 `experiences/`。子 Skill：
 > `structure/SKILL.md`、`material-distribution/SKILL.md`、
-> `color-and-shading/SKILL.md`。
+> `color-and-shading/SKILL.md`、`block-visual/SKILL.md`。
 
 ## 为什么这样排序
 
@@ -45,6 +45,8 @@ Facade → Materials → Color & Shading → Decoration**
   例：奇数面宽便于屋脊/门居中（仅对需要居中的双坡屋顶）。
 - `[HEURISTIC]`：经验/视觉判断，需要现场和截图确认；单次实验只能标 TESTED，
   不能写成普遍规律。
+- `[OBSERVATION]`：观察到但未做对照实验的事实/现象（例如某个语料比例）；
+  不等于规则，不单独用来下设计结论。
 
 附加记录：
 - `verification`: UNTESTED / TESTED / VERIFIED
@@ -125,6 +127,7 @@ Side  (east):  同上
 | `structure/SKILL.md` | Requirements / Massing / Proportion / Spatial / Structure / Facade / Composition / Silhouette | 材料比例、具体 palette、装饰 |
 | `material-distribution/SKILL.md` | 结构/立面分区之后：区域 → 材料家族 → Primary/Secondary/Accent；放置逻辑 | 颜色排序、明度/Shading 数学 |
 | `color-and-shading/SKILL.md` | 材料之后：Palette/Hue/Value/Saturation、Shading 场与参数 | 建筑整体分区、结构/立面改动 |
+| `block-visual/SKILL.md`（横切支撑） | 单方块的几何/贴图/颜色/噪声/状态/空间上下文如何推断视觉效果与候选角色；正查/反查/状态几何/实验规程（知识在 `../../knowledge/block-palette/`） | 体块/整体分区、明暗场参数、装饰摆放 |
 | `../../knowledge/architecture/decoration.md` | 装饰/软装/景观 | 结构/材料/颜色基础 |
 
 **重叠裁决**：
@@ -132,6 +135,8 @@ Side  (east):  同上
   “明度场和边界/斑块参数”。
 - 材料 vs 颜色：material-distribution 选家族/角色/面积；color-and-shading 选
   具体方块、明度和表面过渡。
+- 选具体方块/状态：materials 与 color-and-shading 定“要什么职责和明度”；
+  block-visual 定“哪个方块/状态在几何、纹理、邻接上真的能做到”，用正查/反查与状态几何验证。
 - 结构 vs 立面：structure 保证支撑/屋顶/过梁；facade 保证节奏/开口/凹凸。
 - 任何子 Skill 不得改变管线顺序；前面改了，后面重做。
 
@@ -160,6 +165,8 @@ Side  (east):  同上
 | 连续几栋一个样 | 未先定风格/体块方向 | 先定风格/体块/材质；换轮廓/屋顶/材料 |
 | 屋顶每层镂空 | 屋面全用 `[type=bottom]`，层间留 0.5 格 | bottom 外圈 + double 内圈，或 top/bottom 交替（见 roofs.md） |
 | 花草埋在土里 | 植物与土写在同一层 | 土在 y，植物在 y+1；脚本里分开算 |
+| 只按方块名字/默认状态选方块 | 忽略 Block State 与真实几何 | 用 block-visual：查状态几何（如活板门 `open=true` 才是竖薄板）与反查表 |
+| 把语料高频用法当方块固有属性 | 把相关性当因果/忽略样本偏差 | 标 OBSERVATION/TESTED + scope；看 `files` 与口径（语料快照=97 个蓝图） |
 
 ## 测试与版本
 
@@ -174,7 +181,8 @@ Side  (east):  同上
 - `structure/SKILL.md`
 - `material-distribution/SKILL.md`
 - `color-and-shading/SKILL.md`
-- `../../knowledge/architecture/`（proportions / roofs / decoration / shape-driven）
-- `../../knowledge/block-palette/`（color-theory / gradients / case-studies）
+- `block-visual/SKILL.md`（方块视觉判断：状态几何/贴图/角色推断/正查反查/实验）
+- `../../knowledge/architecture/`（proportions / roofs / decoration / shape-driven / component-anatomy）
+- `../../knowledge/block-palette/`（入口 `README.md`：block-roles / block-geometry / role-index / color-theory / gradients / case-studies / fundamentals / analysis / experiments）
 - `../../knowledge/game-mechanics/commands.md`
 - 来源转写稿：`../../../youtube_transcripts/`（Snarple / AdieCraft / Zach Nagel）

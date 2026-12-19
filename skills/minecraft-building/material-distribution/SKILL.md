@@ -70,7 +70,9 @@ description: After structure and facade zoning, assign material families, zones 
 2. 明确风格、用途、观看距离、可用方块套装。
 3. 每个 zone 选 1 个主家族 + 1 个辅助家族（必要时 1 个点缀）。
 4. 分配 Primary/Secondary/Accent；用 60:30:10 起步，再按风格/面积调整。
-5. 列方块清单；检查套装（wall/slab/stair）与连接状态（EXACT 机制）。
+5. 列方块清单；检查套装（wall/slab/stair）与连接状态（EXACT 机制）。选方块/状态时用
+   `../block-visual/SKILL.md`：正向 `../../../knowledge/block-palette/block-roles.md`，
+   反查 `../../../knowledge/block-palette/role-index.md`，状态几何 `block-geometry.md`；注意纹理/高度带口径（同目录 `fundamentals/texture.md`、`analysis/corpus-evidence.md`）。
 6. 定放置规则：主色连续、辅助成簇、Accent 节点、纹理在底部/接缝。
 7. 检查面积/视觉权重；把具体比例记录到 experiences，不写成通用规则。
 8. 交给 `color-and-shading` 做 palette/明度/Shading。
@@ -118,6 +120,11 @@ description: After structure and facade zoning, assign material families, zones 
 - `../SKILL.md`（总流程/标签）
 - `../structure/SKILL.md`（体块/立面分区）
 - `../color-and-shading/SKILL.md`（palette/明度/Shading）
+- `../block-visual/SKILL.md`（方块视觉判断）
+- `../../../knowledge/block-palette/README.md`（方块视觉知识入口）
+- `../../../knowledge/block-palette/block-roles.md`（正向词条与实测数据）
+- `../../../knowledge/block-palette/role-index.md`（反查表）
+- `../../../knowledge/block-palette/block-geometry.md`（状态几何）
 - `../../../knowledge/block-palette/case-studies.md`
 - `../../../knowledge/block-palette/color-theory.md`
 - `../../../knowledge/block-palette/gradients.md`

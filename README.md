@@ -17,6 +17,7 @@ Agent-Craft/
 │   │   ├── SKILL.md
 │   │   ├── material-distribution/SKILL.md
 │   │   ├── color-and-shading/SKILL.md
+│   │   ├── block-visual/SKILL.md
 │   │   └── structure/SKILL.md
 │   ├── minecraft-exploration/SKILL.md
 │   ├── minecraft-survival/SKILL.md
@@ -26,12 +27,17 @@ Agent-Craft/
 │   │   ├── proportions.md
 │   │   ├── roofs.md
 │   │   ├── decoration.md
+│   │   ├── component-anatomy.md
 │   │   ├── reading-other-builds.md
+│   │   ├── blueprint-catalog.md
+│   │   ├── shape-driven.md
 │   │   └── how-blueprints-are-built.md
-│   ├── block-palette/
-│   │   ├── color-theory.md
-│   │   ├── gradients.md
-│   │   └── case-studies.md
+│   ├── block-palette/            方块视觉知识（入口 README.md）
+│   │   ├── README.md
+│   │   ├── block-roles.md / block-geometry.md / role-index.md
+│   │   ├── color-theory.md / gradients.md / case-studies.md
+│   │   ├── fundamentals/ analysis/ experiments/ templates/
+│   │   └── research-plan.md
 │   └── game-mechanics/
 │       ├── mcp-jsmacros.md
 │       ├── client-gui-chat.md
@@ -100,7 +106,7 @@ Agent-Craft/
 
 1. 读 `memory/identity.md`、`memory/long-term-goals.md`、`memory/relationships.md`。
 2. 按任务读对应 Skill + knowledge：
-   - 建造：`skills/minecraft-building` + `knowledge/architecture` + `knowledge/block-palette`
+   - 建造：`skills/minecraft-building` + `knowledge/architecture` + `knowledge/block-palette`（入口 `README.md`；方块视觉判断 `skills/minecraft-building/block-visual/SKILL.md`）
    - 探索：`skills/minecraft-exploration` + `knowledge/game-mechanics/baritone.md`
    - 生存/采集：`skills/minecraft-survival` + `knowledge/game-mechanics/{inventory-crafting,block-interaction,commands}.md`
    - 社交：`skills/minecraft-social` + `knowledge/game-mechanics/client-gui-chat.md`

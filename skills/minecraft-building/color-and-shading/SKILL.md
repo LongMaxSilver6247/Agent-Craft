@@ -110,7 +110,8 @@ description: Choose palettes by hue/value/saturation and shade Minecraft surface
 ## 5. 工作流程
 
 1. 读取 Material Distribution 的区域/角色；不改结构/立面/分区。
-2. 选 palette/方案；按 hue→value→saturation 排序；删掉不一致块。
+2. 选 palette/方案；按 hue→value→saturation 排序；删掉不一致块。选具体方块/状态时用
+   `../block-visual/SKILL.md`（正查 `../../../knowledge/block-palette/block-roles.md` / 反查 `role-index.md` / 状态几何 `block-geometry.md`，后两者同目录）。
 3. 定明度带 N、场类型（方向/圆/泪滴/方形）、边界宽度、斑块尺寸；
    用 3.2 的公式按墙面尺寸缩放。
 4. 放置：层内不随机；边界混相邻明度；无孤立单块；暗层/侵蚀在底部/边缘。
@@ -153,9 +154,13 @@ description: Choose palettes by hue/value/saturation and shade Minecraft surface
 - `../SKILL.md`（总流程/标签）
 - `../material-distribution/SKILL.md`（区域/角色/家族）
 - `../structure/SKILL.md`（体块/结构/立面）
+- `../block-visual/SKILL.md`（方块视觉判断）
+- `../../../knowledge/block-palette/README.md`（方块视觉知识入口）
 - `../../../knowledge/block-palette/case-studies.md`
 - `../../../knowledge/block-palette/color-theory.md`
 - `../../../knowledge/block-palette/gradients.md`
+- `../../../knowledge/block-palette/fundamentals/color.md`（贴图色 vs 场景色、指标口径）
+- `../../../knowledge/block-palette/analysis/distance-perception.md`（远近实测）
 - `../../../experiences/2026/11-29.md`、`../../../experiences/2026/12-12.md`
 - S-COL：`../../../../youtube_transcripts/jrCNMHACGik.txt`
 - S-TEX：`../../../../youtube_transcripts/lp6Wj2E4khs.txt`
