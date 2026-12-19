@@ -1,5 +1,34 @@
 # CHANGELOG
 
+## 2026-12-19 — 修正“重新着色”：结构性色块（color blocking），而非彩绘马赛克
+
+**原因**：玩家指出我误解了“重新着色”——不是印象派彩绘；并批评我没有按知识库
+区别纹理：把砂岩裂痕、花岗岩杂乱、木板横纹、紫珀矩形、石英描边、深板岩交错
+等一堆纹理和色系混在一面小墙上，破坏整体统一性。玩家允许一栋建筑分色系，但
+应"一个结构一个色系（如一楼蓝、二楼红、屋顶另一色）"，同面墙不要让颜色杂乱；
+要混也要有趋势、有规律。
+
+**变更 / 结果**：
+- 恢复原建筑（重跑 shell/facade/roof/interior/landscape/trees），撤掉印象派彩绘。
+- 新脚本 `tools/modern_house_colorblock.js`（682 块）：
+  - 一楼墙面 → 蓝色混凝土系（同材质同纹理）：底层 blue_concrete 90/10 → 中层 60/40
+    → 上层 25/75 light_blue_concrete 的竖向渐变，2 格成对过渡。
+  - 二楼墙面 → 红色混凝土系：底层 red_concrete 85 → 上层 red/magenta/pink 25/15/60
+    的深红→玫瑰粉竖向渐变。
+  - 屋顶/出挑檐、楼层带、塔顶带/压顶、入口雨棚、玻璃竖框 → 统一为
+    deepslate_tiles / deepslate_tile_slab 一种交错矩形纹理家族。
+  - 毛石基座、石塔砖身、暖木悬挑盒、木棚架、玻璃门、灯具、室内家具、灰色石铺地、
+    倒影池、植物全部保持原材质（景观不再糖果色）。
+- 新经历 `experiences/2026/12-19-modern-house-colorblock.md`；
+  `knowledge/block-palette/gradients.md` 新增"结构性重新着色"规则，并把印象派
+  一节标注为“彩绘实验、非默认重新着色”；保留 `modern_house_recolor.js` 与
+  painted 截图作反面教材。
+- 截图 `screenshots/2026-12-19-modern-house-colorblock/`（01 正、02 西、03 背、04 鸟瞰）；
+  原色版 `...-modern-house/`；彩绘版 `...-modern-house-painted/`。
+- 游戏内已用 Chat.say 说明并暂停控制；gamerules 已恢复。
+
+**Git**：本地 commit；未 push。
+
 ## 2026-12-19 — 给现代住宅“打光”重新着色（印象派色块）
 
 **原因**：玩家问能否用不同颜色的方块当颜料给建筑着色、用色差模拟阳光与阴影，
