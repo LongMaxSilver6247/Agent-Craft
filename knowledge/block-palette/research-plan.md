@@ -14,7 +14,7 @@
 4. 记录游戏版本和资源包信息。
    - 现状：项目环境 Minecraft 26.3（Fabric/modded），资产来自 `D:\AgentCraft\assets\minecraft`（玩家解压）；`block-roles.md` 已写明资产路径。资源包/光影对实测的影响逐条记录在 experiments。
 5. 为已有数据生成可靠性标签。
-   - 现状：`block-roles.md` / `role-index.md` 已用 `[EXACT]`/`[TESTED]`/`[HEURISTIC]`/`[OBSERVATION]` 标注；统一标签定义见 `../../skills/minecraft-building/block-visual/SKILL.md`。**语料未按 152 个蓝图重算**（统计仍是第一批 97 个）。
+   - 现状：`block-roles.md` / `role-index.md` 已用 `[EXACT]`/`[TESTED]`/`[HEURISTIC]`/`[OBSERVATION]` 标注；统一标签定义见 `../../skills/minecraft-building/block-visual/SKILL.md`。语料已于 2026-12-19 按全部 152 个建筑蓝图重算。
 
 ## 第二阶段：扩展基础方块样本
 
@@ -38,7 +38,7 @@
 
 按材质族研究：木材、石材、砖块、砂岩、混凝土、金属、玻璃、植物。
 
-- 现状：木材族、石材已有贴图统计与部分场景实测；`analysis/block_catalog.tsv` 覆盖 1022 种方块。
+- 现状：木材族、石材已有贴图统计与部分场景实测；`analysis/block_catalog.tsv` 覆盖 1073 种方块。
 - [ ] 其余材质族的场景内颜色对照实验（贴图 L vs 场内 L\* 的偏差系数）
 - [ ] 纹理尺度：把单张贴图、拼接、远近观感的差异做成可比较的小样实验
 

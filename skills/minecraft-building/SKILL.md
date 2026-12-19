@@ -166,7 +166,7 @@ Side  (east):  同上
 | 屋顶每层镂空 | 屋面全用 `[type=bottom]`，层间留 0.5 格 | bottom 外圈 + double 内圈，或 top/bottom 交替（见 roofs.md） |
 | 花草埋在土里 | 植物与土写在同一层 | 土在 y，植物在 y+1；脚本里分开算 |
 | 只按方块名字/默认状态选方块 | 忽略 Block State 与真实几何 | 用 block-visual：查状态几何（如活板门 `open=true` 才是竖薄板）与反查表 |
-| 把语料高频用法当方块固有属性 | 把相关性当因果/忽略样本偏差 | 标 OBSERVATION/TESTED + scope；看 `files` 与口径（语料快照=97 个蓝图） |
+| 把语料高频用法当方块固有属性 | 把相关性当因果/忽略样本偏差 | 标 OBSERVATION/TESTED + scope；看 `files` 与口径（语料 = 152 个建筑蓝图，`windows/` 小样不计；含环境与地形蓝图） |
 
 ## 测试与版本
 

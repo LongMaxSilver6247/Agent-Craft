@@ -77,19 +77,19 @@ knowledge/block-palette/
 | 证据 | 来源 | 位置 |
 |---|---|---|
 | 资产 | 玩家从游戏解压的 Minecraft 26.3 原版资产（1288 blockstates、2883 模型、1300 张方块贴图） | `D:\AgentCraft\assets\minecraft` |
-| 语料 | `.litematic` 蓝图。**统计快照 = 第一批 97 个蓝图**（`windows/` 9 个小样除外）；当前 `schematics/` 共 152 个建筑蓝图，第二批 55 个尚未重算 | 见 `analysis/corpus-evidence.md` |
+| 语料 | `.litematic` 蓝图。**统计覆盖全部 152 个建筑蓝图**（2026-12-19 重算；`windows/` 9 个窗户小样除外），其中含 `环境与地形` 5 个树包/地形底座 | 见 `analysis/corpus-evidence.md` |
 | 游戏内实测 | 本服截图（Minecraft 26.3，原版材质，默认渲染，无光影） | `D:\AgentCraft\screenshots/`（仓库外，不随 git 提交）；实验日志 `../../experiences/2026/` |
-| 机器可读数据 | `analysis/block_catalog.tsv`（1022 种方块：用量/文件数/形状/L/sat/run/edge/高度带/rgb/色系）、`analysis/block_geometry.tsv`（1288 个方块的每状态几何）、`analysis/role_index.md` | 仓库根 `analysis/` |
+| 机器可读数据 | `analysis/block_catalog.tsv`（1073 种方块：用量/文件数/形状/L/sat/run/edge/高度带/rgb/色系）、`analysis/block_geometry.tsv`（1288 个方块的每状态几何）、`analysis/role_index.md` | 仓库根 `analysis/` |
 | 实验日志 | 每次建造/实验的原因、问题、修复、结果 | `../../experiences/2026/` |
 
 > 截图路径在文档里写作 `screenshots/2026-...`；它相对工作区根目录 `D:\AgentCraft`，不是仓库内目录。
 
 ### 当前数据快照
 
-- 1288 个方块/状态记录，2883 个模型，1300 张方块贴图；1022 种方块出现在语料中。
+- 1288 个方块/状态记录，2883 个模型，1300 张方块贴图；1073 种方块出现在语料中。
 - 526 种始终为完整 1×1×1；762 种非完整，其中 558 种在不同状态下几何不同。
 - 非完整形状分布（工具分类，不是官方分类）：composite 440、thin 163、slab 101、post 46、partial 12。
-- 语料快照：第一批 97 个蓝图。以上数字的详细口径见 `block-geometry.md`、`fundamentals/texture.md`、`analysis/corpus-evidence.md`。
+- 语料快照：152 个建筑蓝图（2026-12-19 重算，`windows/` 小样除外）。语料总量 2,576,551 块摆放；总量前列被地形类方块（水、泥土、沙、珊瑚块等）占据，读总数先看文件数。以上数字的详细口径见 `block-geometry.md`、`fundamentals/texture.md`、`analysis/corpus-evidence.md`。
 
 ## 工具
 
@@ -121,4 +121,4 @@ python tools/role_index.py --write-md analysis/role_index.md
 
 ## 整理记录
 
-- 2026-12-19：合并新增的 `knowledge/block_visual_intelligence/` 框架与 `block-visual.md` 单体文档进本目录；修正来源声明、ΔE 未测项与若干口径；流程性内容移到 `skills/minecraft-building/block-visual/SKILL.md`。详见仓库 `CHANGELOG.md`。
+- 2026-12-19：合并新增的 `knowledge/block_visual_intelligence/` 框架与 `block-visual.md` 单体文档进本目录；修正来源声明、ΔE 未测项与若干口径；流程性内容移到 `skills/minecraft-building/block-visual/SKILL.md`。随后按玩家指示删除重复副本，并用全部 152 个蓝图重算语料统计（`block-roles.md`、`role-index.md`、`analysis/`）。详见仓库 `CHANGELOG.md`。

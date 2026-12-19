@@ -1,5 +1,33 @@
 # CHANGELOG
 
+## 2026-12-19 — 删除重复副本并用 152 个蓝图重算语料统计
+
+**原因**：玩家确认删除已合并的重复文件，要求重算语料统计并 push。
+
+**变更 / 结果**：
+- 删除 `knowledge/block-palette/block-visual.md` 与 `knowledge/block_visual_intelligence/`
+  （内容已在上一 commit 合并；备份保留在本地 `D:\AgentCraft\archive\backup-2026-12-19\`）。
+- 用全部 **152 个建筑蓝图**重算（`windows/` 9 个小样跳过；`tools/block_roles.py` 加 `--skip windows`）：
+  - `analysis/block_catalog.tsv`：1073 种方块（原 1022），总摆放 2,576,551 块。
+  - `analysis/role_index.md` 重新生成；`analysis/block_geometry.tsv` 只依赖资产，数值不变。
+  - 新快照含 `环境与地形` 5 个树包/地形底座：水/泥土/沙/珊瑚块占据总用量前排，
+    高度带被地形稀释；文档已加"先看 files、注意地形蓝图"的口径警告。
+- 同步更新文档数字与结论：
+  - `block-roles.md`：9 个方块词条的语料数字（云杉活板门 20,215 处/44% 竖立；
+    深色橡木 8,592 处/24%；栅栏 4,861；玻璃板 2,488；石砖半砖 9,105 且 bottom 62%；
+    石砖楼梯 9,918 且 half=top 仍 61%；圆石墙 2,815 且 up=true 79%；白地毯 878；
+    橡木门 66/12 文件）；木材族竖立率 24/44/32/67/54/49%；石类 16 行用量/文件/高度带；
+    高度带示例（石砖半砖不再算中部典型；高处示例换成石英半砖 69、深板岩瓦楼梯 36 等）。
+  - 修正深色橡木活板门贴图数值：应为 L=53、饱和 69、edge 35、run 2.9（旧值误用了
+    dark_oak_planks 的 L=46/饱和 70）。
+  - `role-index.md`：三个查询结果全部按新数据重写；已知偏差改为"云杉木板 55/37/8
+    不属于任何角色、反查消失"。
+  - `README.md`、`analysis/corpus-evidence.md`、`research-plan.md`、
+    `analysis/spatial-context.md` 及两个 Skill 的口径描述同步。
+- 合并前原文仍备份在本地 `D:\AgentCraft\archive\backup-2026-12-19\`（仓库外）。
+
+**Git**：本地 commit + push main（玩家已确认）。
+
 ## 2026-12-19 — 整理新增的方块视觉知识，合并重复内容
 
 **原因**：玩家在仓库里新增了 `knowledge/block_visual_intelligence/`（框架）与
