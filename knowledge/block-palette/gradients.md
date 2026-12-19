@@ -86,6 +86,27 @@
 - `[TESTED]` **直坡屋顶加钟形飞檐**：清掉檐口两行，在最后一级楼梯外侧接 6 行
   交替 `slab[type=bottom/top]`（每行水平出 1 格、顶面降 0.5），边缘换深色半砖，
   并重跑圆帽覆盖交接处；再加间隔楼梯檐托。轮廓从直坡变弧线，成本只是 6 行半砖。
+- `[REJECTED]` **不要用“原有直坡 + 外侧加一条更缓直坡”冒充曲线屋顶**：玩家一眼看出
+  仍是两条直线；要整座重排高度剖面，让每行下降量从陡到缓过渡（楼梯行 + 实心块/半砖行混排）。
+  另外：`slab[type=top]` 悬空会在相邻行之间留 0.5 格透光缝；做实心屋顶时用
+  `deepslate_tiles` 实心块 + `slab[type=bottom]` + `stairs` 组合，避免顶半砖悬空。
+- `[TESTED]` **屋顶色要跟建筑主色相配**：暖木+灰石屋用氧化铜绿显得跳；换深板岩瓦
+  (`deepslate_tiles/stairs/slab`) 后与木墙、石基统一。檐/窗楣/雨棚都从屋顶同族取色；
+  尖顶只用一片半砖收口，**不需要每个尖顶放金块+灯笼**（玩家明确吐槽）。
+- `[TESTED]` **灰石墙也能做明暗**：不要以为石材都差不多；用同属砖缝纹理、Lab 差够大的
+  三级石阶：`stone_bricks`(L51.2) → `tuff_bricks`(L42.9, ΔE9.8) → `deepslate_bricks`
+  (L30.2, ΔE13.8)，按曲面法线 t 映射，交界小范围抖动。例：圆塔一层受光侧石砖、
+  斜侧凝灰岩砖、背光侧深板岩砖（51/55/134 块）。
+- `[TESTED]` **栅栏/活板门的真正用途**（`schematics/windows` 拆解）：
+  * `fence`（4/16 细柱）/`fence_gate`/`wall`（8/16 柱）：竖梃、细窗框柱、与粗石墙块
+    交替做有收分的窗套柱身（Simple Window1: wall–fence–wall），或窗顶横档/格架
+    （Thin Window: fence + fence_gate 横梁托顶盖）；哥特窗用 `*_wall` 做小柱/窗棂。
+  * `trapdoor` 竖直 `open=true`：木窗扇/百叶（Simple Window1/2 成对 facing 镜像，
+    Modern Thin Window2 整排竖向遮阳百叶）。
+  * `trapdoor` 水平 `open=false` + `half=top/bottom`：**3/16 薄板**——比半砖更薄，
+    做窗台薄挑边/薄檐盖板（Simple Window1/Thin Window 顶部），或花槽/花架搁板
+    （Simple Window3 三格连成花槽托板）；半砖做窗台反而偏厚重。
+  * 窗台/窗楣用 stairs 做弧形收口（Simple Window1 上下端）与闭合活板门配合。
 - `[TESTED]` **自然石径**（玩家示范）：不要 `polished_andesite` 这类自带描边的
   方块；用 `gravel/cobblestone/stone/tuff/mossy_stone_bricks/stone_bricks/
   dirt_path/moss_block` 不规则混铺，y=-42 放 `stone_button` 当小石块、`moss_carpet`

@@ -59,3 +59,21 @@ balconies/
 ## 模板
 
 `../block-palette/templates/component-entry-template.md`
+
+
+## 窗户案例拆解：栅栏 / 墙 / 活板门的职责（`schematics/windows`，2026-12-19）
+
+> 注意：这些投影里的 **白色混凝土是背景墙**，只负责把窗饰衬托出来，不是窗子材料。
+> 状态：`[TESTED]`（逐块解析 9 个 litematic）。迁移时按墙体材质替换背景。
+
+| 方块 | 方块状态 | 在窗里的职责 | 案例（坐标以投影为准） |
+|---|---|---|---|
+| `oak_fence` / `spruce_fence` | 竖直连接 | **细竖梃/mullion**，4/16 宽把窗洞分成两扇；与 `stone_brick_wall`(8/16) 交替成“粗-细-粗”的窗套柱身，产生收分线脚 | Simple Window 1 外侧列 `W(y1) - F(y2) - W(y3)`；Simple Window 2 两侧三条竖栅做格架 |
+| `spruce_fence_gate` | 关闭 | 窗顶**中间横档/小格栅**（tracery），两侧接 fence 横梁，下面挂灯/装饰 | Thin Window 顶部 y5: `F G F`，上面再压 3 块活板门薄檐 |
+| `*_wall`（stone_brick_wall / 深板岩 wall） | up/连接 | 石质**小柱/窗棂**，比 fence 粗（8/16）；哥特窗做侧柱/中梃，顶端用楼梯收尖拱 | Simple Window 1 两侧；Gothic Window 两侧 polished_deepslate_wall + deepslate_tile_wall 叠柱 |
+| `trapdoor` | `open=true` 竖直 | **木窗扇/百叶**（3/16 薄板）：Simple Window1/2 在洞内侧成对 `facing=east/west` 镜像、上下 `half=top/bottom` 拼成两扇；Modern Thin Window2 整排上下两段竖百叶（遮阳/隐私/立面节奏） | Simple window1 z=1 层 x1/x2 y1-2；Modern Thin Window2 z=0 y1/y3 |
+| `trapdoor` | `open=false, half=top/bottom` | **水平薄板**（比半砖薄）：窗台挑边、薄檐盖板、花槽/花架托板 | Simple Window1 上下角 `half=top/bottom`；Thin Window y6 三连薄檐；Simple Window3 y1 三连花槽托板 |
+| `stairs` | 朝墙/朝外 | 窗楣/窗台的**斜面收口**（小pediment），和 trapdoor 薄板叠出厚度 | Simple Window1 y0/y4；Simple Window2 y5 山形；Gothic Window 尖拱 |
+
+结论：fence/wall 解决“**细竖向分格 + 粗细对比**”，trapdoor 解决“**厚度很薄的板件（窗扇/百叶/窗台/薄檐/花槽）**”，
+stairs/slab 解决“**斜面收口**”。不能只把它们当装饰随手塞在窗边一格。
