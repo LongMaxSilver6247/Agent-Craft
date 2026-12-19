@@ -1,5 +1,32 @@
 # CHANGELOG
 
+## 2026-12-19 — 给现代住宅“打光”重新着色（印象派色块）
+
+**原因**：玩家问能否用不同颜色的方块当颜料给建筑着色、用色差模拟阳光与阴影，
+像印象派一样重新着色。
+
+**变更 / 结果**：
+- 对 2026-12-19 建成的现代住宅做整体重着色（1464 块）：
+  - 固定光源西北高处：北/西/朝上受光 = 暖金奶油/桃色（smooth_quartz /
+    smooth_sandstone / bone_block / white_terracotta 等）；东/南/朝下 = 蓝紫冷影
+    （light_blue_terracotta / purpur_block / clay / blue_ice 等）。
+  - 木盒：受光面 oak/bamboo/birch/cherry/acacia/jungle 木板 + stripped_acacia_log
+    框；背光面 crimson/mangrove/warped/dark_oak/spruce 木板 + stripped_crimson_stem 框；
+    竖向活板门格栅分片换 acacia/bamboo/cherry/oak 当笔触。
+  - 楼层带改为 deepslate_tiles + blue/purple_terracotta 蓝紫；挑檐半砖按受光/背光
+    分成暖砂/紫珀两套；屋顶画塔的东南投影；露台/小径暖砂色，挑檐下/后院冷色，
+    池沿暖石+海晶石/氧化铜反光；石墩改红色砂岩墙。
+- 两版迭代：v1 颜色等量混搭像拼布/马赛克，恢复原建筑后 v2 主色占 60–75%、
+  墙面改 1×2 竖笔触、去掉最跳的重音色，才读成“受光面/阴影面”。
+- 新脚本 `tools/modern_house_recolor.js`；新经历
+  `experiences/2026/12-19-modern-house-painted.md`；方法写入
+  `knowledge/block-palette/gradients.md`（单次 TESTED）。
+- 截图 `screenshots/2026-12-19-modern-house-painted/`（01–08）；原色版仍在
+  `screenshots/2026-12-19-modern-house/` 供对比。
+- 游戏内已用 Chat.say 告知并暂停控制；gamerules 已恢复。
+
+**Git**：本地 commit；未 push。
+
 ## 2026-12-19 — 现代主义住宅「悬挑木盒」
 
 **原因**：玩家让"做一个建筑试试，看看现在学得怎么样"。
