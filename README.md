@@ -46,6 +46,7 @@ Agent-Craft/
 │       ├── baritone.md
 │       ├── world-query.md
 │       ├── litematica-schematics.md
+│       ├── axiom.md
 │       └── commands.md
 ├── memory/
 │   ├── identity.md

@@ -1,5 +1,28 @@
 # CHANGELOG
 
+## 2026-12-19 — 接入 Axiom 并用 Axiom API 搭建圆顶观景亭
+
+**原因**：玩家安装了 Axiom 6.2.1，问能否使用、Axiom 与游戏指令哪个方便，并让用
+Axiom 搭点东西。
+
+**变更 / 结果**：
+- 验证 JsMacros 可通过 `Java.type` 调用 Axiom：`AxiomClient` 状态/权限/协议正常；
+  `BlockBuffer` + `RegionHelper.pushBlockBufferChange` 批量放置、`Dispatcher`
+  历史与 `UserAction.UNDO` 撤销均实测通过（测试方块已撤销清空）。
+- 新增 `knowledge/game-mechanics/axiom.md`：状态检查、BlockState 注册表构造、
+  BlockBuffer 放置/撤销、权限/命令/键位、与 setblock/fill 的分工对比、已知坑
+  （26.3 铜块是 WeatheringCopperCollection；EditorUI ImGui 覆盖层 MCP 截不到且
+  会改客户端窗口尺寸）。
+- 用 Axiom 在 `(2356,430)` 建成古典石英圆顶观景亭（2400+ 块，3 条 Axiom 历史）：
+  三层石英基座/拼花地面 + gold 中心、8 根 quartz_pillar 柱、额枋/饰带/挑檐、
+  oxidized_copper 圆顶 + oxidized_cut_copper 肋条 + 金顶灯笼、5 盏吊灯、4 长凳、
+  花环、石环道/十字引道、4 个石灯柱。
+- 新脚本 `tools/axiom_rotunda.js`；新经历
+  `experiences/2026/12-19-axiom-rotunda.md`；截图
+  `screenshots/2026-12-19-axiom-rotunda/`（01–04）。
+
+**Git**：本地 commit；未 push。
+
 ## 2026-12-19 — 方块贴图色卡总览脚本
 
 **原因**：玩家想通过 `block_catalog.tsv` 按 RGB 值排序，把所有方块的真实贴图
