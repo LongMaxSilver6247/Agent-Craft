@@ -1,5 +1,31 @@
 # CHANGELOG
 
+## 2026-12-19 — 重新着色第三版：按实际 RGB/Lab 做陶瓦渐变
+
+**原因**：玩家指出 v3 颜色没有过渡——粉色直接跳红色、浅蓝直接跳深蓝，质疑我又按
+方块名选块、没看实际 hex/rgb。核对确认：v3 的 `blue_concrete #2d2f8f →
+light_blue_concrete #2489c7` ΔE 49.3，`red_concrete #8e2121 → pink_concrete
+#d6658f` ΔE 39.7，`magenta` 还偏离色相 ΔE 65；确实没做 RGB/Lab 邻接检查。
+
+**变更 / 结果**：
+- 恢复原建筑后按实际平均 RGB→CIELAB 重选色阶，全部用同一陶瓦平纹理家族
+  （run16/edge0/sd1–2）：
+  - 一楼蓝系：`blue_terracotta #4a3c5b` → 50/50 混合行（感知 `#5e5472`）→
+    `light_blue_terracotta #716d8a`，相邻有效 ΔE 10.1 / 10.0。
+  - 二楼红系：`red_terracotta #8f3d2f` → 混合行（`#98463f`）→
+    `pink_terracotta #a24e4f` → 混合行（`#9c535e`），相邻 ΔE 6.1 / 6.1 / 9.2。
+  - 屋顶、出挑檐、楼层带、塔顶带/压顶、雨棚、玻璃竖框统一为
+    `deepslate_tiles / deepslate_tile_slab` 一种深板岩瓦纹理家族。
+  - 其余恢复原材质（毛石基座、石塔、暖木盒、木棚架、玻璃门、家具、石铺地、池、植物）。
+- 新脚本 `tools/modern_house_colorblock2.js`（682 块）；
+  新经历 `experiences/2026/12-19-modern-house-gradient.md`；
+  `gradients.md` 补充"必须做 RGB→Lab 邻接检查、过渡行 50/50 混相邻两色、
+  平纹理蓝/粉无连续中间色"的规则。
+- 截图 `screenshots/2026-12-19-modern-house-gradient/`（01 正、02 西、03 背、04 鸟瞰）。
+- 游戏内已说明并暂停控制；gamerules 已恢复。
+
+**Git**：本地 commit；未 push。
+
 ## 2026-12-19 — 修正“重新着色”：结构性色块（color blocking），而非彩绘马赛克
 
 **原因**：玩家指出我误解了“重新着色”——不是印象派彩绘；并批评我没有按知识库
