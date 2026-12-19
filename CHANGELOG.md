@@ -1,5 +1,20 @@
 # CHANGELOG
 
+## 2026-12-19 — 建筑流程复盘：用户指示汇总、返工根因与 Preflight 防返工流程
+
+**原因**：玩家要求回想整个建筑过程中收到的指示，总结出以后一次或较少次就能大致完成的
+搭建流程并记录。
+
+**变更 / 结果**：
+- 新增 `experiences/2026/12-19-build-process-retrospective.md`：按主题汇总全部用户指示、
+  返工时间线（现代住宅着色 v1-v4、童话木屋 v1-v4）、重复返工的四个根因与“一次过”流程。
+- 新增 `knowledge/architecture/build-preflight.md`：开工前一页 Brief 11 项、常见返工触发器、
+  交付前 10 问。
+- 更新 `skills/minecraft-building/SKILL.md`（v0.5）：阶段 0 要求 Preflight Brief；加入
+  Preflight 10 项、返工铁律与失败表新行；引用复盘与检查表。
+
+**Git**：本地 commit；未 push。
+
 ## 2026-12-19 — 童话木屋续改：屋顶风化完成、室内装饰、后侧与后院收尾
 
 **原因**：玩家说开窗像黑洞主要是室内空，且这个风格不装玻璃更好看；屋顶做旧没做完；

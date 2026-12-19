@@ -5,7 +5,7 @@ description: Macro-to-micro Minecraft building workflow: requirements, massing, 
 
 # Minecraft Building — Macro to Micro
 
-> 状态：v0.4（2026-12-19 并入方块视觉子 Skill）。来源：AdieCraft / Zach Nagel / Snarple
+> 状态：v0.5（2026-12-19 并入方块视觉子 Skill；加入 Preflight 防返工检查表）。来源：AdieCraft / Zach Nagel / Snarple
 > 转写稿 + 本服实践。Skill 只保留可复用流程与规则；验证记录、坐标、
 > 命令数、施工日志在 `experiences/`。子 Skill：
 > `structure/SKILL.md`、`material-distribution/SKILL.md`、
@@ -60,7 +60,7 @@ Facade → Materials → Color & Shading → Decoration**
 
 | 阶段 | 交付物 | 通过条件 |
 |---|---|---|
-| 0 Requirements | 设计 brief：用途、风格、site、尺寸、约束、参考；program 功能清单 | 功能/风格/site/尺寸/权限明确 |
+| 0 Requirements | **Preflight Brief（`../../knowledge/architecture/build-preflight.md`）** + 设计 brief：用途/风格/site/尺寸/约束/参考；program 功能清单；四立面/屋顶曲线/窗门/室内/景观/做旧/保护区域 | Preflight A 项全部填完，功能/风格/site/尺寸/权限明确 |
 | 1 Massing | Massing Diagram：体块尺寸/坐标/关系；轮廓/视觉重心；屋顶形态 | 从 4 个方向能读出主次体块 |
 | 2 Proportion | Proportion Table：层高/开间/屋顶/人体尺度 | 比例自洽；无被迫的固定比例 |
 | 3 Spatial Layout | Floor Plan：房间/动线/楼梯；必要时 Section | 功能可行、动线通、楼梯可达 |
@@ -72,6 +72,40 @@ Facade → Materials → Color & Shading → Decoration**
 
 **正式建造前**必须写出设计表达包（见下）。每完成一个阶段做一次检查；
 验证结果、命令数、坐标、截图写进 `experiences/`，不写进 Skill。
+
+
+## 开工前 Preflight 与防返工门（v0.5，来自 2026-12-19 多次返工复盘）
+
+> 证据/时间线：`../../experiences/2026-12-19-build-process-retrospective.md`；
+> 可执行检查表：`../../knowledge/architecture/build-preflight.md`。
+> **在写任何建造脚本前必须产出 Preflight Brief；完成建造后按交付前 10 问和截图清单自检。**
+
+### Preflight Brief 必须定下来的 10 项
+1. 风格方向与参考（不默认中世纪）；观看距离；周边已有建筑。
+2. 尺度：是否放大（细节/色彩过渡建议 2.5–3×）；层高/开间/总高。
+3. 体块与**曲线轮廓**：屋顶整条剖面（钟形/凹/凸）用哪些 stairs/slabs/walls/fences/shelves/
+   trapdoors；塔/凸窗/山墙/檐口/檐下支撑；四向剪影。**禁止直坡+外侧小斜坡冒充曲线**。
+4. 四立面层次：基座线脚/壁柱/腰线/门窗凹进外凸/檐口托架；正、侧、**背面**同等完成度。
+5. 窗/门模块：参看 `schematics/windows`；**白混凝土是背景不是材料**；窗要多层（洞内/竖梃/
+   薄墙框/窗台/窗楣/花箱）；薄墙用 `shelf`（`[`/`]` 折边）或不透明 `pale/dark oak/spruce`
+   `trapdoor`，镂空材质不做薄墙；栅栏/墙做细梃/柱/横档；大窗窗台可用 slab/stairs；
+   是否不装玻璃（开敞木格窗需室内框景）；门要内收+门廊雨棚+支撑+照明。
+6. 材质与色阶：一面一材质家族；按真实 RGB→Lab 验证相邻 ΔE；固定光向连续场覆盖**木/石/
+   砖所有墙面**；腰线/窗框/角柱等附加件不得默认深色原木，必须同场着色或纯几何凸出/细件。
+7. 主色/屋顶色/装饰色协调：先定全屋色系，不默认铜绿/亮金/尖顶灯笼；尖饰克制同族。
+8. 室内 program：房间/家具/地毯/灯/壁炉/书架/床/凸窗/塔楼/动线；窗后 1–4 格有内容；
+   空室内会让开窗成黑洞。
+9. 路径与景观：自然石径（碎石/圆石/石头/凝灰岩/苔藓石砖/石砖/土径 + stone_button 小石子 +
+   花草），不用 polished_andesite 网格；前后院/藤蔓/花箱/长椅/木柴堆/灯柱；**不覆盖玩家手改**。
+10. 做旧与验收：做旧只用同形同明度变体（如深板岩瓦→bricks/polished/cracked + 少量
+    moss_carpet），按朝向/檐口/烟囱成片分布；异亮材质（mossy 石砖）禁用；交付前拍四立面+
+    3/4+近景+室内+后侧+俯瞰，按 build-preflight C 10 问自检。
+
+### 返工铁律
+- 玩家手改优先：修改前先读世界/扫描新增方块，只放空气格或按当前 id 做同形替换；不覆盖。
+- 一轮反馈只修表面症状会继续返工：先定位根因（缺设计/缺参考/缺色阶/缺室内/缺背面），
+  在对应阶段补齐再施工；整座重做优先于在错误基础上叠补丁。
+- 经验/教训写 `experiences/`，可复用规则进 skill/knowledge；本地 commit，未确认不 push。
 
 ## 设计表达模板（文字/坐标/ASCII，不要求精美图片）
 
@@ -167,6 +201,11 @@ Side  (east):  同上
 | 花草埋在土里 | 植物与土写在同一层 | 土在 y，植物在 y+1；脚本里分开算 |
 | 只按方块名字/默认状态选方块 | 忽略 Block State 与真实几何 | 用 block-visual：查状态几何（如活板门 `open=true` 才是竖薄板）与反查表 |
 | 把语料高频用法当方块固有属性 | 把相关性当因果/忽略样本偏差 | 标 OBSERVATION/TESTED + scope；看 `files` 与口径（语料 = 152 个建筑蓝图，`windows/` 小样不计；含环境与地形蓝图） |
+| 屋顶直坡或直坡+裙边 | Massing 没定曲线剖面 | 重排整条屋面高度曲线；楼梯+实心/半砖交替，先看四向剪影 |
+| 铜绿/尖顶金块+灯笼不搭 | 色系/装饰未先定 | 全屋色系统一（如深板岩瓦）；尖饰从同族取，克制 |
+| 深色木板/原木剪断明暗、石墙没明暗 | 附加件未沿用明暗场/漏了石墙 | 所有墙面都套连续色阶场；附加件同场着色或纯几何凸出 |
+| 开窗远看一排黑洞 | 室内空/没做 program | 室内家具、地毯、灯火布置到窗后；必要时先确认是否装玻璃 |
+| 后墙空白、石径 polished_andesite | 只做正面/按习惯选材 | 四立面同等完成；自然石径 palette；保留玩家手改 |
 
 ## 测试与版本
 
@@ -182,7 +221,8 @@ Side  (east):  同上
 - `material-distribution/SKILL.md`
 - `color-and-shading/SKILL.md`
 - `block-visual/SKILL.md`（方块视觉判断：状态几何/贴图/角色推断/正查反查/实验）
-- `../../knowledge/architecture/`（proportions / roofs / decoration / shape-driven / component-anatomy）
+- `../../knowledge/architecture/`（proportions / roofs / decoration / shape-driven / component-anatomy / **build-preflight**）
+- `../../experiences/2026-12-19-build-process-retrospective.md`（返工时间线与流程复盘）
 - `../../knowledge/block-palette/`（入口 `README.md`：block-roles / block-geometry / role-index / color-theory / gradients / case-studies / fundamentals / analysis / experiments）
 - `../../knowledge/game-mechanics/commands.md`
 - 来源转写稿：`../../../youtube_transcripts/`（Snarple / AdieCraft / Zach Nagel）
