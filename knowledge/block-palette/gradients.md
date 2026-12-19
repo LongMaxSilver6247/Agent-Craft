@@ -111,6 +111,18 @@
     外凸窗框垂直边、圆角/阶梯转角、薄花箱托板；与 hanging_sign、stairs 组合可做
     有深度的窗套（玩家手改童话木屋前窗，2026-12-19）。
   * 窗台/窗楣用 stairs 做弧形收口（Simple Window1 上下端）与闭合活板门配合。
+- `[TESTED]` **屋顶做旧/风化要同明度换形**：深板岩瓦屋顶（rgb55,L55）的做旧只用同族的
+  `deepslate_bricks`(71) / `polished_deepslate`(73) / `cracked_deepslate_bricks`(65) 做
+  斑块、雨痕、裂纹；实测拿 `mossy_stone_bricks`(rgb115,121,105, L119) 做苔藓会把屋顶
+  打亮一倍出现大块浅绿补丁，被否。苔藓只用极薄 `moss_carpet` 小片。替换时保持
+  full/slab/stairs 同形同朝向，并先看当前方块 ID，保留玩家已放点缀。
+- `[TESTED]` **无玻璃木格窗的“黑洞”用室内框景解决**：木屋不装玻璃时，窗外看到的是
+  室内而不是黑暗——把家具（餐桌椅、厨房台、壁炉火光、书架、床铺、地毯、吊灯、盆栽）
+  布置到窗后 1–4 格内，开窗就变成有层次的框景。装饰用暖木+红/蓝地毯+灯火，窗台/窗后
+  放亮色小物（花盆、烛台、灯）最容易被看见。
+- `[TESTED]` **后立面补齐同一套语言**：前立面用展示架做外凸弧框的窗，后立面同样用
+  `spruce_shelf` 竖边 + 橡木/云杉展示架收角 + 闭合活板门细过梁；上层花箱用叶块+垂藤，
+  再配土色小院（自然混石+按钮小石子）、木柴堆/木桶/长椅/灯柱，空白后墙就有了完成度。
 - `[TESTED]` **自然石径**（玩家示范）：不要 `polished_andesite` 这类自带描边的
   方块；用 `gravel/cobblestone/stone/tuff/mossy_stone_bricks/stone_bricks/
   dirt_path/moss_block` 不规则混铺，y=-42 放 `stone_button` 当小石块、`moss_carpet`
